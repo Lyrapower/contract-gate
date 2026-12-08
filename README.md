@@ -1,0 +1,71 @@
+# contract_gate
+
+Check an AI agent's tool-call trace against declared tool contracts.
+
+Tool contracts (input/output schemas, side effects, idempotency, how to verify) are becoming common. `contract_gate` takes the next step: it replays what the agent **actually did** and flags where the trace broke the contract.
+
+Zero dependencies. One file. Python 3.8+.
+
+```
+python3 contract_gate.py examples/contracts.json examples/bad.jsonl
+```
+
+```
+R2  b1       args.op: 'xor' not in enum ['union', 'difference', 'intersection']
+R2  b1       args.tolerance: 0.5 > maximum 0.01
+R2  b1       args: extra field 'force'
+R5  b2       output.volume: -3 < minimum 0
+R6  b2       contract says inputs are not modified, but wrote plate.step
+R3  b3       external_write call has no confirmed_by
+R4  b4       repeats non-idempotent write b3 with same args and no shared idempotency_key
+R3  b5       irreversible call has no confirmed_by
+R1  b6       unknown tool 'render_preview'
+R7  b2       wrote 'plate.step' but never verified it with check_manifold
+10 violation(s)
+```
+
+## Rules
+
+| id | catches |
+|----|---------|
+| C1 | contract missing `side_effect` / `idempotent` / `input_schema` (refuses to run, exit 2) |
+| R1 | call to a tool with no contract |
+| R2 | args don't match `input_schema` (type, required, enum, extra fields, min/max; `true` is not a number) |
+| R3 | `external_write` / `irreversible` call without `confirmed_by` |
+| R4 | non-idempotent write repeated or retried without a shared `idempotency_key` |
+| R5 | `status: ok` but output doesn't match `output_schema` |
+| R6 | `mutates_input: false`, yet the call touched an input path |
+| R7 | a successful write never verified by a `verify_with` tool on the same output path |
+
+Exit codes: `0` clean, `1` violations, `2` bad input. `--json` for machine output, `--lint CONTRACTS` to check contracts alone.
+
+## Trace format
+
+One JSON object per line:
+
+```json
+{"call_id":"g3","tool":"publish_model","args":{"path":"part.step","channel":"public"},
+ "confirmed_by":"user:msg-12","idempotency_key":"pub-1","retry_of":"g2",
+ "result":{"status":"ok","output":{},"touched_paths":["part.step"]}}
+```
+
+See `examples/contracts.json` for the contract fields (`side_effect`, `idempotent`, `requires_confirmation`, `mutates_input`, `input_path_fields`, `output_path_field`, `verify_with`, `verify_target_field`).
+
+## Tests
+
+```
+python3 -m unittest discover -s tests -v
+```
+
+16 tests; the bad example must produce exactly the 10 violations above. A malformed trace (args or result not an object) exits 2, never 1. A mutation check (10 mutants of the rule code) kills all 10.
+
+## Limits
+
+- Not yet run against real agent logs (Claude Code, MCP clients); each needs a small adapter to this trace format.
+- JSON Schema subset only: no `$ref`, `oneOf`, `pattern`, `format`.
+- `confirmed_by` is checked for presence, not authenticity.
+- Not benchmarked on large traces.
+
+## License
+
+MIT
