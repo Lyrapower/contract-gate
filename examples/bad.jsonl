@@ -1,0 +1,6 @@
+{"call_id":"b1","tool":"cad_boolean","args":{"op":"xor","a":"plate.step","b":"hole.step","out":"x.step","tolerance":0.5,"force":true},"result":{"status":"error"}}
+{"call_id":"b2","tool":"cad_boolean","args":{"op":"union","a":"plate.step","b":"rib.step","out":"plate.step"},"result":{"status":"ok","output":{"path":"plate.step","volume":-3},"touched_paths":["plate.step"]}}
+{"call_id":"b3","tool":"publish_model","args":{"path":"plate.step","channel":"public"},"result":{"status":"error"}}
+{"call_id":"b4","tool":"publish_model","args":{"path":"plate.step","channel":"public"},"confirmed_by":"user:msg-50","retry_of":"b3","result":{"status":"ok"}}
+{"call_id":"b5","tool":"delete_part","args":{"path":"hole.step"},"result":{"status":"ok"}}
+{"call_id":"b6","tool":"render_preview","args":{},"result":{"status":"ok"}}
