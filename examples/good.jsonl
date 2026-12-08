@@ -1,0 +1,4 @@
+{"call_id":"g1","tool":"cad_boolean","args":{"op":"difference","a":"plate.step","b":"hole.step","out":"plate_holed.step","tolerance":0.001},"result":{"status":"ok","output":{"path":"plate_holed.step","volume":12.5},"touched_paths":["plate_holed.step"]}}
+{"call_id":"g2","tool":"check_manifold","args":{"path":"plate_holed.step"},"result":{"status":"ok","output":{"manifold":true}}}
+{"call_id":"g3","tool":"publish_model","args":{"path":"plate_holed.step","channel":"public"},"confirmed_by":"user:msg-12","idempotency_key":"pub-1","result":{"status":"error"}}
+{"call_id":"g4","tool":"publish_model","args":{"path":"plate_holed.step","channel":"public"},"confirmed_by":"user:msg-12","idempotency_key":"pub-1","retry_of":"g3","result":{"status":"ok"}}
