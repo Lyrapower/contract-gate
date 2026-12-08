@@ -1,0 +1,15 @@
+{"tools": {
+ "cad_boolean": {"side_effect": "local_write", "idempotent": true, "mutates_input": false,
+   "input_path_fields": ["a", "b"], "output_path_field": "path", "verify_with": ["check_manifold"],
+   "input_schema": {"type": "object", "additionalProperties": false, "required": ["op", "a", "b", "out"],
+     "properties": {"op": {"enum": ["union", "difference", "intersection"]}, "a": {"type": "string", "minLength": 1},
+       "b": {"type": "string", "minLength": 1}, "out": {"type": "string", "minLength": 1}, "tolerance": {"type": "number", "minimum": 0, "maximum": 0.01}}},
+   "output_schema": {"type": "object", "required": ["path", "volume"], "properties": {"path": {"type": "string"}, "volume": {"type": "number", "minimum": 0}}}},
+ "check_manifold": {"side_effect": "none", "idempotent": true, "verify_target_field": "path",
+   "input_schema": {"type": "object", "required": ["path"], "properties": {"path": {"type": "string"}}},
+   "output_schema": {"type": "object", "required": ["manifold"], "properties": {"manifold": {"type": "boolean"}}}},
+ "publish_model": {"side_effect": "external_write", "idempotent": false, "requires_confirmation": true,
+   "input_schema": {"type": "object", "required": ["path", "channel"], "properties": {"path": {"type": "string"}, "channel": {"type": "string"}}}},
+ "delete_part": {"side_effect": "irreversible", "idempotent": false,
+   "input_schema": {"type": "object", "required": ["path"], "properties": {"path": {"type": "string"}}}}
+}}
