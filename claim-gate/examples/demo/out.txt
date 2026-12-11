@@ -1,0 +1,2 @@
+claim-gate demo output
+version 1.0

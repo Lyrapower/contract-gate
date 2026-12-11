@@ -66,6 +66,10 @@ python3 -m unittest discover -s tests -v
 - `confirmed_by` is checked for presence, not authenticity.
 - Not benchmarked on large traces.
 
+## Also in this repository
+
+[`claim-gate/`](claim-gate/) re-checks an agent's work report ("16/16 tests pass, wrote out.txt, the build exits 0") against what is actually there. `contract_gate` checks what the agent did against the contracts; `claim_gate` checks what it says it did. One file, no dependencies, its own README and tests.
+
 ## License
 
 MIT

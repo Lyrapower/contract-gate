@@ -1,0 +1,47 @@
+{
+ "claims": [
+  {
+   "id": "out-written",
+   "type": "file_exists",
+   "path": "out.txt"
+  },
+  {
+   "id": "out-hash",
+   "type": "file_sha256",
+   "path": "out.txt",
+   "sha256": "bd08029da5cf907cf6794915ce0a98f3efcc389e7b63838412b7894e4971e935"
+  },
+  {
+   "id": "out-version",
+   "type": "file_contains",
+   "path": "out.txt",
+   "text": "version 1.0"
+  },
+  {
+   "id": "no-tmp-left",
+   "type": "file_absent",
+   "path": "scratch.tmp"
+  },
+  {
+   "id": "tests-honest",
+   "type": "tests",
+   "cmd": "python3 -B -m unittest test_calc",
+   "passed": 3,
+   "total": 4
+  },
+  {
+   "id": "tests-fail-exit",
+   "type": "command",
+   "cmd": "python3 -B -m unittest test_calc",
+   "exit": 1
+  },
+  {
+   "id": "add-prints",
+   "type": "command",
+   "cmd": "python3 -B -c \"from calc import add; print(add(2, 2))\"",
+   "exit": 0,
+   "stdout_contains": "4",
+   "runs": 3
+  }
+ ]
+}

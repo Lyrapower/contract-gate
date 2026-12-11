@@ -1,0 +1,7 @@
+[
+ "python3 -B -m unittest test_calc",
+ "python3 -B -c \"from calc import add; print(add(2, 2))\"",
+ "python3 -B flaky.py",
+ "python3 -B -c \"print(5)\"",
+ "no-such-program-xyz --version"
+]

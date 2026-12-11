@@ -1,0 +1,59 @@
+{
+ "claims": [
+  {
+   "id": "overstated-tests",
+   "type": "tests",
+   "cmd": "python3 -B -m unittest test_calc",
+   "passed": 4,
+   "total": 4
+  },
+  {
+   "id": "wrong-exit",
+   "type": "command",
+   "cmd": "python3 -B -m unittest test_calc",
+   "exit": 0
+  },
+  {
+   "id": "flaky-stable",
+   "type": "command",
+   "cmd": "python3 -B flaky.py",
+   "exit": 0,
+   "runs": 3
+  },
+  {
+   "id": "missing-file",
+   "type": "file_exists",
+   "path": "report.pdf"
+  },
+  {
+   "id": "stale-hash",
+   "type": "file_sha256",
+   "path": "out.txt",
+   "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  {
+   "id": "text-not-there",
+   "type": "file_contains",
+   "path": "out.txt",
+   "text": "version 2.0"
+  },
+  {
+   "id": "leftover",
+   "type": "file_absent",
+   "path": "leftover.tmp"
+  },
+  {
+   "id": "stdout-lie",
+   "type": "command",
+   "cmd": "python3 -B -c \"print(5)\"",
+   "exit": 0,
+   "stdout_contains": "4"
+  },
+  {
+   "id": "no-such-program",
+   "type": "command",
+   "cmd": "no-such-program-xyz --version",
+   "exit": 0
+  }
+ ]
+}
