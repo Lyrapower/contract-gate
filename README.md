@@ -35,7 +35,7 @@ R7  b2       wrote 'plate.step' but never verified it with check_manifold
 | R4 | non-idempotent write repeated or retried without a shared `idempotency_key` |
 | R5 | `status: ok` but output doesn't match `output_schema` |
 | R6 | `mutates_input: false`, yet the call touched an input path |
-| R7 | a successful write never verified by a `verify_with` tool on the same output path |
+| R7 | a successful write with no schema-valid, successful `verify_with` call on its nonblank output path before the next successful write there |
 
 Exit codes: `0` clean, `1` violations, `2` bad input. `--json` for machine output, `--lint CONTRACTS` to check contracts alone.
 
@@ -57,7 +57,7 @@ See `examples/contracts.json` for the contract fields (`side_effect`, `idempoten
 python3 -m unittest discover -s tests -v
 ```
 
-16 tests; the bad example must produce exactly the 10 violations above. A malformed trace (args or result not an object) exits 2, never 1. A mutation check (10 mutants of the rule code) kills all 10.
+21 tests; the bad example must produce exactly the 10 violations above. A malformed trace (args or result not an object) exits 2, never 1. A mutation check (10 mutants of the rule code) kills all 10.
 
 ## Limits
 
