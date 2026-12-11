@@ -73,3 +73,15 @@ python3 -m unittest discover -s tests -v
 ## License
 
 MIT
+
+## Compare two runs
+
+[TraceDelta](trace-delta/) is an experimental offline companion for spotting changed
+write attempts across two runs of the same task. It prints aggregate counts only.
+
+```sh
+python3 trace-delta/tracedelta.py examples/contracts.json examples/good.jsonl examples/bad.jsonl
+```
+
+This example exits 1 and flags five new or changed write attempts, including retries.
+Run the original checker separately for schema and verification rules.
