@@ -139,6 +139,7 @@ def check_trace(contracts, calls):
     v = []  # (rule, call_id, msg)
     seen_effects = {}  # (tool, canon args) -> list of (call_id, key)
     pending_verify = {}  # call_id -> (output path, set of acceptable verifiers)
+    latest_write = {}  # Only the current contents of a path can be verified.
     for c in calls:
         cid, name = c["call_id"], c["tool"]
         args = c.get("args", {})
@@ -148,7 +149,8 @@ def check_trace(contracts, calls):
         if con is None:
             v.append(("R1", cid, "unknown tool %r" % name))
             continue
-        for e in check_schema(args, con.get("input_schema", {}), "args"):
+        input_errors = check_schema(args, con.get("input_schema", {}), "args")
+        for e in input_errors:
             v.append(("R2", cid, e))
         eff = con.get("side_effect")
         if eff in EXTERNAL and con.get("requires_confirmation", eff == "irreversible") and not c.get("confirmed_by"):
@@ -164,8 +166,10 @@ def check_trace(contracts, calls):
                 if not any(pid == c["retry_of"] for pid, _ in seen_effects.get(k, [])):
                     v.append(("R4", cid, "retries %s without idempotency_key" % c["retry_of"]))
             seen_effects.setdefault(k, []).append((cid, key))
+        output_errors = []
         if ok and "output_schema" in con:
-            for e in check_schema(res.get("output"), con["output_schema"], "output"):
+            output_errors = check_schema(res.get("output"), con["output_schema"], "output")
+            for e in output_errors:
                 v.append(("R5", cid, e))
         if con.get("mutates_input") is False:
             inputs = {args[f] for f in con.get("input_path_fields", []) if isinstance(args.get(f), str)}
@@ -173,16 +177,20 @@ def check_trace(contracts, calls):
             if hit:
                 v.append(("R6", cid, "contract says inputs are not modified, but wrote %s" % ", ".join(hit)))
         out_field = con.get("verify_target_field")
-        if out_field:
+        if out_field and ok and not input_errors and not output_errors:
             target = args.get(out_field)
-            for pid in list(pending_verify):
-                path, verifiers = pending_verify[pid]
-                if name in verifiers and target == path and ok:
+            if isinstance(target, str) and target.strip() and target in latest_write:
+                pid = latest_write[target]
+                if pid in pending_verify and name in pending_verify[pid][1]:
                     del pending_verify[pid]
-        if ok and eff in WRITE_EFFECTS and con.get("verify_with"):
+        if ok and eff in WRITE_EFFECTS:
             out = res.get("output")
             outp = out.get(con.get("output_path_field", "path")) if isinstance(out, dict) else None
-            pending_verify[cid] = (outp, set(con["verify_with"]))
+            # Even a write without verify_with supersedes the previous artifact.
+            if isinstance(outp, str) and outp.strip():
+                latest_write[outp] = cid
+            if con.get("verify_with"):
+                pending_verify[cid] = (outp, set(con["verify_with"]))
     for pid, (path, verifiers) in pending_verify.items():
         v.append(("R7", pid, "wrote %r but never verified it with %s" % (path, "/".join(sorted(verifiers)))))
     return v

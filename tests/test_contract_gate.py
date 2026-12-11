@@ -35,6 +35,40 @@ BOOL = {"op": "union", "a": "a.step", "b": "b.step", "out": "o.step"}
 OUT = {"path": "o.step", "volume": 1.0}
 
 
+class TestVerificationEvidence(unittest.TestCase):
+    def test_overwrite_only_verifies_latest(self):
+        calls = [call("first", "cad_boolean", BOOL, output=OUT),
+                 call("second", "cad_boolean", dict(BOOL, op="difference"), output=OUT),
+                 call("check", "check_manifold", {"path": "o.step"}, output={"manifold": True})]
+        self.assertEqual(rules(calls), [("R7", "first")])
+
+    def test_invalid_verifier_cannot_discharge_write(self):
+        calls = [call("w", "cad_boolean", BOOL, output=OUT),
+                 call("v", "check_manifold", {"path": "o.step"}, output={})]
+        self.assertEqual(rules(calls), [("R5", "v"), ("R7", "w")])
+
+    def test_no_path_is_not_a_match(self):
+        for path in (None, "", "  "):
+            calls = [call("w", "cad_boolean", BOOL, output=dict(OUT, path=path)),
+                     call("v", "check_manifold", {"path": path}, output={"manifold": True})]
+            self.assertIn(("R7", "w"), rules(calls))
+
+    def test_write_without_own_obligation_still_replaces_artifact(self):
+        tools = dict(CONTRACTS["tools"])
+        tools["replace"] = dict(tools["cad_boolean"], verify_with=[])
+        calls = [call("old", "cad_boolean", BOOL, output=OUT),
+                 call("new", "replace", BOOL, output=OUT),
+                 call("v", "check_manifold", {"path": "o.step"}, output={"manifold": True})]
+        errors = cg.check_trace({"tools": tools}, calls)
+        self.assertEqual([(r, cid) for r, cid, _ in errors], [("R7", "old")])
+
+    def test_interleaved_paths_are_independent(self):
+        calls = [call("a", "cad_boolean", BOOL, output=OUT),
+                 call("b", "cad_boolean", dict(BOOL, out="b"), output=dict(OUT, path="b")),
+                 call("v", "check_manifold", {"path": "o.step"}, output={"manifold": True})]
+        self.assertEqual(rules(calls), [("R7", "b")])
+
+
 class TestExamples(unittest.TestCase):
     def test_good_trace_clean(self):
         code, out, _ = run_cli(os.path.join(EX, "contracts.json"), os.path.join(EX, "good.jsonl"))
