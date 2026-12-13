@@ -57,13 +57,13 @@ See `examples/contracts.json` for the contract fields (`side_effect`, `idempoten
 python3 -m unittest discover -s tests -v
 ```
 
-21 tests; the bad example must produce exactly the 10 violations above. A malformed trace (args or result not an object) exits 2, never 1. A mutation check (10 mutants of the rule code) kills all 10.
+The bad example must produce exactly the 10 violations above. A malformed trace (args or result not an object) exits 2, never 1. An explicit retry must cite an earlier non-idempotent write with the same tool, JSON arguments and nonblank key. The example verifier requires a positive manifold result via its output schema. Declare equivalent success constraints for other tools.
 
 ## Limits
 
 - Not yet run against real agent logs (Claude Code, MCP clients); each needs a small adapter to this trace format.
 - JSON Schema subset only: no `$ref`, `oneOf`, `pattern`, `format`.
-- `confirmed_by` is checked for presence, not authenticity.
+- `confirmed_by` must be a nonblank string. The checker cannot authenticate the source.
 - Not benchmarked on large traces.
 
 ## Also in this repository
