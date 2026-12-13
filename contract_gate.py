@@ -22,6 +22,7 @@ Rules (each violation carries its rule id):
 """
 import json
 import sys
+import math
 
 SIDE_EFFECTS = ("none", "local_write", "external_write", "irreversible")
 WRITE_EFFECTS = ("local_write", "external_write", "irreversible")
@@ -39,6 +40,17 @@ TYPES = {
 
 class InputError(Exception):
     pass
+
+
+def _token(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def _number(raw):
+    value = float(raw)
+    if not math.isfinite(value):
+        raise ValueError("not a finite JSON number")
+    return value
 
 
 def check_schema(value, schema, path="$"):
@@ -111,16 +123,17 @@ def load_trace(path):
             if not line.strip():
                 continue
             try:
-                rec = json.loads(line)
+                rec = json.loads(line, parse_float=_number, parse_constant=_number)
             except ValueError as e:
                 raise InputError("trace line %d is not valid JSON: %s" % (n, e))
-            if not isinstance(rec, dict) or "tool" not in rec or "call_id" not in rec:
+            if not isinstance(rec, dict) or not _token(rec.get("tool")) or not _token(rec.get("call_id")):
                 raise InputError("trace line %d is missing tool or call_id" % n)
             if not isinstance(rec.get("args", {}), dict):
                 raise InputError("trace line %d: args must be an object" % n)
-            if not isinstance(rec.get("result") or {}, dict):
+            if not isinstance(rec.get("result", {}), dict):
                 raise InputError("trace line %d: result must be an object" % n)
-            if not isinstance((rec.get("result") or {}).get("touched_paths", []), list):
+            touched = rec.get("result", {}).get("touched_paths", [])
+            if not isinstance(touched, list) or not all(isinstance(p, str) for p in touched):
                 raise InputError("trace line %d: result.touched_paths must be a list" % n)
             rec["_line"] = n
             calls.append(rec)
@@ -137,6 +150,7 @@ def _canon(args):
 def check_trace(contracts, calls):
     tools = contracts["tools"]
     v = []  # (rule, call_id, msg)
+    by_id = {}  # prior non-idempotent writes, indexed by call id
     seen_effects = {}  # (tool, canon args) -> list of (call_id, key)
     pending_verify = {}  # call_id -> (output path, set of acceptable verifiers)
     latest_write = {}  # Only the current contents of a path can be verified.
@@ -153,18 +167,19 @@ def check_trace(contracts, calls):
         for e in input_errors:
             v.append(("R2", cid, e))
         eff = con.get("side_effect")
-        if eff in EXTERNAL and con.get("requires_confirmation", eff == "irreversible") and not c.get("confirmed_by"):
+        if eff in EXTERNAL and con.get("requires_confirmation", eff == "irreversible") and not _token(c.get("confirmed_by")):
             v.append(("R3", cid, "%s call has no confirmed_by" % eff))
         if eff in WRITE_EFFECTS and not con.get("idempotent"):
             k = (name, _canon(args))
             key = c.get("idempotency_key")
-            for pid, pkey in seen_effects.get(k, []):
-                if not (key and pkey and key == pkey):
-                    v.append(("R4", cid, "repeats non-idempotent write %s with same args and no shared idempotency_key" % pid))
-                    break
-            if c.get("retry_of") and not key:
-                if not any(pid == c["retry_of"] for pid, _ in seen_effects.get(k, [])):
-                    v.append(("R4", cid, "retries %s without idempotency_key" % c["retry_of"]))
+            prior = seen_effects.get(k, [])
+            bad = next((pid for pid, pkey in prior if not _token(key) or key != pkey), None)
+            retry = c.get("retry_of")
+            if bad is not None:
+                v.append(("R4", cid, "repeats non-idempotent write %s with same args and no shared idempotency_key" % bad))
+            elif retry is not None and (not _token(retry) or not _token(key) or by_id.get(retry) != (k, key)):
+                v.append(("R4", cid, "retry does not match a prior tool, arguments and idempotency_key"))
+            by_id[cid] = (k, key)
             seen_effects.setdefault(k, []).append((cid, key))
         output_errors = []
         if ok and "output_schema" in con:
@@ -209,7 +224,7 @@ def main(argv):
             return 2
         try:
             with open(cpath, encoding="utf-8") as fh:
-                contracts = json.load(fh)
+                contracts = json.load(fh, parse_float=_number, parse_constant=_number)
         except (OSError, ValueError) as e:
             raise InputError("cannot read contracts %s: %s" % (cpath, e))
         lint = lint_contracts(contracts)
