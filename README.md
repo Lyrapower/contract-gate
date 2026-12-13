@@ -70,6 +70,10 @@ python3 -m unittest discover -s tests -v
 
 [`claim-gate/`](claim-gate/) re-checks an agent's work report ("16/16 tests pass, wrote out.txt, the build exits 0") against what is actually there. `contract_gate` checks what the agent did against the contracts; `claim_gate` checks what it says it did. One file, no dependencies, its own README and tests.
 
+[`overfit-gate/`](overfit-gate/) checks whether a backtest winner is just the best of many tries: give it every variant the search tried, it computes the Deflated Sharpe Ratio and CSCV probability of backtest overfitting, and passes only if both clear. Zero dependencies, its own README and tests.
+
+[`effect-gate/`](effect-gate/) injects lost requests, lost responses and duplicate deliveries into a side-effecting tool adapter, and flags duplicate effects, false acknowledgements and failures the agent can't resolve. An adapter with idempotency keys but no reconciliation still fails. Zero dependencies, its own README and tests.
+
 ## License
 
 MIT
