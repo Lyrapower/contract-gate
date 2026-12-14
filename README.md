@@ -76,6 +76,8 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 [`universe-gate/`](universe-gate/) checks a backtest's universe and prices before the run: given point-in-time index membership, it flags names held before they joined and members dropped because they later died, plus unadjusted splits in the price series. Without membership history it reports unverifiable, not a pass. Zero dependencies, its own README and tests.
 
+[`repeat-gate/`](repeat-gate/) checks whether an agent passes the same task every time, not just once: from repeated eval runs it computes an unbiased pass^k per task (all k runs succeed) and blocks below your bar. Gaps in run ids, missing tasks or too few runs never count as a pass. Zero dependencies, its own README and tests.
+
 ## License
 
 MIT
