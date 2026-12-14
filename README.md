@@ -74,6 +74,8 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 [`effect-gate/`](effect-gate/) injects lost requests, lost responses and duplicate deliveries into a side-effecting tool adapter, and flags duplicate effects, false acknowledgements and failures the agent can't resolve. An adapter with idempotency keys but no reconciliation still fails. Zero dependencies, its own README and tests.
 
+[`universe-gate/`](universe-gate/) checks a backtest's universe and prices before the run: given point-in-time index membership, it flags names held before they joined and members dropped because they later died, plus unadjusted splits in the price series. Without membership history it reports unverifiable, not a pass. Zero dependencies, its own README and tests.
+
 ## License
 
 MIT
