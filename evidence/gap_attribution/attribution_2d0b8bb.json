@@ -1,0 +1,74 @@
+{
+ "gap_attribution": "1.0",
+ "verdict": "PASS",
+ "mutants": 38,
+ "first_round_caught": 26,
+ "first_round_survivors": [
+  "bool counts as integer",
+  "minimum inclusive flipped",
+  "minLength off",
+  "array items unchecked",
+  "unknown schema type accepted",
+  "bad side_effect accepted",
+  "non-bool idempotent accepted",
+  "unknown verifier accepted",
+  "blank tool accepted",
+  "blank key counts as shared",
+  "idempotent tools also checked",
+  "verify by any tool"
+ ],
+ "full_round_survivors": [],
+ "gap_tests": [
+  "test_mutation_gaps.Schema.test_bool_is_not_integer",
+  "test_mutation_gaps.Schema.test_minimum_is_inclusive",
+  "test_mutation_gaps.Schema.test_min_length",
+  "test_mutation_gaps.Schema.test_array_items_are_checked",
+  "test_mutation_gaps.Schema.test_unknown_schema_type_is_bad_input",
+  "test_mutation_gaps.Lint.test_unknown_side_effect",
+  "test_mutation_gaps.Lint.test_idempotent_must_be_boolean",
+  "test_mutation_gaps.Lint.test_verify_with_unknown_tool",
+  "test_mutation_gaps.Trace.test_blank_tool_name_is_bad_input",
+  "test_mutation_gaps.Trace.test_blank_idempotency_key_is_not_shared",
+  "test_mutation_gaps.Trace.test_idempotent_write_may_repeat",
+  "test_mutation_gaps.Trace.test_only_declared_verifier_discharges_write"
+ ],
+ "matrix": {
+  "bool counts as integer": [
+   "test_mutation_gaps.Schema.test_bool_is_not_integer"
+  ],
+  "minimum inclusive flipped": [
+   "test_mutation_gaps.Schema.test_minimum_is_inclusive"
+  ],
+  "minLength off": [
+   "test_mutation_gaps.Schema.test_min_length"
+  ],
+  "array items unchecked": [
+   "test_mutation_gaps.Schema.test_array_items_are_checked"
+  ],
+  "unknown schema type accepted": [
+   "test_mutation_gaps.Schema.test_unknown_schema_type_is_bad_input"
+  ],
+  "bad side_effect accepted": [
+   "test_mutation_gaps.Lint.test_unknown_side_effect"
+  ],
+  "non-bool idempotent accepted": [
+   "test_mutation_gaps.Lint.test_idempotent_must_be_boolean"
+  ],
+  "unknown verifier accepted": [
+   "test_mutation_gaps.Lint.test_verify_with_unknown_tool"
+  ],
+  "blank tool accepted": [
+   "test_mutation_gaps.Trace.test_blank_tool_name_is_bad_input"
+  ],
+  "blank key counts as shared": [
+   "test_mutation_gaps.Trace.test_blank_idempotency_key_is_not_shared"
+  ],
+  "idempotent tools also checked": [
+   "test_mutation_gaps.Trace.test_idempotent_write_may_repeat"
+  ],
+  "verify by any tool": [
+   "test_mutation_gaps.Trace.test_only_declared_verifier_discharges_write"
+  ]
+ },
+ "problems": []
+}

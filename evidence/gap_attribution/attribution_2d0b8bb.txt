@@ -1,0 +1,14 @@
+first round: 26/38 caught; full round survivors: 0
+  bool counts as integer                           killed by test_bool_is_not_integer
+  minimum inclusive flipped                        killed by test_minimum_is_inclusive
+  minLength off                                    killed by test_min_length
+  array items unchecked                            killed by test_array_items_are_checked
+  unknown schema type accepted                     killed by test_unknown_schema_type_is_bad_input
+  bad side_effect accepted                         killed by test_unknown_side_effect
+  non-bool idempotent accepted                     killed by test_idempotent_must_be_boolean
+  unknown verifier accepted                        killed by test_verify_with_unknown_tool
+  blank tool accepted                              killed by test_blank_tool_name_is_bad_input
+  blank key counts as shared                       killed by test_blank_idempotency_key_is_not_shared
+  idempotent tools also checked                    killed by test_idempotent_write_may_repeat
+  verify by any tool                               killed by test_only_declared_verifier_discharges_write
+PASS
