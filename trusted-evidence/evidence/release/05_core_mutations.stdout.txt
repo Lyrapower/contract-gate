@@ -1,0 +1,1 @@
+{"total": 38, "killed": 38, "survived": 0, "invalid": 0, "all_killed": true, "acceptance_assertion_exposures": 37, "source_unchanged": true, "tests_unchanged": true}

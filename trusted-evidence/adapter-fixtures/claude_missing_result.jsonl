@@ -1,0 +1,1 @@
+{"hook_event_name": "PreToolUse", "permission_mode": "default", "session_id": "session", "tool_input": {"content": "hello", "file_path": "/example/out.txt"}, "tool_name": "Write", "tool_use_id": "t1", "transcript_path": "/not/read/by/adapter.jsonl"}

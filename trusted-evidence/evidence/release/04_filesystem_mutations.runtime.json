@@ -1,0 +1,35 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "/tmp/contract-gate-reproduce-2kt7_jtw/repo/mutate_evidence_fs.py",
+    "--output",
+    "/workspace/scratch/afe9ee0603ee/reproduction-run-integration/fs_mutations.json"
+  ],
+  "cwd": "/tmp/contract-gate-reproduce-2kt7_jtw/repo",
+  "duration_seconds": 1.919612,
+  "finished_at_utc": "2026-12-20T17:51:32.061379+00:00",
+  "portable_command": "python3 -I -B mutate_evidence_fs.py --output OUTPUT/fs_mutations.json",
+  "returncode": 0,
+  "stage": "filesystem_mutations",
+  "started_at_utc": "2026-12-20T17:51:30.141776+00:00",
+  "stderr": "",
+  "stderr_bytes": 0,
+  "stderr_file": "04_filesystem_mutations.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "FS01 KILLED accept multiple hardlinks\nFS02 KILLED skip consumption revalidation\nFS03 KILLED compare consumption content only, ignoring file identity\nFS04 KILLED allow a real parent-directory escape\nFS05 KILLED skip same-inode read stability check\nFS06 KILLED skip final artifact pathname binding\nFS07 KILLED skip directory binding validation\nFS08 KILLED reject a valid artifact exactly at the size limit\nFS09 KILLED hash empty bytes instead of actual contents\nFS10 KILLED skip aggregate byte limits\nFS11 KILLED skip regular-file count limit\nFS12 KILLED remove the empty-directory inventory bound\nFS13 KILLED omit final revalidation of previously scanned files\nFS14 KILLED ignore symlinks in a full-tree inventory\nFS15 KILLED ignore FIFOs and other special entries in a full-tree inventory\nFS16 KILLED omit directory membership reconciliation\n{\"status\": \"ALL_TARGETED_MUTANTS_KILLED\", \"killed\": 16, \"total\": 16}\n",
+  "stdout_bytes": 911,
+  "stdout_file": "04_filesystem_mutations.stdout.txt",
+  "stdout_sha256": "c90680b69bb428ec41a2bc7bc265285e37ffd56b592e42a5f441d22c81756136",
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "validated": true,
+  "validation": {
+    "counting": "Extended assertion-only mutation harness.",
+    "killed": 16,
+    "report_file": "fs_mutations.json",
+    "report_sha256": "1fca0b305170ec6f617348cfd7d49bd0edeaf4aaf386e200ddcf0b2c1e5358ac",
+    "total": 16
+  }
+}

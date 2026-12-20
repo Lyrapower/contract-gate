@@ -1,0 +1,106 @@
+contract-gate 可信执行证据扩展｜交付与验收记录
+日期：2026-12-20（America/Los_Angeles）
+
+本次交付：零第三方依赖、独立严格验证入口、向后兼容的增量扩展；没有推送 GitHub，没有创建 PR，没有发送维护者消息。
+本地运行状态：LOCAL_CHECKS_VERIFIED。
+完整生产部署状态：NOT YET ACCEPTED。
+
+1. 基线与外部反馈
+
+固定源码提交：169980fe9b39798ed17345657a5943676fb15bd5
+contract_gate.py Git blob：4a29d4fc8dc668ffaaf2b157e21ebd87bd8d01ba
+contract_gate.py SHA-256：66985018d929c6384364c48e7fefa942d9f96fa9f4da5f5baa759942c4ba7b3f
+76 个上游文件全部按 Git blob 校验，逐字节保持不变；打包前重新读取 main，仍为上述提交。
+
+维护者 12 月 19 日反馈明确把项目定位为执行后检查已记录事件，trace 完整性和“记录中的检查是否代表真实验证”仍取决于集成。这不是生产安全认证。本次保留这个边界，并补充可以真实运行的独立证据层。
+源码：https://github.com/Lyrapower/contract-gate/blob/169980fe9b39798ed17345657a5943676fb15bd5/contract_gate.py
+反馈：https://github.com/scadastrangelove/awesome-ai-security-tools/pull/372#issuecomment-7864721757
+Watchlist：https://github.com/scadastrangelove/awesome-ai-security-tools/blob/cfb1518b824eed93d37a73544b798e18d8b0b732/WATCHLIST.md#L99
+
+2. 实现内容
+
+evidence_gate.py：独立严格 CLI/API。外部固定 policy/run/challenge/contracts/root；事件顺序与封存数量/链头；三种角色的认证；每次授权精确绑定 call_id/tool/args/有效期；实际执行结果；独立验证；原 C1/R1–R7 检查；完成声明对账；一次性交付。
+
+evidence_fs.py：逐级 descriptor-relative / no-follow 读取。绑定 dev、ino、size、mtime_ns、ctime_ns、mode、nlink 和 SHA-256。拒绝路径穿越、symlink、hardlink、FIFO/非普通文件、过大输入和读取期间变化。read_verified 返回实际验证的不可变 bytes。
+
+evidence_collector.py：受信进程集成参考。真实子进程写文件，另一真实子进程按执行前固定的内容要求验证；记录原始返回码、stdout/stderr、PID、时间与证据。不存在给任意导入日志自动签成可信记录的 CLI。
+
+contract_gate_adapters.py：Claude hook 与 MCP 消息关联接口。处理丢失/重复/孤立结果、会话与子代理隔离、typed request IDs、失败/拒绝、Stop 后后台任务、MCP input_required 等。所有导入结果仍是 NOT YET ACCEPTED，trusted_collection/authorization_granted/completion_accepted 均为 false。结构有效只表示可解析和可关联。
+
+3. 实际运行结果
+
+运行环境：Linux-6.18.64-x86_64-with-glibc2.41
+Python：3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]
+完整离线复现时长：139.86 秒。
+完整验证阶段：10/10；执行期间源码与测试字节保持不变。
+
+上游身份校验：76/76。
+原 contract-gate 测试：37/37。
+新增扩展测试：200/200（核心94、文件系统35、适配器53、采集器18）；零失败、零错误、零跳过。
+最新 tamper-gate 回归：20/20。
+合计实际测试方法：257 个。
+
+新增核心源码 mutants：38/38 被运行期断言检出。
+新增文件系统源码 mutants：16/16 被运行期断言检出。
+以上 54 个新 mutants：0 survived，0 invalid；语法错误、导入失败、普通测试 errors 和超时不计为击杀。
+原 contract-gate mutation runner：38/38；原 tamper-gate mutation runner：36/36。这两组保留上游“测试非零退出即 caught”的计数口径，属于兼容性证据，不与新增 assertion-only 口径混同。
+
+真实 smoke：5/5。实际 writer/verifier 子进程、严格 CLI 验证、首次消费成功、同状态目录重放拒绝、验证后篡改再消费拒绝。
+基线：六类已知证据缺口加一个正常对照，共7个实际 CLI 场景；原入口均返回0。原入口返回0仍只说明记录中的规则无冲突，不能成为可信完成证明。
+
+4. 六项重点的实现与界限
+
+日志遗漏：外部固定计划 + 独立封存 count/head + seq/previous + 调用/结果清单对账；检测已封存记录删除、截断、换序、拼接，以及普通文件清单内持久化的漏记修改。采集器从未观察到的操作不能由哈希链倒推出。
+
+空 trace：必须有非空计划、明确产物要求、start/end/claim、所有必要结果和独立验证。空输入不能变成完成。
+
+伪造授权：日志中的 confirmed_by、permission_mode、allow、trusted=true 都不是授权。需要外部 authority 角色的认证、精确参数和有效期，并在 dispatch 前存在，只能消费一次。参考 demo 的授权来自操作方预选计划，不冒称真实人类交互确认。
+
+文件身份替换：同一路径换成不同 inode，即使内容完全相同，也会拒绝；同 inode 内容改写也会拒绝。读取期间校验每一级路径与已打开 descriptor 的绑定。
+
+验证后篡改：验证阶段重读当前普通文件清单；消费阶段重新读取完整身份和内容。只有返回的不可变 bytes 具有此次消费保证。调用方若自行重新打开路径，就不再使用这个保证。
+
+False completion：结果必须满足执行前由操作方固定的内容 predicate。仅有文件存在、匹配的事后 hash、result.status=ok、零退出或模型自述均不够。声明完成前必须所有预期调用及独立检查完成。
+
+5. 必须保留的 NOT YET ACCEPTED
+
+— 真实 Claude Code hook 部署、错误时强制阻断和真实 MCP transport 拦截；本次适配器验证使用明确标注的合成日志。
+— 同 UID 恶意进程隔离与独立管理的三方签发服务；参考 harness 持有三组角色密钥，进程分离不等于安全隔离。
+— 全局 shadow executor / 所有进程、网络、临时写入再恢复、只读动作以及树外副作用的完整观察。
+— 仅新增/删除空目录、仅修改目录权限等目录级持久变化。实际复现已保存：这类变化仍可得到已声明的 artifact 范围验证；没有把它伪报为已拦截。
+— 远程或不可逆副作用已完成；本地文件不足以证明远端事实，严格入口返回 EXTERNAL_EFFECT_UNVERIFIED / NOT YET ACCEPTED。
+— 任意语义任务完成、动态重试/重新规划、大规模性能，以及本次没有实际运行的 macOS/Windows/手机平台。
+
+严格成功结果是 VERIFIED_SCOPED，accepted=true，scope=declared-artifacts，global_execution_complete=false。这是有范围的本地证据验证，不能转述为全系统已经完成。
+
+6. 可信采集部署边界
+
+policy、contracts、角色密钥、解释器、验证器源码、测试 oracle、持久 replay state 必须由操作方控制，放在 agent 无法写入/窃取的信任域。目录在 workspace 外、chmod0700 或三把不同密钥，本身并不证明同 UID 隔离。
+Recorder 只能用于受信执行边界，不能作为 agent 可任意调用的签发接口。给导入日志补签只能认证收到的字节，不能补造完整采集。
+HMAC 使用 Python 标准库；这是共享密钥认证，不是公开可验证签名或第三方认证。ZIP 不包含运行时密钥。复现会生成新 challenge、新密钥和新文件身份；归档 receipt 不能拿来重放实际生产任务。
+
+7. 一次性复现
+
+解压后进入 contract-gate-trusted-evidence 目录，运行：
+
+python3 -I -B trusted-evidence/reproduce.py --output ../contract-gate-evidence-run
+
+目标输出目录必须不存在或为空，防止覆盖旧证据。全过程离线，零 pip 依赖。
+只运行实际执行链路：
+
+python3 -I -B trusted-evidence/demo.py --evidence ../contract-gate-smoke.json
+
+原入口和测试命令保持原样；新测试位于 trusted-evidence/tests，不影响上游 mutation runner。集成时最终验收应调用严格入口；只运行旧 CLI 仍是 trace-only 检查。
+
+8. ZIP 内容与证据位置
+
+包含固定提交的完整源码快照、所有新增实现、原测试与新增测试、合成 adapter fixtures、可应用的增量 patch、协议/威胁模型/边界文档、完整 runtime/mutation 日志及逐文件校验清单。
+主要结果：trusted-evidence/evidence/release/summary.json。
+被测源码身份：trusted-evidence/evidence/release/source_inventory.json。
+真实执行：trusted-evidence/evidence/release/smoke.json。
+mutation：trusted-evidence/evidence/release/core_mutations.json、fs_mutations.json 及对应日志。
+目录边界负面证据：trusted-evidence/evidence/directory_scope_limit.json。
+包内容：RELEASE_MANIFEST.json。
+配套 Verification.json 记录最终 ZIP 的 SHA-256、真实解压 smoke、增量 patch 应用与回归结果。
+
+没有自动推送，也没有把未经部署验证的能力标为 COMPLETE、READY、SEALED 或生产 PASS。

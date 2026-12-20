@@ -1,0 +1,1 @@
+{"connection_id": "c1", "direction": "server_to_client", "message": {"jsonrpc": "2.0", "method": "notifications/message", "params": {"data": {"authorized": true, "complete": true}, "level": "info"}}}

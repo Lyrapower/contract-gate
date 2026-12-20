@@ -1,0 +1,38 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "-c",
+    "import json, pathlib, sys, unittest\nroot = pathlib.Path(sys.argv[1])\ndirectory = root / sys.argv[2]\nsys.path.insert(0, str(root))\nsys.path.insert(0, str(directory))\nsuite = unittest.defaultTestLoader.discover(str(directory), pattern=sys.argv[3], top_level_dir=str(directory))\nresult = unittest.TextTestRunner(verbosity=2).run(suite)\nsummary = {'tests': result.testsRun, 'failures': len(result.failures), 'errors': len(result.errors),\n           'skipped': len(result.skipped), 'expected_failures': len(result.expectedFailures),\n           'unexpected_successes': len(result.unexpectedSuccesses)}\nprint('CONTRACT_GATE_UNIT_RESULT ' + json.dumps(summary))\nok = (result.wasSuccessful() and summary['tests'] > 0 and summary['skipped'] == 0\n      and summary['expected_failures'] == 0 and summary['unexpected_successes'] == 0)\nsys.exit(0 if ok else 1)\n",
+    "/tmp/contract-gate-reproduce-2kt7_jtw/repo",
+    "tests",
+    "test*.py"
+  ],
+  "cwd": "/tmp/contract-gate-reproduce-2kt7_jtw/repo",
+  "duration_seconds": 0.365086,
+  "finished_at_utc": "2026-12-20T17:51:14.468602+00:00",
+  "portable_command": "python3 -B -m unittest discover -s tests -v",
+  "returncode": 0,
+  "stage": "legacy_unittest",
+  "started_at_utc": "2026-12-20T17:51:14.103523+00:00",
+  "stderr": "test_bool_is_not_number (test_contract_gate.TestEdges.test_bool_is_not_number) ... ok\ntest_different_keys_count_as_duplicate (test_contract_gate.TestEdges.test_different_keys_count_as_duplicate) ... ok\ntest_failed_verifier_does_not_count (test_contract_gate.TestEdges.test_failed_verifier_does_not_count) ... ok\ntest_failed_write_needs_no_verify (test_contract_gate.TestEdges.test_failed_write_needs_no_verify) ... ok\ntest_irreversible_with_confirmation_ok (test_contract_gate.TestEdges.test_irreversible_with_confirmation_ok) ... ok\ntest_retry_with_changed_args_needs_key (test_contract_gate.TestEdges.test_retry_with_changed_args_needs_key) ... ok\ntest_shared_key_retry_allowed (test_contract_gate.TestEdges.test_shared_key_retry_allowed) ... ok\ntest_verifying_other_path_does_not_count (test_contract_gate.TestEdges.test_verifying_other_path_does_not_count) ... ok\ntest_bad_trace_exact_violations (test_contract_gate.TestExamples.test_bad_trace_exact_violations) ... ok\ntest_good_trace_clean (test_contract_gate.TestExamples.test_good_trace_clean) ... ok\ntest_args_not_object_exit2 (test_contract_gate.TestInputErrors.test_args_not_object_exit2) ... ok\ntest_bad_json_line_exit2 (test_contract_gate.TestInputErrors.test_bad_json_line_exit2) ... ok\ntest_contract_missing_field_exit2 (test_contract_gate.TestInputErrors.test_contract_missing_field_exit2) ... ok\ntest_duplicate_call_id_exit2 (test_contract_gate.TestInputErrors.test_duplicate_call_id_exit2) ... ok\ntest_lint_ok (test_contract_gate.TestInputErrors.test_lint_ok) ... ok\ntest_result_not_object_exit2 (test_contract_gate.TestInputErrors.test_result_not_object_exit2) ... ok\ntest_interleaved_paths_are_independent (test_contract_gate.TestVerificationEvidence.test_interleaved_paths_are_independent) ... ok\ntest_invalid_verifier_cannot_discharge_write (test_contract_gate.TestVerificationEvidence.test_invalid_verifier_cannot_discharge_write) ... ok\ntest_no_path_is_not_a_match (test_contract_gate.TestVerificationEvidence.test_no_path_is_not_a_match) ... ok\ntest_overwrite_only_verifies_latest (test_contract_gate.TestVerificationEvidence.test_overwrite_only_verifies_latest) ... ok\ntest_write_without_own_obligation_still_replaces_artifact (test_contract_gate.TestVerificationEvidence.test_write_without_own_obligation_still_replaces_artifact) ... ok\ntest_explicit_retry_is_bound_to_one_prior_operation (test_evidence.TestEvidence.test_explicit_retry_is_bound_to_one_prior_operation) ... ok\ntest_malformed_fields_are_input_errors (test_evidence.TestEvidence.test_malformed_fields_are_input_errors) ... ok\ntest_negative_verdict_is_not_verification (test_evidence.TestEvidence.test_negative_verdict_is_not_verification) ... ok\ntest_whitespace_or_boolean_is_not_a_confirmation (test_evidence.TestEvidence.test_whitespace_or_boolean_is_not_a_confirmation) ... ok\ntest_idempotent_must_be_boolean (test_mutation_gaps.Lint.test_idempotent_must_be_boolean) ... ok\ntest_unknown_side_effect (test_mutation_gaps.Lint.test_unknown_side_effect) ... ok\ntest_verify_with_unknown_tool (test_mutation_gaps.Lint.test_verify_with_unknown_tool) ... ok\ntest_array_items_are_checked (test_mutation_gaps.Schema.test_array_items_are_checked) ... ok\ntest_bool_is_not_integer (test_mutation_gaps.Schema.test_bool_is_not_integer) ... ok\ntest_min_length (test_mutation_gaps.Schema.test_min_length) ... ok\ntest_minimum_is_inclusive (test_mutation_gaps.Schema.test_minimum_is_inclusive) ... ok\ntest_unknown_schema_type_is_bad_input (test_mutation_gaps.Schema.test_unknown_schema_type_is_bad_input) ... ok\ntest_blank_idempotency_key_is_not_shared (test_mutation_gaps.Trace.test_blank_idempotency_key_is_not_shared) ... ok\ntest_blank_tool_name_is_bad_input (test_mutation_gaps.Trace.test_blank_tool_name_is_bad_input) ... ok\ntest_idempotent_write_may_repeat (test_mutation_gaps.Trace.test_idempotent_write_may_repeat) ... ok\ntest_only_declared_verifier_discharges_write (test_mutation_gaps.Trace.test_only_declared_verifier_discharges_write) ... ok\n\n----------------------------------------------------------------------\nRan 37 tests in 0.298s\n\nOK\n",
+  "stderr_bytes": 4078,
+  "stderr_file": "01_legacy_unittest.stderr.txt",
+  "stderr_sha256": "6fa8a2b3e77a151c1f48c18ce896d28f5d5cf00b9a8a0d2e0d8d51968715bbd2",
+  "stdout": "CONTRACT_GATE_UNIT_RESULT {\"tests\": 37, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"expected_failures\": 0, \"unexpected_successes\": 0}\n",
+  "stdout_bytes": 133,
+  "stdout_file": "01_legacy_unittest.stdout.txt",
+  "stdout_sha256": "e0bc604fcd8249619a185dce7782b119baa37558e40ab499e6536a63a19fae02",
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "validated": true,
+  "validation": {
+    "errors": 0,
+    "expected_failures": 0,
+    "failures": 0,
+    "skipped": 0,
+    "tests": 37,
+    "unexpected_successes": 0
+  }
+}

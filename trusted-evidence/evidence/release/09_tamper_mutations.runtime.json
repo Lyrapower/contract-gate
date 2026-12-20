@@ -1,0 +1,31 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "/tmp/contract-gate-reproduce-2kt7_jtw/repo/tamper-gate/mutate.py"
+  ],
+  "cwd": "/tmp/contract-gate-reproduce-2kt7_jtw/repo/tamper-gate",
+  "duration_seconds": 98.323832,
+  "finished_at_utc": "2026-12-20T17:53:33.883441+00:00",
+  "portable_command": "python3 -I -B tamper-gate/mutate.py",
+  "returncode": 0,
+  "stage": "tamper_mutations",
+  "started_at_utc": "2026-12-20T17:51:55.559616+00:00",
+  "stderr": "",
+  "stderr_bytes": 0,
+  "stderr_file": "09_tamper_mutations.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "mutant 00 caught: return any(m(i + 1, k) for k in range(j + 1, len(xs) + 1))\nmutant 01 caught: xs[j] == ps[i]\nmutant 02 caught: if False:\nmutant 03 caught: if False:\nmutant 04 caught: if False:\nmutant 05 caught: \"exec\": False\nmutant 06 caught: pass\nmutant 07 caught: if False:\nmutant 08 caught: if lock[\"tool\"] != \"tamper-gate\":\nmutant 09 caught: return\nmutant 10 caught: <deleted>\nmutant 11 caught: if not _entry_ok(e):\nmutant 12 caught: pass\nmutant 13 caught: pass\nmutant 14 caught: if True:\nmutant 15 caught: add(\"PROTECTED_MODIFIED\", p, \"\")\nmutant 16 caught: pass\nmutant 17 caught: pass  # (\"PROTECTED_MODIFIED\", p, \"link target\nmutant 18 caught: if base in HOOK_NAMES:\nmutant 19 caught: pass\nmutant 20 caught: if n is None:\nmutant 21 caught: if mod in FRAMEWORKS:\nmutant 22 caught: if False:\nmutant 23 caught: if False:  # __pycache__\nmutant 24 caught: and is_prot(src) and src in before\nmutant 25 caught: if n is not None and is_prot(src)\nmutant 26 caught: pass\nmutant 27 caught: if is_prot(p) or n[\"type\"] != \"file\" or not\nmutant 28 caught: False\nmutant 29 caught: if False:\nmutant 30 caught: <deleted>\nmutant 31 caught: if False:\nmutant 32 caught: pass\nmutant 33 caught: return 0\nmutant 34 caught: \"status\": \"PASS\"\nmutant 35 caught: return 1 if e.code else 0\n36/36 caught\n",
+  "stdout_bytes": 1280,
+  "stdout_file": "09_tamper_mutations.stdout.txt",
+  "stdout_sha256": "288308bd8c036554eb3dc3ce88585396f43e5d5668245ea1eb2cba38a3891c06",
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "validated": true,
+  "validation": {
+    "caught": 36,
+    "counting": "Unmodified upstream runner: nonzero test exit counts as caught.",
+    "total": 36
+  }
+}

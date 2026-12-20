@@ -1,0 +1,7 @@
+{
+  "checked_at_utc": "2026-12-20T17:56:06.673587+00:00",
+  "current_main": "169980fe9b39798ed17345657a5943676fb15bd5",
+  "observation": "GitHub connector main branch re-read before packaging; same exact commit.",
+  "pinned_base_matches_current_main": true,
+  "repository": "https://github.com/Lyrapower/contract-gate"
+}

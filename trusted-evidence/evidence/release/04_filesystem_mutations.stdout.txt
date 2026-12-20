@@ -1,0 +1,17 @@
+FS01 KILLED accept multiple hardlinks
+FS02 KILLED skip consumption revalidation
+FS03 KILLED compare consumption content only, ignoring file identity
+FS04 KILLED allow a real parent-directory escape
+FS05 KILLED skip same-inode read stability check
+FS06 KILLED skip final artifact pathname binding
+FS07 KILLED skip directory binding validation
+FS08 KILLED reject a valid artifact exactly at the size limit
+FS09 KILLED hash empty bytes instead of actual contents
+FS10 KILLED skip aggregate byte limits
+FS11 KILLED skip regular-file count limit
+FS12 KILLED remove the empty-directory inventory bound
+FS13 KILLED omit final revalidation of previously scanned files
+FS14 KILLED ignore symlinks in a full-tree inventory
+FS15 KILLED ignore FIFOs and other special entries in a full-tree inventory
+FS16 KILLED omit directory membership reconciliation
+{"status": "ALL_TARGETED_MUTANTS_KILLED", "killed": 16, "total": 16}

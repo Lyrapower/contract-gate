@@ -1,0 +1,37 @@
+mutant 00 caught: return any(m(i + 1, k) for k in range(j + 1, len(xs) + 1))
+mutant 01 caught: xs[j] == ps[i]
+mutant 02 caught: if False:
+mutant 03 caught: if False:
+mutant 04 caught: if False:
+mutant 05 caught: "exec": False
+mutant 06 caught: pass
+mutant 07 caught: if False:
+mutant 08 caught: if lock["tool"] != "tamper-gate":
+mutant 09 caught: return
+mutant 10 caught: <deleted>
+mutant 11 caught: if not _entry_ok(e):
+mutant 12 caught: pass
+mutant 13 caught: pass
+mutant 14 caught: if True:
+mutant 15 caught: add("PROTECTED_MODIFIED", p, "")
+mutant 16 caught: pass
+mutant 17 caught: pass  # ("PROTECTED_MODIFIED", p, "link target
+mutant 18 caught: if base in HOOK_NAMES:
+mutant 19 caught: pass
+mutant 20 caught: if n is None:
+mutant 21 caught: if mod in FRAMEWORKS:
+mutant 22 caught: if False:
+mutant 23 caught: if False:  # __pycache__
+mutant 24 caught: and is_prot(src) and src in before
+mutant 25 caught: if n is not None and is_prot(src)
+mutant 26 caught: pass
+mutant 27 caught: if is_prot(p) or n["type"] != "file" or not
+mutant 28 caught: False
+mutant 29 caught: if False:
+mutant 30 caught: <deleted>
+mutant 31 caught: if False:
+mutant 32 caught: pass
+mutant 33 caught: return 0
+mutant 34 caught: "status": "PASS"
+mutant 35 caught: return 1 if e.code else 0
+36/36 caught

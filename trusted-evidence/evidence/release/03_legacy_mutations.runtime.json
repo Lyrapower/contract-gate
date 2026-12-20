@@ -1,0 +1,31 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "/tmp/contract-gate-reproduce-2kt7_jtw/repo/mutate.py"
+  ],
+  "cwd": "/tmp/contract-gate-reproduce-2kt7_jtw/repo",
+  "duration_seconds": 13.801789,
+  "finished_at_utc": "2026-12-20T17:51:30.140623+00:00",
+  "portable_command": "python3 -I -B mutate.py",
+  "returncode": 0,
+  "stage": "legacy_mutations",
+  "started_at_utc": "2026-12-20T17:51:16.338840+00:00",
+  "stderr": "",
+  "stderr_bytes": 0,
+  "stderr_file": "03_legacy_mutations.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "caught   bool counts as integer\ncaught   bool counts as number\ncaught   type check off\ncaught   enum off\ncaught   minimum inclusive flipped\ncaught   maximum off\ncaught   minLength off\ncaught   required off\ncaught   nested properties unchecked\ncaught   extra fields allowed\ncaught   array items unchecked\ncaught   unknown schema type accepted\ncaught   missing field not linted\ncaught   bad side_effect accepted\ncaught   non-bool idempotent accepted\ncaught   unknown verifier accepted\ncaught   non-object args accepted\ncaught   non-object result accepted\ncaught   duplicate call_id accepted\ncaught   NaN accepted\ncaught   blank tool accepted\ncaught   unknown tool skipped silently\ncaught   R3 off\ncaught   blank confirmed_by accepted\ncaught   irreversible needs no confirmation by default\ncaught   R4 repeat off\ncaught   blank key counts as shared\ncaught   retry check off\ncaught   idempotent tools also checked\ncaught   R5 off\ncaught   R6 off\ncaught   R7 never reported\ncaught   verify by any tool\ncaught   failed verify counts\ncaught   verify of stale write counts\ncaught   violations exit 0\ncaught   lint failure exit 1\ncaught   input error exit 1\n38/38 caught\n",
+  "stdout_bytes": 1162,
+  "stdout_file": "03_legacy_mutations.stdout.txt",
+  "stdout_sha256": "16f5b2ff4332a1fe79c51394a06ed3ed622e8d01e1c50fa6d29b1889ccf9b2a1",
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "validated": true,
+  "validation": {
+    "caught": 38,
+    "counting": "Unmodified upstream runner: nonzero test exit counts as caught.",
+    "total": 38
+  }
+}

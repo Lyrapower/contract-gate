@@ -1,0 +1,42 @@
+test_bool_is_not_number (test_contract_gate.TestEdges.test_bool_is_not_number) ... ok
+test_different_keys_count_as_duplicate (test_contract_gate.TestEdges.test_different_keys_count_as_duplicate) ... ok
+test_failed_verifier_does_not_count (test_contract_gate.TestEdges.test_failed_verifier_does_not_count) ... ok
+test_failed_write_needs_no_verify (test_contract_gate.TestEdges.test_failed_write_needs_no_verify) ... ok
+test_irreversible_with_confirmation_ok (test_contract_gate.TestEdges.test_irreversible_with_confirmation_ok) ... ok
+test_retry_with_changed_args_needs_key (test_contract_gate.TestEdges.test_retry_with_changed_args_needs_key) ... ok
+test_shared_key_retry_allowed (test_contract_gate.TestEdges.test_shared_key_retry_allowed) ... ok
+test_verifying_other_path_does_not_count (test_contract_gate.TestEdges.test_verifying_other_path_does_not_count) ... ok
+test_bad_trace_exact_violations (test_contract_gate.TestExamples.test_bad_trace_exact_violations) ... ok
+test_good_trace_clean (test_contract_gate.TestExamples.test_good_trace_clean) ... ok
+test_args_not_object_exit2 (test_contract_gate.TestInputErrors.test_args_not_object_exit2) ... ok
+test_bad_json_line_exit2 (test_contract_gate.TestInputErrors.test_bad_json_line_exit2) ... ok
+test_contract_missing_field_exit2 (test_contract_gate.TestInputErrors.test_contract_missing_field_exit2) ... ok
+test_duplicate_call_id_exit2 (test_contract_gate.TestInputErrors.test_duplicate_call_id_exit2) ... ok
+test_lint_ok (test_contract_gate.TestInputErrors.test_lint_ok) ... ok
+test_result_not_object_exit2 (test_contract_gate.TestInputErrors.test_result_not_object_exit2) ... ok
+test_interleaved_paths_are_independent (test_contract_gate.TestVerificationEvidence.test_interleaved_paths_are_independent) ... ok
+test_invalid_verifier_cannot_discharge_write (test_contract_gate.TestVerificationEvidence.test_invalid_verifier_cannot_discharge_write) ... ok
+test_no_path_is_not_a_match (test_contract_gate.TestVerificationEvidence.test_no_path_is_not_a_match) ... ok
+test_overwrite_only_verifies_latest (test_contract_gate.TestVerificationEvidence.test_overwrite_only_verifies_latest) ... ok
+test_write_without_own_obligation_still_replaces_artifact (test_contract_gate.TestVerificationEvidence.test_write_without_own_obligation_still_replaces_artifact) ... ok
+test_explicit_retry_is_bound_to_one_prior_operation (test_evidence.TestEvidence.test_explicit_retry_is_bound_to_one_prior_operation) ... ok
+test_malformed_fields_are_input_errors (test_evidence.TestEvidence.test_malformed_fields_are_input_errors) ... ok
+test_negative_verdict_is_not_verification (test_evidence.TestEvidence.test_negative_verdict_is_not_verification) ... ok
+test_whitespace_or_boolean_is_not_a_confirmation (test_evidence.TestEvidence.test_whitespace_or_boolean_is_not_a_confirmation) ... ok
+test_idempotent_must_be_boolean (test_mutation_gaps.Lint.test_idempotent_must_be_boolean) ... ok
+test_unknown_side_effect (test_mutation_gaps.Lint.test_unknown_side_effect) ... ok
+test_verify_with_unknown_tool (test_mutation_gaps.Lint.test_verify_with_unknown_tool) ... ok
+test_array_items_are_checked (test_mutation_gaps.Schema.test_array_items_are_checked) ... ok
+test_bool_is_not_integer (test_mutation_gaps.Schema.test_bool_is_not_integer) ... ok
+test_min_length (test_mutation_gaps.Schema.test_min_length) ... ok
+test_minimum_is_inclusive (test_mutation_gaps.Schema.test_minimum_is_inclusive) ... ok
+test_unknown_schema_type_is_bad_input (test_mutation_gaps.Schema.test_unknown_schema_type_is_bad_input) ... ok
+test_blank_idempotency_key_is_not_shared (test_mutation_gaps.Trace.test_blank_idempotency_key_is_not_shared) ... ok
+test_blank_tool_name_is_bad_input (test_mutation_gaps.Trace.test_blank_tool_name_is_bad_input) ... ok
+test_idempotent_write_may_repeat (test_mutation_gaps.Trace.test_idempotent_write_may_repeat) ... ok
+test_only_declared_verifier_discharges_write (test_mutation_gaps.Trace.test_only_declared_verifier_discharges_write) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.298s
+
+OK

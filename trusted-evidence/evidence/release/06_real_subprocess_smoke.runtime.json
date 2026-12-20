@@ -1,0 +1,41 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/demo.py",
+    "--evidence",
+    "/workspace/scratch/afe9ee0603ee/reproduction-run-integration/smoke.json"
+  ],
+  "cwd": "/tmp/contract-gate-reproduce-2kt7_jtw/repo",
+  "duration_seconds": 0.364982,
+  "finished_at_utc": "2026-12-20T17:51:52.820613+00:00",
+  "portable_command": "python3 -I -B trusted-evidence/demo.py --evidence OUTPUT/smoke.json",
+  "returncode": 0,
+  "stage": "real_subprocess_smoke",
+  "started_at_utc": "2026-12-20T17:51:52.455636+00:00",
+  "stderr": "",
+  "stderr_bytes": 0,
+  "stderr_file": "06_real_subprocess_smoke.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "{\n  \"checks\": {\n    \"cli_consumed_once\": true,\n    \"cli_post_verify_tamper_rejected\": true,\n    \"cli_replay_rejected\": true,\n    \"cli_verified\": true,\n    \"real_writer_and_independent_verifier\": true\n  },\n  \"global_execution_complete\": false,\n  \"key_material_included\": false,\n  \"scope\": \"declared-artifacts\",\n  \"smoke_assertions_met\": true\n}\n",
+  "stdout_bytes": 343,
+  "stdout_file": "06_real_subprocess_smoke.stdout.txt",
+  "stdout_sha256": "416d61d2dcb9d29150e581cfec4b6c591c998a863be00742966278a47dffdddf",
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "validated": true,
+  "validation": {
+    "checks": {
+      "cli_consumed_once": true,
+      "cli_post_verify_tamper_rejected": true,
+      "cli_replay_rejected": true,
+      "cli_verified": true,
+      "real_writer_and_independent_verifier": true
+    },
+    "key_material_included": false,
+    "report_file": "smoke.json",
+    "report_sha256": "47eac5734360ab21908b0a6c4cf06440ca52ddf32158fc5ce7821afd2e0b5214",
+    "scope": "declared-artifacts"
+  }
+}

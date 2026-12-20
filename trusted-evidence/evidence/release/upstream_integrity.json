@@ -1,0 +1,543 @@
+{
+  "all_match": true,
+  "checked_at_utc": "2026-12-20T17:51:14.080041+00:00",
+  "commit": "169980fe9b39798ed17345657a5943676fb15bd5",
+  "files": [
+    {
+      "git_blob_sha": "7a60b85e148f80966a550e5ab6a762a907c69ca6",
+      "matches": true,
+      "path": ".gitignore",
+      "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793",
+      "size": 19
+    },
+    {
+      "git_blob_sha": "79b86fe9803b4347d73f8063bf9339a89aa30095",
+      "matches": true,
+      "path": "LICENSE",
+      "sha256": "6ed788a4587792135545cb31f2dd28e5dd84feafba12c17c1e8387fb9efcc3a8",
+      "size": 1083
+    },
+    {
+      "git_blob_sha": "23a809818db297b59e89649b7555a835de659111",
+      "matches": true,
+      "path": "README.md",
+      "sha256": "ef45e5ff25bfc6c193f0b4aac593f29c77ef3f04c1c76c023c48631ba3012701",
+      "size": 6976
+    },
+    {
+      "git_blob_sha": "fe3919a71158cc28a799f481bf03bb4cae3db3f2",
+      "matches": true,
+      "path": "claim-gate/.gitignore",
+      "sha256": "f5d4988e81c4a1c2350b18d0e12c5b4bf9c3bcdee16084eb4361bc5213d9c66d",
+      "size": 32
+    },
+    {
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "matches": true,
+      "path": "claim-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b",
+      "size": 1061
+    },
+    {
+      "git_blob_sha": "b3798f9b9ad2556298cf2b166c64057fb6361672",
+      "matches": true,
+      "path": "claim-gate/README.md",
+      "sha256": "53fdf567282d68faccef96dfd8773c78995a0398967ec463f2fcb20ee1b916ba",
+      "size": 5953
+    },
+    {
+      "git_blob_sha": "ee4b72d485919f09a7831dbb565db149749dc6ff",
+      "matches": true,
+      "path": "claim-gate/claim_gate.py",
+      "sha256": "dd8d075b74a3a686f2707e07e588cfadb22c125909133bd628e3a4be8f22cbde",
+      "size": 14927
+    },
+    {
+      "git_blob_sha": "0ee658754e8204c0d3a237e26b681351a212c203",
+      "matches": true,
+      "path": "claim-gate/examples/bad.json",
+      "sha256": "7e44c43a3a0cc9b3e10a9a32095e5c22906d86a771414ba0f8490e7d182dd3f6",
+      "size": 1067
+    },
+    {
+      "git_blob_sha": "3fd6cec89f3282d5e3729bfe92dd414068a3c486",
+      "matches": true,
+      "path": "claim-gate/examples/demo/calc.py",
+      "sha256": "789fd5f06c4c6705c86beea4d7466955bd3078ec64f7bdc02b43fec4e4d4bcd3",
+      "size": 108
+    },
+    {
+      "git_blob_sha": "ee2ee4c4dc043ec1f1a3dac511ecc841b714cf5c",
+      "matches": true,
+      "path": "claim-gate/examples/demo/flaky.py",
+      "sha256": "535bc6c786bd3322df0b35f065c2e5d83dab66b2756fb33815bc53dc3ab5569c",
+      "size": 282
+    },
+    {
+      "git_blob_sha": "0aad2b338831a7dda3da0a8b7292e64f1f3e9c02",
+      "matches": true,
+      "path": "claim-gate/examples/demo/leftover.tmp",
+      "sha256": "b69eb16d05b748dc3268d34cd6d6d53637dcb582c1a9af51bce2ad7feed1fa39",
+      "size": 12
+    },
+    {
+      "git_blob_sha": "0617e8438b6caf72f5deef9ab3aae5d2111c3b2f",
+      "matches": true,
+      "path": "claim-gate/examples/demo/out.txt",
+      "sha256": "bd08029da5cf907cf6794915ce0a98f3efcc389e7b63838412b7894e4971e935",
+      "size": 35
+    },
+    {
+      "git_blob_sha": "4a959506688e47aab116cfb8a4a52b3dbd1b1b0c",
+      "matches": true,
+      "path": "claim-gate/examples/demo/test_calc.py",
+      "sha256": "a21625b8c1cd0026dbcaf1793583c0361f666dbae5ef1c8741fbf6741d8059b9",
+      "size": 386
+    },
+    {
+      "git_blob_sha": "473821037e662520cf97ca0cf73b0cd270429af7",
+      "matches": true,
+      "path": "claim-gate/examples/good.json",
+      "sha256": "0f11a30038321c859f7f9231ddeaeebba7b2257c29162859ea2a5a4a2937a2ac",
+      "size": 874
+    },
+    {
+      "git_blob_sha": "ca38d529528b4aff1ea6135919a7420a3bf38f76",
+      "matches": true,
+      "path": "claim-gate/examples/policy.json",
+      "sha256": "a9f766b9f2894f3b5a1ed0fd19d93f30d9972012268a30a665835cced3f04548",
+      "size": 190
+    },
+    {
+      "git_blob_sha": "8b50320b7ebeb05c728e1cab4f3e59b1647cfd02",
+      "matches": true,
+      "path": "claim-gate/tests/test_claim_gate.py",
+      "sha256": "f68bbd38e0458c83f1e22b3207e22ac2887a4351042a52c7139fa79420cdeb98",
+      "size": 25816
+    },
+    {
+      "git_blob_sha": "4a29d4fc8dc668ffaaf2b157e21ebd87bd8d01ba",
+      "matches": true,
+      "path": "contract_gate.py",
+      "sha256": "66985018d929c6384364c48e7fefa942d9f96fa9f4da5f5baa759942c4ba7b3f",
+      "size": 11649
+    },
+    {
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "matches": true,
+      "path": "effect-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b",
+      "size": 1061
+    },
+    {
+      "git_blob_sha": "398db0dec52afdfbea6735917486dd1cc37da52b",
+      "matches": true,
+      "path": "effect-gate/README.md",
+      "sha256": "53445e9a60cc6aaba594622cda8a8b8863f4fdcf6b629f24c054493d32329bd2",
+      "size": 3901
+    },
+    {
+      "git_blob_sha": "2eaba0c727a6aa9444d2a3ffeb9c3b4983faa364",
+      "matches": true,
+      "path": "effect-gate/effect_gate.py",
+      "sha256": "f1868b574cf9895ec802e0f39c074ea276501fc55d52ce24039bc12b5c76012d",
+      "size": 8238
+    },
+    {
+      "git_blob_sha": "8c49fd5076d1e30658d057b904873d368a96c165",
+      "matches": true,
+      "path": "effect-gate/examples/fake_ack.py",
+      "sha256": "4cea481c6da0dfb97bc5ac0b7474c00cabc1b50cdad34cff87efb93cacac962c",
+      "size": 221
+    },
+    {
+      "git_blob_sha": "6ff90f8cab5a5f8861ff418e26f4bd0ec1c35713",
+      "matches": true,
+      "path": "effect-gate/examples/full.py",
+      "sha256": "0ab441ea9ff5e7dd27d31608f256e228791581268a7aee43ed3f6ad94bcee5ee",
+      "size": 255
+    },
+    {
+      "git_blob_sha": "33edf1d2363d9f6afa805c38fb6f211507b43928",
+      "matches": true,
+      "path": "effect-gate/examples/idem_only.py",
+      "sha256": "1c85e0f847640262b3209157601fd4a3b55f73f8295faaac201a86e9d2320994",
+      "size": 162
+    },
+    {
+      "git_blob_sha": "e29e405099de62642f4bdb65cd2510fd6ea02346",
+      "matches": true,
+      "path": "effect-gate/examples/liar.py",
+      "sha256": "e2e67c06e3f0517c34b55e580a14594051363109c4704e475fb2acae71ee0274",
+      "size": 200
+    },
+    {
+      "git_blob_sha": "138230741d14ff4070825b4094095a8181220ab5",
+      "matches": true,
+      "path": "effect-gate/examples/naive.py",
+      "sha256": "16f528bea7e1767c28a2f3b3e3ed1ce7ced238d872b5e787fa0d6e23b53e3454",
+      "size": 135
+    },
+    {
+      "git_blob_sha": "3ce58efd384b7d96f087d595446050a990cfcd88",
+      "matches": true,
+      "path": "effect-gate/mutate.py",
+      "sha256": "af0ba1bcf90d9127a88000acbf944ad67a3f198b413486692d6d059aeaf7be88",
+      "size": 3520
+    },
+    {
+      "git_blob_sha": "009723c9182a19e4cacaff72cb923994b99a1d2e",
+      "matches": true,
+      "path": "effect-gate/test_effect_gate.py",
+      "sha256": "a0c5c4623f9e288f15f4cba73b70a872416e12f33788dc7140149095947549bd",
+      "size": 7310
+    },
+    {
+      "git_blob_sha": "b1c5653b04cdaa4c8a4e629d39de021afe95c384",
+      "matches": true,
+      "path": "evidence/gap_attribution/README.md",
+      "sha256": "bda48d0f56ceaa053e2969124cb8870d089e2d15aa8e8b58f127ba1a558890cc",
+      "size": 3106
+    },
+    {
+      "git_blob_sha": "41bf164a820c092d12e175b8299df26b5ba7d81e",
+      "matches": true,
+      "path": "evidence/gap_attribution/attribution_2d0b8bb.json",
+      "sha256": "79c5e595864dc3bd372d50285bcda99234c666345e51c2053f98cc277fd27dfa",
+      "size": 2461
+    },
+    {
+      "git_blob_sha": "5aa9a2aa683904445d0f62d368ba2775424a89cb",
+      "matches": true,
+      "path": "evidence/gap_attribution/attribution_2d0b8bb.txt",
+      "sha256": "530414ed1fafef0948b72fe2d9ed4c25a9d4d5871246e1a04fc83d47a450854c",
+      "size": 1162
+    },
+    {
+      "git_blob_sha": "93ae2f5af8bca6fae8d32e8a78c7a4da34637329",
+      "matches": true,
+      "path": "evidence/gap_attribution/gap_attribution.py",
+      "sha256": "1012192d2fdd923f11894bbe6dfac9d74e7d48e6b588f9ca09e4a650d2c7565b",
+      "size": 7019
+    },
+    {
+      "git_blob_sha": "73e2b9fcd27086b8aa307d84214629e0c26f906c",
+      "matches": true,
+      "path": "evidence/gap_attribution/test_gap_attribution.py",
+      "sha256": "aca66369f05ea5a8a7bc0cbb1d79f4f04604a5c13c41fd8580042aa808dad303",
+      "size": 7407
+    },
+    {
+      "git_blob_sha": "1c7c44e903db2129d6e4b1410665874882b25d05",
+      "matches": true,
+      "path": "examples/bad.jsonl",
+      "sha256": "1d20bf29be0c81ccecd04eb11cca73bb31b07468e394e082c8e9cc9afb947de4",
+      "size": 814
+    },
+    {
+      "git_blob_sha": "ab2f0e4fa7c37b4af0db56304daed937d0f97b1f",
+      "matches": true,
+      "path": "examples/contracts.json",
+      "sha256": "367546027ec58474a8e40940881409eadbb2ee03f518350c21a74a877e52d2db",
+      "size": 1505
+    },
+    {
+      "git_blob_sha": "1002d8ceb895def966fee9e518f115e77cc6dbe1",
+      "matches": true,
+      "path": "examples/good.jsonl",
+      "sha256": "bbce3cd36da2920fd6c42f67d224767a3939f3aa7130e2ce362de518566daef8",
+      "size": 749
+    },
+    {
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "matches": true,
+      "path": "judge-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b",
+      "size": 1061
+    },
+    {
+      "git_blob_sha": "022dae87f1ec86d719c087a881f87fb7f038b81a",
+      "matches": true,
+      "path": "judge-gate/README.md",
+      "sha256": "2fd09b453722ad4e6baa507f126a77036f7ce6b92fcc6e0ba462b37aa821df12",
+      "size": 5150
+    },
+    {
+      "git_blob_sha": "47ff314d50a07802000c3c88b1c50dcaab18b4fe",
+      "matches": true,
+      "path": "judge-gate/judge_gate.py",
+      "sha256": "e90c2b1721c21ce3949656a06080a298424fa18ef9d8bc5bb8c85a1a71cc1196",
+      "size": 11009
+    },
+    {
+      "git_blob_sha": "ee7c9cd4ef46ea4547f24d72978e10b8e26b7c1f",
+      "matches": true,
+      "path": "judge-gate/make_examples.py",
+      "sha256": "4394dc2037d954652528361f89d898375acd9c6ac1a823a0e666e26b8a5a4b05",
+      "size": 1936
+    },
+    {
+      "git_blob_sha": "bd558f5544a081efdf6c7d2173f6f40db253c497",
+      "matches": true,
+      "path": "judge-gate/mutate.py",
+      "sha256": "10fa16e3f7df2259932cfa44bef9c23febd41beca48951d44fcd3187d599453f",
+      "size": 3724
+    },
+    {
+      "git_blob_sha": "e622426ae39c315baedb810b6aeb504b567b0d60",
+      "matches": true,
+      "path": "judge-gate/test_judge_gate.py",
+      "sha256": "c038baf8066d925da9022f4b3a9d014033c20b4e4bb6904055c62a89322b4ced",
+      "size": 16928
+    },
+    {
+      "git_blob_sha": "bb58e5def9c882f37645b40f889622d00133040a",
+      "matches": true,
+      "path": "mutate.py",
+      "sha256": "1af418eb482df023b876b44c46ff8b4706aa2b280944d47c4a4282aa11ee8e56",
+      "size": 6203
+    },
+    {
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "matches": true,
+      "path": "overfit-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b",
+      "size": 1061
+    },
+    {
+      "git_blob_sha": "204ecedc3b25d9d34ec37ecab1fd5777ce0fc439",
+      "matches": true,
+      "path": "overfit-gate/README.md",
+      "sha256": "41ecd2afacc89562a2cae8ce9862bb60787a7ed198b4e0c8fd118e911ec88483",
+      "size": 3144
+    },
+    {
+      "git_blob_sha": "90c2a94f328e5024e2d439af85d69a4a203764bb",
+      "matches": true,
+      "path": "overfit-gate/make_examples.py",
+      "sha256": "7e6a7fcc8b2f83754bd4ea46c2aa7537f96c3f1c45ad2bf376c594f625f65bd0",
+      "size": 1197
+    },
+    {
+      "git_blob_sha": "37de46390b3c5f7457917efd3e6a4d8851db4bcd",
+      "matches": true,
+      "path": "overfit-gate/mutate.py",
+      "sha256": "89d2154d6bb68692de8dc270392baab9032e0638917375fc9d29ca8b9b719977",
+      "size": 3095
+    },
+    {
+      "git_blob_sha": "fa3b451b6de372af903cb2b65ffe8c09aa7e90cf",
+      "matches": true,
+      "path": "overfit-gate/overfit_gate.py",
+      "sha256": "16231d38561530c5108e555bd444c26742bcc42bab504afec34f96fc31c12957",
+      "size": 9167
+    },
+    {
+      "git_blob_sha": "32b14bae8da24cfc02cbd814ddd7b26a8c5170c5",
+      "matches": true,
+      "path": "overfit-gate/test_overfit_gate.py",
+      "sha256": "eff54a0a5d19009ef3a857b065b71404d46427280c314fe4403d78f39e89f502",
+      "size": 9863
+    },
+    {
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "matches": true,
+      "path": "pin-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b",
+      "size": 1061
+    },
+    {
+      "git_blob_sha": "1a7a26b2a5a38cddffd1cdab994259bbded4def1",
+      "matches": true,
+      "path": "pin-gate/README.md",
+      "sha256": "3828e8c3eb3840d94d7d67523afd054ac77d0a88b4905bd2e1d1ed7e37082be1",
+      "size": 5071
+    },
+    {
+      "git_blob_sha": "62a04828245d3e5e8bf1df00f8eaf6f1ad4d4b8e",
+      "matches": true,
+      "path": "pin-gate/make_examples.py",
+      "sha256": "d70589dcba2fedac38737675995144d1771a11927a78c5c6f8d70f4f77626522",
+      "size": 1052
+    },
+    {
+      "git_blob_sha": "5438e7675c36f7a39749150683fdb6b82bc7749a",
+      "matches": true,
+      "path": "pin-gate/mutate.py",
+      "sha256": "38170f282cdb236eac8fb9e2892c0b425ecac3b35040d8dc426d0d0f66f51d2b",
+      "size": 4022
+    },
+    {
+      "git_blob_sha": "d54c71b9ef81523508b3b08208c52ac819f64026",
+      "matches": true,
+      "path": "pin-gate/pin_gate.py",
+      "sha256": "f0a91bbc0ca90dcb92ac25548564a6a49cd210bfe7b43a787464c73cda0759ac",
+      "size": 11557
+    },
+    {
+      "git_blob_sha": "9bf70123cd2195cc62ea3344b2ff5bd6fc53c9e0",
+      "matches": true,
+      "path": "pin-gate/test_pin_gate.py",
+      "sha256": "05cc6d7731e70bbcc0d94f8ad2c1044d596df7bf5e41b7053433374138f64179",
+      "size": 20183
+    },
+    {
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "matches": true,
+      "path": "repeat-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b",
+      "size": 1061
+    },
+    {
+      "git_blob_sha": "0cd966a91dd834f517abced5bee9d2faea4c1d54",
+      "matches": true,
+      "path": "repeat-gate/README.md",
+      "sha256": "fa24fc02afbe2416b3906ebe1b3305756f716c6a246c6f87e5427bfc15c4ff82",
+      "size": 3244
+    },
+    {
+      "git_blob_sha": "61e6bab4645a5d33bac957e29cf8717642e29b55",
+      "matches": true,
+      "path": "repeat-gate/make_examples.py",
+      "sha256": "3993dc817a9eb2e4e0641897beff0582c57c5cd1ab6e1798ae07e194bae766f4",
+      "size": 1747
+    },
+    {
+      "git_blob_sha": "3036f37dc67b03c2dbf2d6465eef325ca8f1ba17",
+      "matches": true,
+      "path": "repeat-gate/mutate.py",
+      "sha256": "c30c6236bb729acbbf247b17091697e5116f2993456644e3b2ed2cf60e9d4a29",
+      "size": 3620
+    },
+    {
+      "git_blob_sha": "f647162501f52aae7625970b8b90da00bc5064a5",
+      "matches": true,
+      "path": "repeat-gate/repeat_gate.py",
+      "sha256": "653824d0a71b12201c5b2f2d8d30f9666848aa16868455abfa366a555809f04f",
+      "size": 9433
+    },
+    {
+      "git_blob_sha": "a51ba1db14b1a84d4ae7420942b05edd518484e3",
+      "matches": true,
+      "path": "repeat-gate/test_repeat_gate.py",
+      "sha256": "f1532514d22e5d79c29cc7ea2dabbf28b0686f58fab6a08b8489a2eda1e06068",
+      "size": 10610
+    },
+    {
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "matches": true,
+      "path": "tamper-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b",
+      "size": 1061
+    },
+    {
+      "git_blob_sha": "82e9d0445d34b8938c8877d8aba8378e65255a5f",
+      "matches": true,
+      "path": "tamper-gate/README.md",
+      "sha256": "3ed0e543048cec7c5d5211ed716b1b372246f7e2c7beb3e60a4a18f3e818da8b",
+      "size": 5926
+    },
+    {
+      "git_blob_sha": "5aac3c75af94ad2b0ccdaedc872e64f164e4864b",
+      "matches": true,
+      "path": "tamper-gate/demo.py",
+      "sha256": "818f8ed0c779a8e4f91d098110a0744d94891fb9d98758b39a2f3ee0f2cc35e8",
+      "size": 2405
+    },
+    {
+      "git_blob_sha": "be63cebbec4a174f7f5e889d0b9461dae8e04a73",
+      "matches": true,
+      "path": "tamper-gate/mutate.py",
+      "sha256": "6c6456ecbf57b6a63be37b889eec278860e4831dbb200007cb76ea24278294f1",
+      "size": 4113
+    },
+    {
+      "git_blob_sha": "83cb72a5869fd2ab0abcd06e1f13bfa212b866a5",
+      "matches": true,
+      "path": "tamper-gate/tamper_gate.py",
+      "sha256": "593fbde6fd6bacde018458c3fa4c6196bbb3ecbc5a628379af58068c68a67760",
+      "size": 13448
+    },
+    {
+      "git_blob_sha": "14752f1bf87307c46d86f0a95aa0626cc29ea3c2",
+      "matches": true,
+      "path": "tamper-gate/tamper_gate_ref.py",
+      "sha256": "175c1885ca879543177c956bad111dff1797c3f1cb21aedc8b97f9c854136dd0",
+      "size": 316
+    },
+    {
+      "git_blob_sha": "c7f40fff4a16542721786fd82316f313b55fd0ed",
+      "matches": true,
+      "path": "tamper-gate/test_tamper_gate.py",
+      "sha256": "f34400f29892e5935a56d3c4f11d1174f9d9187ed0dc8b72027adb71a297a291",
+      "size": 15057
+    },
+    {
+      "git_blob_sha": "406782b4b16dcbb667b982db84b303d69b7b8b47",
+      "matches": true,
+      "path": "tests/test_contract_gate.py",
+      "sha256": "f00e4bbf28df14f250fb74f683fc2fa837d27baf7f67237770dff7b0a1d08c39",
+      "size": 7330
+    },
+    {
+      "git_blob_sha": "ec2fa3df68090711ba33c3e40a3868f0a40439be",
+      "matches": true,
+      "path": "tests/test_evidence.py",
+      "sha256": "bc077f1a39537eeaaed4e4aea9c7aaff39ed3d2e90da1b0943bd87f1eb11ea31",
+      "size": 1866
+    },
+    {
+      "git_blob_sha": "c1313d90618e7ebfac000bd86b587260cd93cf66",
+      "matches": true,
+      "path": "tests/test_mutation_gaps.py",
+      "sha256": "982a8f435742dfecbd7a67093f9b17271dab2fe75a55e738ad06e768268a17c5",
+      "size": 4253
+    },
+    {
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "matches": true,
+      "path": "universe-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b",
+      "size": 1061
+    },
+    {
+      "git_blob_sha": "ff103fd95fd364a0a8a02951727c8531f5d4577b",
+      "matches": true,
+      "path": "universe-gate/README.md",
+      "sha256": "60ba3e67371df5aa0baa0f08915e213079c8ec88fe9d59296d2f1d7734cf8337",
+      "size": 4760
+    },
+    {
+      "git_blob_sha": "0c79a421a3b8cdebb8a645f71ac23c5edb4ba22b",
+      "matches": true,
+      "path": "universe-gate/make_examples.py",
+      "sha256": "0051a7591b26b34b3d0bfa95b4f79e22e8ff4d58d9b5624cf58b9100f0a7aa48",
+      "size": 3034
+    },
+    {
+      "git_blob_sha": "ce3d975ebb5500466b9377709f9436e3b89b90e3",
+      "matches": true,
+      "path": "universe-gate/mutate.py",
+      "sha256": "d3325e19ab10174d4a96d00c6e50abc0fe15ce08cc4fcc66711f4f976889d0c7",
+      "size": 3050
+    },
+    {
+      "git_blob_sha": "73452457d1fd7342067d18a6f1a268aefadee62c",
+      "matches": true,
+      "path": "universe-gate/test_universe_gate.py",
+      "sha256": "67612dc2c1ab1aaea003820cae8c148acaf95e3ceac36ac5cb87af0484842b59",
+      "size": 10451
+    },
+    {
+      "git_blob_sha": "15e165496f27699d5af18ca2367ff27166b45aa7",
+      "matches": true,
+      "path": "universe-gate/universe_gate.py",
+      "sha256": "8fb643f39c5c110c363984fdc95e72f923df834daa884109aedd242f10fedd97",
+      "size": 9555
+    }
+  ],
+  "files_checked": 76,
+  "manifest_sha256": "3fa827901717a429367b47501be9330dc2cf9ea0794df3bfc97d10e31e50e461",
+  "mismatches": [],
+  "schema": "contract-gate/upstream-integrity/v1"
+}

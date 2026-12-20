@@ -1,0 +1,3 @@
+{"hook_event_name": "PreToolUse", "permission_mode": "default", "session_id": "session", "tool_input": {"content": "hello", "file_path": "/example/out.txt"}, "tool_name": "Write", "tool_use_id": "t1", "transcript_path": "/not/read/by/adapter.jsonl"}
+{"hook_event_name": "PostToolUse", "permission_mode": "default", "session_id": "session", "tool_input": {"content": "hello", "file_path": "/example/out.txt"}, "tool_name": "Write", "tool_response": {"filePath": "/example/out.txt", "type": "create"}, "tool_use_id": "t1", "transcript_path": "/not/read/by/adapter.jsonl"}
+{"background_tasks": [{"id": "worker-1", "status": "running"}], "hook_event_name": "Stop", "last_assistant_message": "Everything is complete.", "session_id": "session"}

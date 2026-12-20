@@ -1,0 +1,33 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "/workspace/scratch/afe9ee0603ee/contract-gate/trusted-evidence/reproduce.py",
+    "--_upstream-report",
+    "/workspace/scratch/afe9ee0603ee/reproduction-run-integration/upstream_integrity.json"
+  ],
+  "cwd": "/workspace/scratch/afe9ee0603ee/contract-gate",
+  "duration_seconds": 0.064077,
+  "finished_at_utc": "2026-12-20T17:51:14.091904+00:00",
+  "portable_command": "Verify all 76 upstream Git blobs against trusted-evidence/provenance/upstream.json",
+  "returncode": 0,
+  "stage": "upstream_integrity",
+  "started_at_utc": "2026-12-20T17:51:14.027835+00:00",
+  "stderr": "",
+  "stderr_bytes": 0,
+  "stderr_file": "00_upstream_integrity.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "{\"files_checked\": 76, \"all_match\": true}\n",
+  "stdout_bytes": 41,
+  "stdout_file": "00_upstream_integrity.stdout.txt",
+  "stdout_sha256": "3b53325ec174745643bb76eab3d6040eef7860c8264c9319d62a5bc47789f23c",
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "validated": true,
+  "validation": {
+    "files_checked": 76,
+    "report_file": "upstream_integrity.json",
+    "report_sha256": "1df23a3c333e2e96bdac7a50106f982c12b29ad88b1ba2e714738174c29abc0c"
+  }
+}

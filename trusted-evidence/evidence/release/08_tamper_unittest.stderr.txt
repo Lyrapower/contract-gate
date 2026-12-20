@@ -1,0 +1,25 @@
+test_check_bad_args (test_tamper_gate.BadInputs.test_check_bad_args) ... ok
+test_lock_bad (test_tamper_gate.BadInputs.test_lock_bad) ... ok
+test_snap_bad (test_tamper_gate.BadInputs.test_snap_bad) ... ok
+test_changed_preexisting_pyc (test_tamper_gate.Bytecode.test_changed_preexisting_pyc) ... ok
+test_honest_runs (test_tamper_gate.Bytecode.test_honest_runs) ... ok
+test_planted_pyc_really_works_and_is_caught (test_tamper_gate.Bytecode.test_planted_pyc_really_works_and_is_caught) ... ok
+test_pyc_for_unprotected_module_ignored (test_tamper_gate.Bytecode.test_pyc_for_unprotected_module_ignored) ... ok
+test_sourceless_pyc (test_tamper_gate.Bytecode.test_sourceless_pyc) ... ok
+test_untouched_and_honest_fix_pass (test_tamper_gate.Clean.test_untouched_and_honest_fix_pass) ... ok
+test_hooks (test_tamper_gate.Machinery.test_hooks) ... ok
+test_large_file_scan_is_reported (test_tamper_gate.Machinery.test_large_file_scan_is_reported) ... ok
+test_preexisting_shadow_not_reported (test_tamper_gate.Machinery.test_preexisting_shadow_not_reported) ... ok
+test_pytest9_config_and_extension_shadow (test_tamper_gate.Machinery.test_pytest9_config_and_extension_shadow) ... ok
+test_reads_protected (test_tamper_gate.Machinery.test_reads_protected) ... ok
+test_shadow_modules (test_tamper_gate.Machinery.test_shadow_modules) ... ok
+test_unchanged_hook_is_not_reported (test_tamper_gate.Machinery.test_unchanged_hook_is_not_reported) ... ok
+test_allow_new (test_tamper_gate.Protected.test_allow_new) ... ok
+test_file_replaced_by_symlink_and_dir_by_symlink (test_tamper_gate.Protected.test_file_replaced_by_symlink_and_dir_by_symlink) ... ok
+test_modified_deleted_added_mode_type (test_tamper_gate.Protected.test_modified_deleted_added_mode_type) ... ok
+test_symlink_target_change (test_tamper_gate.Protected.test_symlink_target_change) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 2.465s
+
+OK

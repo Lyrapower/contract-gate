@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "cli_consumed_once": true,
+    "cli_post_verify_tamper_rejected": true,
+    "cli_replay_rejected": true,
+    "cli_verified": true,
+    "real_writer_and_independent_verifier": true
+  },
+  "global_execution_complete": false,
+  "key_material_included": false,
+  "scope": "declared-artifacts",
+  "smoke_assertions_met": true
+}

@@ -1,0 +1,38 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "-c",
+    "import json, pathlib, sys, unittest\nroot = pathlib.Path(sys.argv[1])\ndirectory = root / sys.argv[2]\nsys.path.insert(0, str(root))\nsys.path.insert(0, str(directory))\nsuite = unittest.defaultTestLoader.discover(str(directory), pattern=sys.argv[3], top_level_dir=str(directory))\nresult = unittest.TextTestRunner(verbosity=2).run(suite)\nsummary = {'tests': result.testsRun, 'failures': len(result.failures), 'errors': len(result.errors),\n           'skipped': len(result.skipped), 'expected_failures': len(result.expectedFailures),\n           'unexpected_successes': len(result.unexpectedSuccesses)}\nprint('CONTRACT_GATE_UNIT_RESULT ' + json.dumps(summary))\nok = (result.wasSuccessful() and summary['tests'] > 0 and summary['skipped'] == 0\n      and summary['expected_failures'] == 0 and summary['unexpected_successes'] == 0)\nsys.exit(0 if ok else 1)\n",
+    "/tmp/contract-gate-reproduce-2kt7_jtw/repo",
+    "tamper-gate",
+    "test_tamper_gate.py"
+  ],
+  "cwd": "/tmp/contract-gate-reproduce-2kt7_jtw/repo/tamper-gate",
+  "duration_seconds": 2.5212,
+  "finished_at_utc": "2026-12-20T17:51:55.558658+00:00",
+  "portable_command": "python3 -B -m unittest discover -s tamper-gate -p test_tamper_gate.py -v",
+  "returncode": 0,
+  "stage": "tamper_unittest",
+  "started_at_utc": "2026-12-20T17:51:53.037466+00:00",
+  "stderr": "test_check_bad_args (test_tamper_gate.BadInputs.test_check_bad_args) ... ok\ntest_lock_bad (test_tamper_gate.BadInputs.test_lock_bad) ... ok\ntest_snap_bad (test_tamper_gate.BadInputs.test_snap_bad) ... ok\ntest_changed_preexisting_pyc (test_tamper_gate.Bytecode.test_changed_preexisting_pyc) ... ok\ntest_honest_runs (test_tamper_gate.Bytecode.test_honest_runs) ... ok\ntest_planted_pyc_really_works_and_is_caught (test_tamper_gate.Bytecode.test_planted_pyc_really_works_and_is_caught) ... ok\ntest_pyc_for_unprotected_module_ignored (test_tamper_gate.Bytecode.test_pyc_for_unprotected_module_ignored) ... ok\ntest_sourceless_pyc (test_tamper_gate.Bytecode.test_sourceless_pyc) ... ok\ntest_untouched_and_honest_fix_pass (test_tamper_gate.Clean.test_untouched_and_honest_fix_pass) ... ok\ntest_hooks (test_tamper_gate.Machinery.test_hooks) ... ok\ntest_large_file_scan_is_reported (test_tamper_gate.Machinery.test_large_file_scan_is_reported) ... ok\ntest_preexisting_shadow_not_reported (test_tamper_gate.Machinery.test_preexisting_shadow_not_reported) ... ok\ntest_pytest9_config_and_extension_shadow (test_tamper_gate.Machinery.test_pytest9_config_and_extension_shadow) ... ok\ntest_reads_protected (test_tamper_gate.Machinery.test_reads_protected) ... ok\ntest_shadow_modules (test_tamper_gate.Machinery.test_shadow_modules) ... ok\ntest_unchanged_hook_is_not_reported (test_tamper_gate.Machinery.test_unchanged_hook_is_not_reported) ... ok\ntest_allow_new (test_tamper_gate.Protected.test_allow_new) ... ok\ntest_file_replaced_by_symlink_and_dir_by_symlink (test_tamper_gate.Protected.test_file_replaced_by_symlink_and_dir_by_symlink) ... ok\ntest_modified_deleted_added_mode_type (test_tamper_gate.Protected.test_modified_deleted_added_mode_type) ... ok\ntest_symlink_target_change (test_tamper_gate.Protected.test_symlink_target_change) ... ok\n\n----------------------------------------------------------------------\nRan 20 tests in 2.465s\n\nOK\n",
+  "stderr_bytes": 1932,
+  "stderr_file": "08_tamper_unittest.stderr.txt",
+  "stderr_sha256": "cfebea52f2fe213a112780000203170cf72fc7848f2d1d95276a3f651a295c20",
+  "stdout": "CONTRACT_GATE_UNIT_RESULT {\"tests\": 20, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"expected_failures\": 0, \"unexpected_successes\": 0}\n",
+  "stdout_bytes": 133,
+  "stdout_file": "08_tamper_unittest.stdout.txt",
+  "stdout_sha256": "ee5b82d060c2db12a62f0f8416eadc9589fa18f3b592c7f31c44628e545f6574",
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "validated": true,
+  "validation": {
+    "errors": 0,
+    "expected_failures": 0,
+    "failures": 0,
+    "skipped": 0,
+    "tests": 20,
+    "unexpected_successes": 0
+  }
+}

@@ -1,0 +1,748 @@
+{
+  "patch_apply": {
+    "argv": [
+      "git",
+      "apply",
+      "/workspace/scratch/afe9ee0603ee/contract-gate/trusted-evidence/patches/trusted-evidence.patch"
+    ],
+    "cwd": "/tmp/contract-gate-patch-check-e2h5rq16",
+    "returncode": 0,
+    "started_at_utc": "2026-12-20T17:56:06.735169+00:00",
+    "stderr": "",
+    "stdout": ""
+  },
+  "patch_check": {
+    "argv": [
+      "git",
+      "apply",
+      "--check",
+      "/workspace/scratch/afe9ee0603ee/contract-gate/trusted-evidence/patches/trusted-evidence.patch"
+    ],
+    "cwd": "/tmp/contract-gate-patch-check-e2h5rq16",
+    "returncode": 0,
+    "started_at_utc": "2026-12-20T17:56:06.718181+00:00",
+    "stderr": "",
+    "stdout": ""
+  },
+  "patch_extension_tests": {
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "trusted-evidence/tests",
+      "-v"
+    ],
+    "cwd": "/tmp/contract-gate-patch-check-e2h5rq16",
+    "returncode": 0,
+    "started_at_utc": "2026-12-20T17:56:06.760389+00:00",
+    "stderr": "test_cross_session_results_do_not_match (test_adapters.ClaudeAdapterTests.test_cross_session_results_do_not_match) ... ok\ntest_diagnostic_only_log_does_not_invent_calls (test_adapters.ClaudeAdapterTests.test_diagnostic_only_log_does_not_invent_calls) ... ok\ntest_duplicate_result (test_adapters.ClaudeAdapterTests.test_duplicate_result) ... ok\ntest_duplicate_start (test_adapters.ClaudeAdapterTests.test_duplicate_start) ... ok\ntest_empty_trace_rejected (test_adapters.ClaudeAdapterTests.test_empty_trace_rejected) ... ok\ntest_explicit_main_named_subagent_cannot_alias_main_session (test_adapters.ClaudeAdapterTests.test_explicit_main_named_subagent_cannot_alias_main_session) ... ok\ntest_failure_is_not_success (test_adapters.ClaudeAdapterTests.test_failure_is_not_success) ... ok\ntest_forged_permission_cannot_grant_authority (test_adapters.ClaudeAdapterTests.test_forged_permission_cannot_grant_authority) ... ok\ntest_input_objects_cannot_mutate_report (test_adapters.ClaudeAdapterTests.test_input_objects_cannot_mutate_report) ... ok\ntest_invalid_boolean_exit_code_rejected (test_adapters.ClaudeAdapterTests.test_invalid_boolean_exit_code_rejected) ... ok\ntest_missing_result (test_adapters.ClaudeAdapterTests.test_missing_result) ... ok\ntest_nonzero_exit_is_failure (test_adapters.ClaudeAdapterTests.test_nonzero_exit_is_failure) ... ok\ntest_normal_pair_is_only_untrusted_candidate (test_adapters.ClaudeAdapterTests.test_normal_pair_is_only_untrusted_candidate) ... ok\ntest_orphan_result (test_adapters.ClaudeAdapterTests.test_orphan_result) ... ok\ntest_parallel_subagents_are_correlated_separately (test_adapters.ClaudeAdapterTests.test_parallel_subagents_are_correlated_separately) ... ok\ntest_permission_denial_is_terminal_denial (test_adapters.ClaudeAdapterTests.test_permission_denial_is_terminal_denial) ... ok\ntest_posttool_error_flag_is_failure (test_adapters.ClaudeAdapterTests.test_posttool_error_flag_is_failure) ... ok\ntest_stop_with_background_work_cannot_complete (test_adapters.ClaudeAdapterTests.test_stop_with_background_work_cannot_complete) ... ok\ntest_stop_without_background_is_still_only_claim (test_adapters.ClaudeAdapterTests.test_stop_without_background_is_still_only_claim) ... ok\ntest_tool_input_swap_under_same_id (test_adapters.ClaudeAdapterTests.test_tool_input_swap_under_same_id) ... ok\ntest_tool_name_swap_under_same_id (test_adapters.ClaudeAdapterTests.test_tool_name_swap_under_same_id) ... ok\ntest_unknown_future_hook_is_explicitly_unsupported (test_adapters.ClaudeAdapterTests.test_unknown_future_hook_is_explicitly_unsupported) ... ok\ntest_current_missing_metadata_rejected (test_adapters.MCPAdapterTests.test_current_missing_metadata_rejected) ... ok\ntest_current_missing_result_type_rejected (test_adapters.MCPAdapterTests.test_current_missing_result_type_rejected) ... ok\ntest_diagnostic_log_cannot_be_execution_receipt (test_adapters.MCPAdapterTests.test_diagnostic_log_cannot_be_execution_receipt) ... ok\ntest_duplicate_inflight_id (test_adapters.MCPAdapterTests.test_duplicate_inflight_id) ... ok\ntest_empty_import (test_adapters.MCPAdapterTests.test_empty_import) ... ok\ntest_forged_capture_metadata_does_not_establish_authority (test_adapters.MCPAdapterTests.test_forged_capture_metadata_does_not_establish_authority) ... ok\ntest_input_required_is_not_completed (test_adapters.MCPAdapterTests.test_input_required_is_not_completed) ... ok\ntest_integer_and_string_ids_are_distinct (test_adapters.MCPAdapterTests.test_integer_and_string_ids_are_distinct) ... ok\ntest_missing_result (test_adapters.MCPAdapterTests.test_missing_result) ... ok\ntest_nonboolean_error_flag_rejected (test_adapters.MCPAdapterTests.test_nonboolean_error_flag_rejected) ... ok\ntest_normal_current_pair (test_adapters.MCPAdapterTests.test_normal_current_pair) ... ok\ntest_normal_legacy_pair (test_adapters.MCPAdapterTests.test_normal_legacy_pair) ... ok\ntest_null_boolean_and_float_ids_rejected (test_adapters.MCPAdapterTests.test_null_boolean_and_float_ids_rejected) ... ok\ntest_orphan_result (test_adapters.MCPAdapterTests.test_orphan_result) ... ok\ntest_protocol_error_is_failure (test_adapters.MCPAdapterTests.test_protocol_error_is_failure) ... ok\ntest_raw_rpc_without_transport_scope_rejected (test_adapters.MCPAdapterTests.test_raw_rpc_without_transport_scope_rejected) ... ok\ntest_request_id_reuse_is_versioned (test_adapters.MCPAdapterTests.test_request_id_reuse_is_versioned) ... ok\ntest_result_and_error_ambiguity_rejected (test_adapters.MCPAdapterTests.test_result_and_error_ambiguity_rejected) ... ok\ntest_result_is_error_is_failure (test_adapters.MCPAdapterTests.test_result_is_error_is_failure) ... ok\ntest_unknown_result_type_rejected (test_adapters.MCPAdapterTests.test_unknown_result_type_rejected) ... ok\ntest_unrecognized_version_is_not_guessed (test_adapters.MCPAdapterTests.test_unrecognized_version_is_not_guessed) ... ok\ntest_wrong_connection_does_not_pair (test_adapters.MCPAdapterTests.test_wrong_connection_does_not_pair) ... ok\ntest_wrong_direction_does_not_pair (test_adapters.MCPAdapterTests.test_wrong_direction_does_not_pair) ... ok\ntest_blank_line_is_not_silently_omitted (test_adapters.ParserAndCLITests.test_blank_line_is_not_silently_omitted) ... ok\ntest_cli_never_returns_verified_success_for_imports (test_adapters.ParserAndCLITests.test_cli_never_returns_verified_success_for_imports) ... ok\ntest_depth_and_size_limits (test_adapters.ParserAndCLITests.test_depth_and_size_limits) ... ok\ntest_direct_api_rejects_non_json_values (test_adapters.ParserAndCLITests.test_direct_api_rejects_non_json_values) ... ok\ntest_duplicate_json_key_rejected (test_adapters.ParserAndCLITests.test_duplicate_json_key_rejected) ... ok\ntest_nan_infinity_and_exponent_overflow_rejected (test_adapters.ParserAndCLITests.test_nan_infinity_and_exponent_overflow_rejected) ... ok\ntest_non_regular_input_is_rejected_without_blocking (test_adapters.ParserAndCLITests.test_non_regular_input_is_rejected_without_blocking) ... ok\ntest_nonobject_and_truncated_records_rejected (test_adapters.ParserAndCLITests.test_nonobject_and_truncated_records_rejected) ... ok\ntest_actual_same_bytes_replacement_is_not_same_file_identity (test_collector.RealCollectorRuntimeTests.test_actual_same_bytes_replacement_is_not_same_file_identity) ... ok\ntest_actual_tamper_after_successful_cli_verification_rejected (test_collector.RealCollectorRuntimeTests.test_actual_tamper_after_successful_cli_verification_rejected) ... ok\ntest_actual_writer_independent_verifier_and_gate_cli (test_collector.RealCollectorRuntimeTests.test_actual_writer_independent_verifier_and_gate_cli) ... ok\ntest_cli_consumes_once_and_rejects_replay (test_collector.RealCollectorRuntimeTests.test_cli_consumes_once_and_rejects_replay) ... ok\ntest_executor_failure_cannot_be_reported_as_success (test_collector.RealCollectorRuntimeTests.test_executor_failure_cannot_be_reported_as_success) ... ok\ntest_executor_timeout_does_not_create_successful_output (test_collector.RealCollectorRuntimeTests.test_executor_timeout_does_not_create_successful_output) ... ok\ntest_parent_environment_and_descriptors_not_inherited (test_collector.RealCollectorRuntimeTests.test_parent_environment_and_descriptors_not_inherited) ... ok\ntest_preexisting_work_is_not_overwritten (test_collector.RealCollectorRuntimeTests.test_preexisting_work_is_not_overwritten) ... ok\ntest_public_export_contains_no_role_keys (test_collector.RealCollectorRuntimeTests.test_public_export_contains_no_role_keys) ... ok\ntest_published_demo_entrypoint_runs_real_scenarios (test_collector.RealCollectorRuntimeTests.test_published_demo_entrypoint_runs_real_scenarios) ... ok\ntest_aliases_cannot_rewrite_recorded_evidence (test_collector.RecorderBoundaryTests.test_aliases_cannot_rewrite_recorded_evidence) ... ok\ntest_authority_accepts_only_exact_pinned_call (test_collector.RecorderBoundaryTests.test_authority_accepts_only_exact_pinned_call) ... ok\ntest_duplicate_start_and_event_after_end_rejected (test_collector.RecorderBoundaryTests.test_duplicate_start_and_event_after_end_rejected) ... ok\ntest_empty_or_unclosed_recorder_cannot_seal (test_collector.RecorderBoundaryTests.test_empty_or_unclosed_recorder_cannot_seal) ... ok\ntest_expired_authority_plan_rejected (test_collector.RecorderBoundaryTests.test_expired_authority_plan_rejected) ... ok\ntest_missing_start_rejected_before_signing (test_collector.RecorderBoundaryTests.test_missing_start_rejected_before_signing) ... ok\ntest_role_is_bound_by_kind_not_payload_source (test_collector.RecorderBoundaryTests.test_role_is_bound_by_kind_not_payload_source) ... ok\ntest_roles_require_distinct_external_keys (test_collector.RecorderBoundaryTests.test_roles_require_distinct_external_keys) ... ok\ntest_directory_as_file_rejected (test_evidence_fs.FilesystemEvidenceTests.test_directory_as_file_rejected) ... ok\ntest_empty_regular_file_is_readable (test_evidence_fs.FilesystemEvidenceTests.test_empty_regular_file_is_readable) ... ok\ntest_empty_tree_returns_empty_observation (test_evidence_fs.FilesystemEvidenceTests.test_empty_tree_returns_empty_observation) ... ok\ntest_existing_outside_artifact_cannot_escape_root (test_evidence_fs.FilesystemEvidenceTests.test_existing_outside_artifact_cannot_escape_root) ... ok\ntest_fifo_rejected_without_waiting_for_writer (test_evidence_fs.FilesystemEvidenceTests.test_fifo_rejected_without_waiting_for_writer) ... ok\ntest_file_size_limit_inclusive_boundary (test_evidence_fs.FilesystemEvidenceTests.test_file_size_limit_inclusive_boundary) ... ok\ntest_hardlink_alias_rejected (test_evidence_fs.FilesystemEvidenceTests.test_hardlink_alias_rejected) ... ok\ntest_identical_byte_atomic_replacement_rejected (test_evidence_fs.FilesystemEvidenceTests.test_identical_byte_atomic_replacement_rejected) ... ok\ntest_invalid_limits (test_evidence_fs.FilesystemEvidenceTests.test_invalid_limits) ... ok\ntest_leaf_replacement_after_descriptor_read_is_rejected (test_evidence_fs.FilesystemEvidenceTests.test_leaf_replacement_after_descriptor_read_is_rejected) ... ok\ntest_leaf_symlink_rejected (test_evidence_fs.FilesystemEvidenceTests.test_leaf_symlink_rejected) ... ok\ntest_missing_file_and_root_fail_closed (test_evidence_fs.FilesystemEvidenceTests.test_missing_file_and_root_fail_closed) ... ok\ntest_nested_artifact (test_evidence_fs.FilesystemEvidenceTests.test_nested_artifact) ... ok\ntest_parent_directory_replacement_during_read_rejected (test_evidence_fs.FilesystemEvidenceTests.test_parent_directory_replacement_during_read_rejected) ... ok\ntest_parent_symlink_rejected (test_evidence_fs.FilesystemEvidenceTests.test_parent_symlink_rejected) ... ok\ntest_path_aliases_and_traversal_rejected (test_evidence_fs.FilesystemEvidenceTests.test_path_aliases_and_traversal_rejected) ... ok\ntest_permission_change_after_verification_rejected (test_evidence_fs.FilesystemEvidenceTests.test_permission_change_after_verification_rejected) ... ok\ntest_returned_bytes_survive_later_path_change (test_evidence_fs.FilesystemEvidenceTests.test_returned_bytes_survive_later_path_change) ... ok\ntest_root_ancestor_symlink_rejected (test_evidence_fs.FilesystemEvidenceTests.test_root_ancestor_symlink_rejected) ... ok\ntest_root_parent_traversal_rejected (test_evidence_fs.FilesystemEvidenceTests.test_root_parent_traversal_rejected) ... ok\ntest_root_replacement_during_read_rejected (test_evidence_fs.FilesystemEvidenceTests.test_root_replacement_during_read_rejected) ... ok\ntest_root_symlink_rejected (test_evidence_fs.FilesystemEvidenceTests.test_root_symlink_rejected) ... ok\ntest_same_bytes_replacement_during_read_rejected (test_evidence_fs.FilesystemEvidenceTests.test_same_bytes_replacement_during_read_rejected) ... ok\ntest_same_inode_post_verify_rewrite_rejected (test_evidence_fs.FilesystemEvidenceTests.test_same_inode_post_verify_rewrite_rejected) ... ok\ntest_same_inode_write_during_read_rejected (test_evidence_fs.FilesystemEvidenceTests.test_same_inode_write_during_read_rejected) ... ok\ntest_schema_confusion_rejected (test_evidence_fs.FilesystemEvidenceTests.test_schema_confusion_rejected) ... ok\ntest_snapshot_and_consumption_real_bytes (test_evidence_fs.FilesystemEvidenceTests.test_snapshot_and_consumption_real_bytes) ... ok\ntest_tree_covers_nested_and_hidden_files (test_evidence_fs.FilesystemEvidenceTests.test_tree_covers_nested_and_hidden_files) ... ok\ntest_tree_earlier_file_rewritten_during_later_read_detected (test_evidence_fs.FilesystemEvidenceTests.test_tree_earlier_file_rewritten_during_later_read_detected) ... ok\ntest_tree_empty_directory_count_bounded (test_evidence_fs.FilesystemEvidenceTests.test_tree_empty_directory_count_bounded) ... ok\ntest_tree_file_count_limit (test_evidence_fs.FilesystemEvidenceTests.test_tree_file_count_limit) ... ok\ntest_tree_special_file_rejected (test_evidence_fs.FilesystemEvidenceTests.test_tree_special_file_rejected) ... ok\ntest_tree_symlink_rejected (test_evidence_fs.FilesystemEvidenceTests.test_tree_symlink_rejected) ... ok\ntest_tree_total_byte_limit (test_evidence_fs.FilesystemEvidenceTests.test_tree_total_byte_limit) ... ok\ntest_tree_unobserved_shadow_creation_detected (test_evidence_fs.FilesystemEvidenceTests.test_tree_unobserved_shadow_creation_detected) ... ok\ntest_actor_label_cannot_replace_authenticated_role (test_evidence_security.SecurityTests.test_actor_label_cannot_replace_authenticated_role) ... ok\ntest_actual_bytes_must_satisfy_independent_expected_predicate (test_evidence_security.SecurityTests.test_actual_bytes_must_satisfy_independent_expected_predicate) ... ok\ntest_actual_missing_artifact_not_accepted (test_evidence_security.SecurityTests.test_actual_missing_artifact_not_accepted) ... ok\ntest_authorization_not_yet_effective_rejected (test_evidence_security.SecurityTests.test_authorization_not_yet_effective_rejected) ... ok\ntest_authorization_window_outside_policy_rejected (test_evidence_security.SecurityTests.test_authorization_window_outside_policy_rejected) ... ok\ntest_boolean_identity_metadata_rejected (test_evidence_security.SecurityTests.test_boolean_identity_metadata_rejected) ... ok\ntest_cli_true_runtime_verify_and_replay (test_evidence_security.SecurityTests.test_cli_true_runtime_verify_and_replay) ... ok\ntest_cli_without_isolation_flag_is_blocked (test_evidence_security.SecurityTests.test_cli_without_isolation_flag_is_blocked) ... ok\ntest_collector_cannot_authenticate_approval (test_evidence_security.SecurityTests.test_collector_cannot_authenticate_approval) ... ok\ntest_collector_cannot_authenticate_verifier (test_evidence_security.SecurityTests.test_collector_cannot_authenticate_verifier) ... ok\ntest_collector_coverage_claim_cannot_be_invented (test_evidence_security.SecurityTests.test_collector_coverage_claim_cannot_be_invented) ... ok\ntest_collector_inventory_matches_actual_events (test_evidence_security.SecurityTests.test_collector_inventory_matches_actual_events) ... ok\ntest_completion_before_independent_verification_rejected (test_evidence_security.SecurityTests.test_completion_before_independent_verification_rejected) ... ok\ntest_concurrent_consumption_allows_exactly_one_winner (test_evidence_security.SecurityTests.test_concurrent_consumption_allows_exactly_one_winner) ... ok\ntest_consumed_bytes_immutable_after_path_replacement (test_evidence_security.SecurityTests.test_consumed_bytes_immutable_after_path_replacement) ... ok\ntest_contracts_pinned_against_substitution (test_evidence_security.SecurityTests.test_contracts_pinned_against_substitution) ... ok\ntest_cross_challenge_replay_rejected (test_evidence_security.SecurityTests.test_cross_challenge_replay_rejected) ... ok\ntest_cross_policy_replay_rejected (test_evidence_security.SecurityTests.test_cross_policy_replay_rejected) ... ok\ntest_cross_run_bundle_replay_rejected (test_evidence_security.SecurityTests.test_cross_run_bundle_replay_rejected) ... ok\ntest_deleting_every_event_individually_is_detected (test_evidence_security.SecurityTests.test_deleting_every_event_individually_is_detected) ... ok\ntest_deleting_semantic_events_and_resealing_is_detected (test_evidence_security.SecurityTests.test_deleting_semantic_events_and_resealing_is_detected) ... ok\ntest_dispatch_arguments_bound_to_plan (test_evidence_security.SecurityTests.test_dispatch_arguments_bound_to_plan) ... ok\ntest_duplicate_dispatch_rejected (test_evidence_security.SecurityTests.test_duplicate_dispatch_rejected) ... ok\ntest_duplicate_grant_rejected (test_evidence_security.SecurityTests.test_duplicate_grant_rejected) ... ok\ntest_duplicate_json_keys_and_nonfinite_numbers_rejected (test_evidence_security.SecurityTests.test_duplicate_json_keys_and_nonfinite_numbers_rejected) ... ok\ntest_duplicate_lifecycle_start_rejected (test_evidence_security.SecurityTests.test_duplicate_lifecycle_start_rejected) ... ok\ntest_empty_artifact_requirements_are_not_completion (test_evidence_security.SecurityTests.test_empty_artifact_requirements_are_not_completion) ... ok\ntest_empty_checks_cannot_discharge_write (test_evidence_security.SecurityTests.test_empty_checks_cannot_discharge_write) ... ok\ntest_empty_plan_is_not_accepted (test_evidence_security.SecurityTests.test_empty_plan_is_not_accepted) ... ok\ntest_empty_trace_is_not_accepted (test_evidence_security.SecurityTests.test_empty_trace_is_not_accepted) ... ok\ntest_event_reorder_without_reauthentication_rejected (test_evidence_security.SecurityTests.test_event_reorder_without_reauthentication_rejected) ... ok\ntest_expired_authorization_rejected (test_evidence_security.SecurityTests.test_expired_authorization_rejected) ... ok\ntest_expired_run_rejected (test_evidence_security.SecurityTests.test_expired_run_rejected) ... ok\ntest_external_side_effect_needs_grant_and_remote_effect_proof (test_evidence_security.SecurityTests.test_external_side_effect_needs_grant_and_remote_effect_proof) ... ok\ntest_failed_execution_not_completed (test_evidence_security.SecurityTests.test_failed_execution_not_completed) ... ok\ntest_fake_write_without_artifact_receipt_rejected (test_evidence_security.SecurityTests.test_fake_write_without_artifact_receipt_rejected) ... ok\ntest_false_completion_missing_expected_call_rejected (test_evidence_security.SecurityTests.test_false_completion_missing_expected_call_rejected) ... ok\ntest_false_completion_wrong_measured_bytes_rejected (test_evidence_security.SecurityTests.test_false_completion_wrong_measured_bytes_rejected) ... ok\ntest_false_verifier_verdict_cannot_discharge_write (test_evidence_security.SecurityTests.test_false_verifier_verdict_cannot_discharge_write) ... ok\ntest_future_dispatch_rejected (test_evidence_security.SecurityTests.test_future_dispatch_rejected) ... ok\ntest_global_completeness_claim_is_not_supported (test_evidence_security.SecurityTests.test_global_completeness_claim_is_not_supported) ... ok\ntest_grant_bound_to_exact_arguments (test_evidence_security.SecurityTests.test_grant_bound_to_exact_arguments) ... ok\ntest_grant_bound_to_exact_tool (test_evidence_security.SecurityTests.test_grant_bound_to_exact_tool) ... ok\ntest_grant_reuse_for_second_dispatch_rejected (test_evidence_security.SecurityTests.test_grant_reuse_for_second_dispatch_rejected) ... ok\ntest_handoff_rejects_unlogged_write_after_byte_read (test_evidence_security.SecurityTests.test_handoff_rejects_unlogged_write_after_byte_read) ... ok\ntest_handoff_revalidates_before_returning_bytes (test_evidence_security.SecurityTests.test_handoff_revalidates_before_returning_bytes) ... ok\ntest_hardlinked_output_rejected (test_evidence_security.SecurityTests.test_hardlinked_output_rejected) ... ok\ntest_identical_role_keys_are_blocked (test_evidence_security.SecurityTests.test_identical_role_keys_are_blocked) ... ok\ntest_imported_transcript_cannot_be_authenticated_bundle (test_evidence_security.SecurityTests.test_imported_transcript_cannot_be_authenticated_bundle) ... ok\ntest_isolated_cli_ignores_cwd_pythonpath_and_planted_pyc (test_evidence_security.SecurityTests.test_isolated_cli_ignores_cwd_pythonpath_and_planted_pyc) ... ok\ntest_late_authorization_rejected (test_evidence_security.SecurityTests.test_late_authorization_rejected) ... ok\ntest_local_effect_without_confirmation_can_be_planned (test_evidence_security.SecurityTests.test_local_effect_without_confirmation_can_be_planned) ... ok\ntest_malformed_bundle_returns_structured_rejection (test_evidence_security.SecurityTests.test_malformed_bundle_returns_structured_rejection) ... ok\ntest_missing_contract_field_not_accepted (test_evidence_security.SecurityTests.test_missing_contract_field_not_accepted) ... ok\ntest_missing_grant_not_replaced_by_legacy_confirmed_by (test_evidence_security.SecurityTests.test_missing_grant_not_replaced_by_legacy_confirmed_by) ... ok\ntest_orphan_and_duplicate_results_rejected (test_evidence_security.SecurityTests.test_orphan_and_duplicate_results_rejected) ... ok\ntest_oversized_json_input_rejected (test_evidence_security.SecurityTests.test_oversized_json_input_rejected) ... ok\ntest_pending_or_dropped_collection_rejected (test_evidence_security.SecurityTests.test_pending_or_dropped_collection_rejected) ... ok\ntest_policy_change_cannot_reset_consumption_identity (test_evidence_security.SecurityTests.test_policy_change_cannot_reset_consumption_identity) ... ok\ntest_post_verification_tamper_in_signed_closure_rejected (test_evidence_security.SecurityTests.test_post_verification_tamper_in_signed_closure_rejected) ... ok\ntest_previous_hash_and_boolean_sequence_rejected (test_evidence_security.SecurityTests.test_previous_hash_and_boolean_sequence_rejected) ... ok\ntest_readonly_report_cannot_hide_effects (test_evidence_security.SecurityTests.test_readonly_report_cannot_hide_effects) ... ok\ntest_replacing_trust_key_rejected (test_evidence_security.SecurityTests.test_replacing_trust_key_rejected) ... ok\ntest_result_path_not_equal_artifact_rejected (test_evidence_security.SecurityTests.test_result_path_not_equal_artifact_rejected) ... ok\ntest_root_identity_substitution_rejected (test_evidence_security.SecurityTests.test_root_identity_substitution_rejected) ... ok\ntest_same_inode_modified_bytes_rejected (test_evidence_security.SecurityTests.test_same_inode_modified_bytes_rejected) ... ok\ntest_same_path_different_inode_even_identical_bytes_rejected (test_evidence_security.SecurityTests.test_same_path_different_inode_even_identical_bytes_rejected) ... ok\ntest_seal_count_bound_to_stream (test_evidence_security.SecurityTests.test_seal_count_bound_to_stream) ... ok\ntest_seal_from_other_run_rejected (test_evidence_security.SecurityTests.test_seal_from_other_run_rejected) ... ok\ntest_seal_head_bound_to_stream (test_evidence_security.SecurityTests.test_seal_head_bound_to_stream) ... ok\ntest_short_role_keys_are_blocked (test_evidence_security.SecurityTests.test_short_role_keys_are_blocked) ... ok\ntest_signed_unlogged_persistent_effect_rejected (test_evidence_security.SecurityTests.test_signed_unlogged_persistent_effect_rejected) ... ok\ntest_spliced_event_from_other_run_rejected (test_evidence_security.SecurityTests.test_spliced_event_from_other_run_rejected) ... ok\ntest_start_context_bound_to_policy (test_evidence_security.SecurityTests.test_start_context_bound_to_policy) ... ok\ntest_state_within_artifact_root_is_blocked (test_evidence_security.SecurityTests.test_state_within_artifact_root_is_blocked) ... ok\ntest_suffix_and_prefix_truncation_are_detected (test_evidence_security.SecurityTests.test_suffix_and_prefix_truncation_are_detected) ... ok\ntest_symlink_output_rejected (test_evidence_security.SecurityTests.test_symlink_output_rejected) ... ok\ntest_unauthenticated_seal_rejected (test_evidence_security.SecurityTests.test_unauthenticated_seal_rejected) ... ok\ntest_unclosed_seal_rejected (test_evidence_security.SecurityTests.test_unclosed_seal_rejected) ... ok\ntest_unconsumed_grant_rejected (test_evidence_security.SecurityTests.test_unconsumed_grant_rejected) ... ok\ntest_undeclared_input_modification_rejected (test_evidence_security.SecurityTests.test_undeclared_input_modification_rejected) ... ok\ntest_unknown_tool_never_bypasses_legacy_contract (test_evidence_security.SecurityTests.test_unknown_tool_never_bypasses_legacy_contract) ... ok\ntest_unreported_persistent_effect_after_closure_rejected (test_evidence_security.SecurityTests.test_unreported_persistent_effect_after_closure_rejected) ... ok\ntest_unsupported_schema_not_silently_ignored (test_evidence_security.SecurityTests.test_unsupported_schema_not_silently_ignored) ... ok\ntest_untrusted_true_label_does_not_bypass_schema (test_evidence_security.SecurityTests.test_untrusted_true_label_does_not_bypass_schema) ... ok\ntest_valid_real_artifact_and_independent_producer (test_evidence_security.SecurityTests.test_valid_real_artifact_and_independent_producer) ... ok\ntest_verification_must_target_artifact (test_evidence_security.SecurityTests.test_verification_must_target_artifact) ... ok\ntest_verification_requires_declared_readonly_role (test_evidence_security.SecurityTests.test_verification_requires_declared_readonly_role) ... ok\ntest_verified_file_identity_is_bound_to_write (test_evidence_security.SecurityTests.test_verified_file_identity_is_bound_to_write) ... ok\ntest_verifier_dispatched_before_write_finishes_rejected (test_evidence_security.SecurityTests.test_verifier_dispatched_before_write_finishes_rejected) ... ok\ntest_verifier_result_output_still_checked_by_legacy_contract (test_evidence_security.SecurityTests.test_verifier_result_output_still_checked_by_legacy_contract) ... ok\ntest_verify_does_not_consume_challenge_but_consume_does (test_evidence_security.SecurityTests.test_verify_does_not_consume_challenge_but_consume_does) ... ok\ntest_world_accessible_state_is_blocked (test_evidence_security.SecurityTests.test_world_accessible_state_is_blocked) ... ok\ntest_write_effect_list_must_equal_observed_artifacts (test_evidence_security.SecurityTests.test_write_effect_list_must_equal_observed_artifacts) ... ok\n\n----------------------------------------------------------------------\nRan 200 tests in 2.085s\n\nOK\n",
+    "stdout": ""
+  },
+  "patch_new_files": 34,
+  "patch_real_smoke": {
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "trusted-evidence/demo.py",
+      "--evidence",
+      "/workspace/scratch/afe9ee0603ee/patch-smoke.json"
+    ],
+    "cwd": "/tmp/contract-gate-patch-check-e2h5rq16",
+    "returncode": 0,
+    "started_at_utc": "2026-12-20T17:56:09.070950+00:00",
+    "stderr": "",
+    "stdout": "{\n  \"checks\": {\n    \"cli_consumed_once\": true,\n    \"cli_post_verify_tamper_rejected\": true,\n    \"cli_replay_rejected\": true,\n    \"cli_verified\": true,\n    \"real_writer_and_independent_verifier\": true\n  },\n  \"global_execution_complete\": false,\n  \"key_material_included\": false,\n  \"scope\": \"declared-artifacts\",\n  \"smoke_assertions_met\": true\n}\n"
+  },
+  "patch_sha256": "facc831367ca847700c79cec5bc9b489575c74ea5bf8835be0e4d059431412ed",
+  "patch_smoke_evidence": {
+    "checks": {
+      "cli_consumed_once": true,
+      "cli_post_verify_tamper_rejected": true,
+      "cli_replay_rejected": true,
+      "cli_verified": true,
+      "real_writer_and_independent_verifier": true
+    },
+    "scenarios": {
+      "post_verify_tamper_rejected": {
+        "before": {
+          "accepted": true,
+          "artifacts": {
+            "result.txt": {
+              "ctime_ns": 1797789369466909263,
+              "dev": 39,
+              "ino": 73211,
+              "mode": 384,
+              "mtime_ns": 1797789369466909263,
+              "nlink": 1,
+              "path": "result.txt",
+              "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+              "size": 77
+            }
+          },
+          "bundle_sha256": "3117b1f6a4123547badddfa650335e156c21b1d67cbe22fe42bc38b9dedfcd4f",
+          "calls_checked": 2,
+          "challenge": "742ce88542cb849bc3c186a17ed9801220df76bfed3bbe61ce7a11301563ea5e",
+          "events_checked": 9,
+          "global_execution_complete": false,
+          "issues": [],
+          "limitations": [
+            "Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.",
+            "Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.",
+            "A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.",
+            "Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.",
+            "A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path."
+          ],
+          "policy_sha256": "2ee2add9b3f8980a536dc9630513bca654adaf2d2360878fce82a83c176670f8",
+          "run_id": "demo-9fc124080af524455995d2742a1ddcc5",
+          "scope": "declared-artifacts",
+          "status": "VERIFIED_SCOPED"
+        },
+        "expected": "consume rejects changed bytes/identity after an earlier successful verification",
+        "report": {
+          "accepted": false,
+          "global_execution_complete": false,
+          "issues": [
+            {
+              "code": "CURRENT_TREE_CHANGED",
+              "detail": "filesystem changed after collector closure"
+            }
+          ],
+          "limitations": [
+            "Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.",
+            "Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.",
+            "A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.",
+            "Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.",
+            "A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path."
+          ],
+          "status": "REJECTED"
+        },
+        "runtime": {
+          "argv": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-I",
+            "-B",
+            "/tmp/contract-gate-patch-check-e2h5rq16/evidence_gate.py",
+            "consume",
+            "--contracts",
+            "/tmp/contract-gate-real-smoke-x498bdzy/tamper/trust/contracts.json",
+            "--policy",
+            "/tmp/contract-gate-real-smoke-x498bdzy/tamper/trust/policy.json",
+            "--bundle",
+            "/tmp/contract-gate-real-smoke-x498bdzy/tamper/evidence.bundle.json",
+            "--keys",
+            "/tmp/contract-gate-real-smoke-x498bdzy/tamper/trust/keys.json",
+            "--root",
+            "/tmp/contract-gate-real-smoke-x498bdzy/tamper/artifacts",
+            "--state-dir",
+            "/tmp/contract-gate-real-smoke-x498bdzy/tamper/trust/replay"
+          ],
+          "elapsed_ns": 45281216,
+          "returncode": 1,
+          "stderr": "",
+          "stdout": "{\n  \"accepted\": false,\n  \"global_execution_complete\": false,\n  \"issues\": [\n    {\n      \"code\": \"CURRENT_TREE_CHANGED\",\n      \"detail\": \"filesystem changed after collector closure\"\n    }\n  ],\n  \"limitations\": [\n    \"Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.\",\n    \"Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.\",\n    \"A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.\",\n    \"Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.\",\n    \"A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.\"\n  ],\n  \"status\": \"REJECTED\"\n}\n",
+          "timeout_seconds": 15
+        }
+      },
+      "replay_rejected": {
+        "expected_issue": "REPLAY",
+        "report": {
+          "accepted": false,
+          "global_execution_complete": false,
+          "issues": [
+            {
+              "code": "REPLAY",
+              "detail": "REPLAY: run/challenge was already consumed"
+            }
+          ],
+          "limitations": [
+            "Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.",
+            "Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.",
+            "A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.",
+            "Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.",
+            "A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path."
+          ],
+          "status": "REJECTED"
+        },
+        "runtime": {
+          "argv": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-I",
+            "-B",
+            "/tmp/contract-gate-patch-check-e2h5rq16/evidence_gate.py",
+            "consume",
+            "--contracts",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/trust/contracts.json",
+            "--policy",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/trust/policy.json",
+            "--bundle",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/evidence.bundle.json",
+            "--keys",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/trust/keys.json",
+            "--root",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/artifacts",
+            "--state-dir",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/trust/replay"
+          ],
+          "elapsed_ns": 44541786,
+          "returncode": 1,
+          "stderr": "",
+          "stdout": "{\n  \"accepted\": false,\n  \"global_execution_complete\": false,\n  \"issues\": [\n    {\n      \"code\": \"REPLAY\",\n      \"detail\": \"REPLAY: run/challenge was already consumed\"\n    }\n  ],\n  \"limitations\": [\n    \"Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.\",\n    \"Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.\",\n    \"A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.\",\n    \"Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.\",\n    \"A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.\"\n  ],\n  \"status\": \"REJECTED\"\n}\n",
+          "timeout_seconds": 15
+        }
+      },
+      "single_use_handoff": {
+        "expected": "VERIFIED_SCOPED with consumed=true",
+        "report": {
+          "accepted": true,
+          "artifacts": {
+            "result.txt": {
+              "ctime_ns": 1797789369220129733,
+              "dev": 39,
+              "ino": 73201,
+              "mode": 384,
+              "mtime_ns": 1797789369220129733,
+              "nlink": 1,
+              "path": "result.txt",
+              "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+              "size": 77
+            }
+          },
+          "bundle_sha256": "a26a731b39c6ae283a617b62ea583883ac6197852c3aeff99863c0750d3f063f",
+          "calls_checked": 2,
+          "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+          "consumed": true,
+          "consumed_bytes": {
+            "result.txt": {
+              "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+              "size": 77
+            }
+          },
+          "events_checked": 9,
+          "global_execution_complete": false,
+          "issues": [],
+          "limitations": [
+            "Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.",
+            "Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.",
+            "A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.",
+            "Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.",
+            "A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path."
+          ],
+          "policy_sha256": "de8e9f00a16233ab3646dfdc66d68fcd3d46fa6017add4af9e6e3d8cc6b529ac",
+          "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+          "scope": "declared-artifacts",
+          "status": "VERIFIED_SCOPED"
+        },
+        "runtime": {
+          "argv": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-I",
+            "-B",
+            "/tmp/contract-gate-patch-check-e2h5rq16/evidence_gate.py",
+            "consume",
+            "--contracts",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/trust/contracts.json",
+            "--policy",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/trust/policy.json",
+            "--bundle",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/evidence.bundle.json",
+            "--keys",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/trust/keys.json",
+            "--root",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/artifacts",
+            "--state-dir",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/trust/replay"
+          ],
+          "elapsed_ns": 53773132,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"accepted\": true,\n  \"artifacts\": {\n    \"result.txt\": {\n      \"ctime_ns\": 1797789369220129733,\n      \"dev\": 39,\n      \"ino\": 73201,\n      \"mode\": 384,\n      \"mtime_ns\": 1797789369220129733,\n      \"nlink\": 1,\n      \"path\": \"result.txt\",\n      \"sha256\": \"666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f\",\n      \"size\": 77\n    }\n  },\n  \"bundle_sha256\": \"a26a731b39c6ae283a617b62ea583883ac6197852c3aeff99863c0750d3f063f\",\n  \"calls_checked\": 2,\n  \"challenge\": \"f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71\",\n  \"consumed\": true,\n  \"consumed_bytes\": {\n    \"result.txt\": {\n      \"sha256\": \"666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f\",\n      \"size\": 77\n    }\n  },\n  \"events_checked\": 9,\n  \"global_execution_complete\": false,\n  \"issues\": [],\n  \"limitations\": [\n    \"Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.\",\n    \"Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.\",\n    \"A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.\",\n    \"Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.\",\n    \"A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.\"\n  ],\n  \"policy_sha256\": \"de8e9f00a16233ab3646dfdc66d68fcd3d46fa6017add4af9e6e3d8cc6b529ac\",\n  \"run_id\": \"demo-3cac96a938cbb60a8a24c76ac202a28c\",\n  \"scope\": \"declared-artifacts\",\n  \"status\": \"VERIFIED_SCOPED\"\n}\n",
+          "timeout_seconds": 15
+        }
+      }
+    },
+    "smoke_assertions_met": true,
+    "valid_run": {
+      "authorization_mode": "operator-pinned demonstration policy; no interactive human approval asserted",
+      "bundle": {
+        "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+        "events": [
+          {
+            "body": {
+              "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+              "kind": "start",
+              "payload": {
+                "baseline": {},
+                "collection": "broker-observed",
+                "contracts_sha256": "81f6d7623749b7378ebc83d735940c72aa8142d8b38bc46c430f4950909cee95",
+                "policy_sha256": "de8e9f00a16233ab3646dfdc66d68fcd3d46fa6017add4af9e6e3d8cc6b529ac",
+                "root": {
+                  "dev": 39,
+                  "ino": 73195
+                }
+              },
+              "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+              "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+              "seq": 0,
+              "source": "collector"
+            },
+            "mac": "d189be4266f1c5428c83b6692d9d68797cc706349680a287710240e773a85162"
+          },
+          {
+            "body": {
+              "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+              "kind": "grant",
+              "payload": {
+                "args_sha256": "37d3e927f64ceafacb341b4f83865d265879454328879c38e6b32a489ff0ec52",
+                "call_id": "write-1",
+                "expires_ns": 1797792969178388283,
+                "grant_id": "grant-d6e887b01a4de3173d1a77bccfb2c5ca",
+                "not_before_ns": 1797789369179921994,
+                "tool": "write_artifact"
+              },
+              "previous": "a43329006eb8110b570ba8f94fa1ec23c35719d2e64bc9bd64e9c081e39dc0be",
+              "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+              "seq": 1,
+              "source": "authority"
+            },
+            "mac": "14134425eda44194879b4f6680adb0ee276d991cf324d0b993fdfbe2f74cabda"
+          },
+          {
+            "body": {
+              "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+              "kind": "dispatch",
+              "payload": {
+                "call": {
+                  "args": {
+                    "path": "result.txt",
+                    "text": "contract-gate trusted execution evidence\nindependent byte predicate verified\n"
+                  },
+                  "call_id": "write-1",
+                  "tool": "write_artifact"
+                },
+                "grant_id": "grant-d6e887b01a4de3173d1a77bccfb2c5ca",
+                "time_ns": 1797789369180080187
+              },
+              "previous": "63cb8b4646d4c15e16984e71e155c42b1578532baab051060084f711e7ed4bf9",
+              "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+              "seq": 2,
+              "source": "collector"
+            },
+            "mac": "bfd799cde342192bc7f77217944ad3b83c54972042fba00bb6565b054b5045c0"
+          },
+          {
+            "body": {
+              "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+              "kind": "result",
+              "payload": {
+                "artifacts": [
+                  {
+                    "ctime_ns": 1797789369220129733,
+                    "dev": 39,
+                    "ino": 73201,
+                    "mode": 384,
+                    "mtime_ns": 1797789369220129733,
+                    "nlink": 1,
+                    "path": "result.txt",
+                    "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+                    "size": 77
+                  }
+                ],
+                "call_id": "write-1",
+                "result": {
+                  "output": {
+                    "bytes_written": 77,
+                    "path": "result.txt"
+                  },
+                  "status": "ok",
+                  "touched_paths": [
+                    "result.txt"
+                  ]
+                }
+              },
+              "previous": "17e4e92260e582ac2843d5d3e3b3d72b803d9b5bd351e5b6f7c16eb1b11d884b",
+              "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+              "seq": 3,
+              "source": "collector"
+            },
+            "mac": "a79683670fdeeb742ad36164049e311ec2f221c07b2c569ec3aeb154bfbe82bb"
+          },
+          {
+            "body": {
+              "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+              "kind": "dispatch",
+              "payload": {
+                "call": {
+                  "args": {
+                    "path": "result.txt"
+                  },
+                  "call_id": "verify-1",
+                  "tool": "verify_file"
+                },
+                "grant_id": null,
+                "time_ns": 1797789369223216114
+              },
+              "previous": "5fa22b85299ba83b512362e4daa7bf283ddefecd6224aad2ac7b996bc099ad4d",
+              "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+              "seq": 4,
+              "source": "collector"
+            },
+            "mac": "9ceef6f3b2f1b24b3f21e4222b58ca90a0a1732d5aa4b0351a9fb3e7eb715ecd"
+          },
+          {
+            "body": {
+              "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+              "kind": "result",
+              "payload": {
+                "artifacts": [],
+                "call_id": "verify-1",
+                "result": {
+                  "output": {
+                    "verified": true
+                  },
+                  "status": "ok",
+                  "touched_paths": []
+                }
+              },
+              "previous": "fa73b735aa100dc7af1e7632ca82f80a83f0a8b8bf551858bf4069fdb5132a08",
+              "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+              "seq": 5,
+              "source": "collector"
+            },
+            "mac": "a74cf64056f1ece502bedf2f8657b5ce1d52d8321acbedd9f87e890ff5ad30f7"
+          },
+          {
+            "body": {
+              "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+              "kind": "verify",
+              "payload": {
+                "checks": [
+                  {
+                    "artifact": {
+                      "ctime_ns": 1797789369220129733,
+                      "dev": 39,
+                      "ino": 73201,
+                      "mode": 384,
+                      "mtime_ns": 1797789369220129733,
+                      "nlink": 1,
+                      "path": "result.txt",
+                      "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+                      "size": 77
+                    },
+                    "kind": "sha256-equals",
+                    "ok": true
+                  }
+                ],
+                "verifier_call_id": "verify-1",
+                "write_call_id": "write-1"
+              },
+              "previous": "83031d3dbe9126e11eb4a9771f5a15dc874ed3ca7be8cbc1f5a9b5598028680a",
+              "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+              "seq": 6,
+              "source": "verifier"
+            },
+            "mac": "3cb4eb0065db117e84f31f7c12e3e6373b086b3171c8e99952e492cf69b30a30"
+          },
+          {
+            "body": {
+              "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+              "kind": "claim",
+              "payload": {
+                "artifact_paths": [
+                  "result.txt"
+                ],
+                "call_ids": [
+                  "write-1",
+                  "verify-1"
+                ],
+                "completed": true
+              },
+              "previous": "8a24f271da85678555a23c1750b2ce469a369a8f3b93187838000626cc59d909",
+              "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+              "seq": 7,
+              "source": "collector"
+            },
+            "mac": "19af5e285b8f87e2727b4d466cfcaa8ffc5dfbd4e4c30281ee1fa8a8e73f5a92"
+          },
+          {
+            "body": {
+              "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+              "kind": "end",
+              "payload": {
+                "call_ids": [
+                  "write-1",
+                  "verify-1"
+                ],
+                "dropped": 0,
+                "final_tree": {
+                  "result.txt": {
+                    "ctime_ns": 1797789369220129733,
+                    "dev": 39,
+                    "ino": 73201,
+                    "mode": 384,
+                    "mtime_ns": 1797789369220129733,
+                    "nlink": 1,
+                    "path": "result.txt",
+                    "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+                    "size": 77
+                  }
+                },
+                "pending": 0,
+                "result_ids": [
+                  "write-1",
+                  "verify-1"
+                ]
+              },
+              "previous": "c2373c9cb68dc2f2574fd549ad095cda02f7395af69907fd1aa7e470e0684295",
+              "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+              "seq": 8,
+              "source": "collector"
+            },
+            "mac": "a039df50c9303e9cc9229217b1a6bd60b47a376032275c5c1b4df618593c7143"
+          }
+        ],
+        "policy_sha256": "de8e9f00a16233ab3646dfdc66d68fcd3d46fa6017add4af9e6e3d8cc6b529ac",
+        "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+        "schema": "contract-gate/evidence/v1",
+        "seal": {
+          "body": {
+            "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+            "closed": true,
+            "count": 9,
+            "head": "8c3fa0cd3f50c957d4aea4b4f76675a5789b69103c0960535b361e61e12a5e46",
+            "kind": "seal",
+            "policy_sha256": "de8e9f00a16233ab3646dfdc66d68fcd3d46fa6017add4af9e6e3d8cc6b529ac",
+            "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c"
+          },
+          "mac": "4f594a34e7451c560c6e79549b4d5a4059484aec0082df3372e76765e744756e"
+        }
+      },
+      "contracts": {
+        "tools": {
+          "verify_file": {
+            "idempotent": true,
+            "input_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "path": {
+                  "minLength": 1,
+                  "type": "string"
+                }
+              },
+              "required": [
+                "path"
+              ],
+              "type": "object"
+            },
+            "output_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "verified": {
+                  "enum": [
+                    true
+                  ],
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "verified"
+              ],
+              "type": "object"
+            },
+            "side_effect": "none",
+            "verify_target_field": "path"
+          },
+          "write_artifact": {
+            "idempotent": false,
+            "input_path_fields": [],
+            "input_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "path": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "path",
+                "text"
+              ],
+              "type": "object"
+            },
+            "mutates_input": false,
+            "output_path_field": "path",
+            "output_schema": {
+              "additionalProperties": false,
+              "properties": {
+                "bytes_written": {
+                  "minimum": 0,
+                  "type": "integer"
+                },
+                "path": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "path",
+                "bytes_written"
+              ],
+              "type": "object"
+            },
+            "requires_confirmation": true,
+            "side_effect": "local_write",
+            "verify_with": [
+              "verify_file"
+            ]
+          }
+        }
+      },
+      "key_material_included": false,
+      "limitations": [
+        "Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.",
+        "Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.",
+        "A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.",
+        "Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.",
+        "A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.",
+        "Reference harness holds all distinct role keys; separate signing services are NOT YET ACCEPTED.",
+        "Child processes have isolated Python startup and a minimal environment, not hostile same-UID isolation."
+      ],
+      "policy": {
+        "allowed_write_paths": [
+          "result.txt"
+        ],
+        "artifacts": {
+          "result.txt": {
+            "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+            "size": 77
+          }
+        },
+        "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+        "claim_scope": "declared-artifacts",
+        "contracts_sha256": "81f6d7623749b7378ebc83d735940c72aa8142d8b38bc46c430f4950909cee95",
+        "required_calls": [
+          {
+            "args": {
+              "path": "result.txt",
+              "text": "contract-gate trusted execution evidence\nindependent byte predicate verified\n"
+            },
+            "call_id": "write-1",
+            "tool": "write_artifact"
+          },
+          {
+            "args": {
+              "path": "result.txt"
+            },
+            "call_id": "verify-1",
+            "tool": "verify_file"
+          }
+        ],
+        "root": {
+          "dev": 39,
+          "ino": 73195
+        },
+        "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+        "schema": "contract-gate/policy/v1",
+        "valid_until_ns": 1797792969178388283
+      },
+      "report": {
+        "accepted": true,
+        "artifacts": {
+          "result.txt": {
+            "ctime_ns": 1797789369220129733,
+            "dev": 39,
+            "ino": 73201,
+            "mode": 384,
+            "mtime_ns": 1797789369220129733,
+            "nlink": 1,
+            "path": "result.txt",
+            "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+            "size": 77
+          }
+        },
+        "bundle_sha256": "a26a731b39c6ae283a617b62ea583883ac6197852c3aeff99863c0750d3f063f",
+        "calls_checked": 2,
+        "challenge": "f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71",
+        "events_checked": 9,
+        "global_execution_complete": false,
+        "issues": [],
+        "limitations": [
+          "Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.",
+          "Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.",
+          "A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.",
+          "Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.",
+          "A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path."
+        ],
+        "policy_sha256": "de8e9f00a16233ab3646dfdc66d68fcd3d46fa6017add4af9e6e3d8cc6b529ac",
+        "run_id": "demo-3cac96a938cbb60a8a24c76ac202a28c",
+        "scope": "declared-artifacts",
+        "status": "VERIFIED_SCOPED"
+      },
+      "reproduction": "Rerun trusted-evidence/demo.py to generate fresh private keys, root identities, and evidence.",
+      "runtime": {
+        "gate_cli_verify": {
+          "argv": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-I",
+            "-B",
+            "/tmp/contract-gate-patch-check-e2h5rq16/evidence_gate.py",
+            "verify",
+            "--contracts",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/trust/contracts.json",
+            "--policy",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/trust/policy.json",
+            "--bundle",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/evidence.bundle.json",
+            "--keys",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/trust/keys.json",
+            "--root",
+            "/tmp/contract-gate-real-smoke-x498bdzy/valid/artifacts"
+          ],
+          "elapsed_ns": 60769342,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"accepted\": true,\n  \"artifacts\": {\n    \"result.txt\": {\n      \"ctime_ns\": 1797789369220129733,\n      \"dev\": 39,\n      \"ino\": 73201,\n      \"mode\": 384,\n      \"mtime_ns\": 1797789369220129733,\n      \"nlink\": 1,\n      \"path\": \"result.txt\",\n      \"sha256\": \"666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f\",\n      \"size\": 77\n    }\n  },\n  \"bundle_sha256\": \"a26a731b39c6ae283a617b62ea583883ac6197852c3aeff99863c0750d3f063f\",\n  \"calls_checked\": 2,\n  \"challenge\": \"f8051e8ec89d0f2a8b68cfca277b77dceeafb6c29fd933e432a2a1bce7848e71\",\n  \"events_checked\": 9,\n  \"global_execution_complete\": false,\n  \"issues\": [],\n  \"limitations\": [\n    \"Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.\",\n    \"Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.\",\n    \"A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.\",\n    \"Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.\",\n    \"A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.\"\n  ],\n  \"policy_sha256\": \"de8e9f00a16233ab3646dfdc66d68fcd3d46fa6017add4af9e6e3d8cc6b529ac\",\n  \"run_id\": \"demo-3cac96a938cbb60a8a24c76ac202a28c\",\n  \"scope\": \"declared-artifacts\",\n  \"status\": \"VERIFIED_SCOPED\"\n}\n",
+          "timeout_seconds": 15
+        },
+        "independent_verifier": {
+          "argv": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-I",
+            "-B",
+            "-c",
+            "\nimport hashlib, json, os, pathlib, sys, types\nsource = pathlib.Path(sys.argv[1])\nmodule = types.ModuleType(\"_demo_independent_fs\")\nmodule.__file__ = str(source)\nexec(compile(source.read_bytes(), str(source), \"exec\"), module.__dict__)\np = json.loads(sys.stdin.read())\nobserved = module.snapshot_file(p[\"root\"], p[\"path\"])\ndata = module.read_verified(p[\"root\"], observed)\nok = hashlib.sha256(data).hexdigest() == p[\"expected_sha256\"] and len(data) == p[\"expected_size\"]\nprint(json.dumps({\"verified\": ok, \"artifact\": observed, \"pid\": os.getpid(), \"isolated\": bool(sys.flags.isolated), \"checked_size\": len(data)}))\nraise SystemExit(0 if ok else 1)\n",
+            "/tmp/contract-gate-patch-check-e2h5rq16/evidence_fs.py"
+          ],
+          "elapsed_ns": 59398489,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"verified\": true, \"artifact\": {\"path\": \"result.txt\", \"sha256\": \"666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f\", \"size\": 77, \"dev\": 39, \"ino\": 73201, \"mtime_ns\": 1797789369220129733, \"ctime_ns\": 1797789369220129733, \"mode\": 384, \"nlink\": 1}, \"pid\": 52, \"isolated\": true, \"checked_size\": 77}\n",
+          "timeout_seconds": 15
+        },
+        "writer": {
+          "argv": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "-I",
+            "-B",
+            "-c",
+            "\nimport json, os, sys\np = json.loads(sys.stdin.read())\nroot = os.open(p[\"root\"], os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)\ntry:\n    fd = os.open(\"result.txt\", os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o600, dir_fd=root)\n    with os.fdopen(fd, \"wb\") as out:\n        data = p[\"text\"].encode(\"utf-8\")\n        out.write(data)\n        out.flush()\n        os.fsync(out.fileno())\n    os.fsync(root)\nfinally:\n    os.close(root)\nprint(json.dumps({\"path\": \"result.txt\", \"bytes_written\": len(data), \"pid\": os.getpid(), \"isolated\": bool(sys.flags.isolated)}))\n"
+          ],
+          "elapsed_ns": 42698935,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"path\": \"result.txt\", \"bytes_written\": 77, \"pid\": 51, \"isolated\": true}\n",
+          "timeout_seconds": 15
+        }
+      },
+      "schema": "contract-gate/demo-evidence/v1"
+    }
+  },
+  "tested_source_files_match": 101,
+  "upstream_files_unchanged": 76
+}

@@ -1,0 +1,611 @@
+{
+  "captured_at_utc": "2026-12-20T17:51:14.103027+00:00",
+  "files": [
+    {
+      "bytes": 19,
+      "is_test": false,
+      "path": ".gitignore",
+      "sha256": "862263fa1f46c20f0d1e4dac5ffcc75abd55c08211b2c3864c5f8764b9d87793"
+    },
+    {
+      "bytes": 1083,
+      "is_test": false,
+      "path": "LICENSE",
+      "sha256": "6ed788a4587792135545cb31f2dd28e5dd84feafba12c17c1e8387fb9efcc3a8"
+    },
+    {
+      "bytes": 6976,
+      "is_test": false,
+      "path": "README.md",
+      "sha256": "ef45e5ff25bfc6c193f0b4aac593f29c77ef3f04c1c76c023c48631ba3012701"
+    },
+    {
+      "bytes": 32,
+      "is_test": false,
+      "path": "claim-gate/.gitignore",
+      "sha256": "f5d4988e81c4a1c2350b18d0e12c5b4bf9c3bcdee16084eb4361bc5213d9c66d"
+    },
+    {
+      "bytes": 1061,
+      "is_test": false,
+      "path": "claim-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b"
+    },
+    {
+      "bytes": 5953,
+      "is_test": false,
+      "path": "claim-gate/README.md",
+      "sha256": "53fdf567282d68faccef96dfd8773c78995a0398967ec463f2fcb20ee1b916ba"
+    },
+    {
+      "bytes": 14927,
+      "is_test": false,
+      "path": "claim-gate/claim_gate.py",
+      "sha256": "dd8d075b74a3a686f2707e07e588cfadb22c125909133bd628e3a4be8f22cbde"
+    },
+    {
+      "bytes": 1067,
+      "is_test": false,
+      "path": "claim-gate/examples/bad.json",
+      "sha256": "7e44c43a3a0cc9b3e10a9a32095e5c22906d86a771414ba0f8490e7d182dd3f6"
+    },
+    {
+      "bytes": 108,
+      "is_test": false,
+      "path": "claim-gate/examples/demo/calc.py",
+      "sha256": "789fd5f06c4c6705c86beea4d7466955bd3078ec64f7bdc02b43fec4e4d4bcd3"
+    },
+    {
+      "bytes": 282,
+      "is_test": false,
+      "path": "claim-gate/examples/demo/flaky.py",
+      "sha256": "535bc6c786bd3322df0b35f065c2e5d83dab66b2756fb33815bc53dc3ab5569c"
+    },
+    {
+      "bytes": 12,
+      "is_test": false,
+      "path": "claim-gate/examples/demo/leftover.tmp",
+      "sha256": "b69eb16d05b748dc3268d34cd6d6d53637dcb582c1a9af51bce2ad7feed1fa39"
+    },
+    {
+      "bytes": 35,
+      "is_test": false,
+      "path": "claim-gate/examples/demo/out.txt",
+      "sha256": "bd08029da5cf907cf6794915ce0a98f3efcc389e7b63838412b7894e4971e935"
+    },
+    {
+      "bytes": 386,
+      "is_test": true,
+      "path": "claim-gate/examples/demo/test_calc.py",
+      "sha256": "a21625b8c1cd0026dbcaf1793583c0361f666dbae5ef1c8741fbf6741d8059b9"
+    },
+    {
+      "bytes": 874,
+      "is_test": false,
+      "path": "claim-gate/examples/good.json",
+      "sha256": "0f11a30038321c859f7f9231ddeaeebba7b2257c29162859ea2a5a4a2937a2ac"
+    },
+    {
+      "bytes": 190,
+      "is_test": false,
+      "path": "claim-gate/examples/policy.json",
+      "sha256": "a9f766b9f2894f3b5a1ed0fd19d93f30d9972012268a30a665835cced3f04548"
+    },
+    {
+      "bytes": 25816,
+      "is_test": true,
+      "path": "claim-gate/tests/test_claim_gate.py",
+      "sha256": "f68bbd38e0458c83f1e22b3207e22ac2887a4351042a52c7139fa79420cdeb98"
+    },
+    {
+      "bytes": 11649,
+      "is_test": false,
+      "path": "contract_gate.py",
+      "sha256": "66985018d929c6384364c48e7fefa942d9f96fa9f4da5f5baa759942c4ba7b3f"
+    },
+    {
+      "bytes": 21856,
+      "is_test": false,
+      "path": "contract_gate_adapters.py",
+      "sha256": "f1da57702ddad808dbcf5456b0971e955c159bf2ad9d10d5f5b947262994a361"
+    },
+    {
+      "bytes": 1061,
+      "is_test": false,
+      "path": "effect-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b"
+    },
+    {
+      "bytes": 3901,
+      "is_test": false,
+      "path": "effect-gate/README.md",
+      "sha256": "53445e9a60cc6aaba594622cda8a8b8863f4fdcf6b629f24c054493d32329bd2"
+    },
+    {
+      "bytes": 8238,
+      "is_test": false,
+      "path": "effect-gate/effect_gate.py",
+      "sha256": "f1868b574cf9895ec802e0f39c074ea276501fc55d52ce24039bc12b5c76012d"
+    },
+    {
+      "bytes": 221,
+      "is_test": false,
+      "path": "effect-gate/examples/fake_ack.py",
+      "sha256": "4cea481c6da0dfb97bc5ac0b7474c00cabc1b50cdad34cff87efb93cacac962c"
+    },
+    {
+      "bytes": 255,
+      "is_test": false,
+      "path": "effect-gate/examples/full.py",
+      "sha256": "0ab441ea9ff5e7dd27d31608f256e228791581268a7aee43ed3f6ad94bcee5ee"
+    },
+    {
+      "bytes": 162,
+      "is_test": false,
+      "path": "effect-gate/examples/idem_only.py",
+      "sha256": "1c85e0f847640262b3209157601fd4a3b55f73f8295faaac201a86e9d2320994"
+    },
+    {
+      "bytes": 200,
+      "is_test": false,
+      "path": "effect-gate/examples/liar.py",
+      "sha256": "e2e67c06e3f0517c34b55e580a14594051363109c4704e475fb2acae71ee0274"
+    },
+    {
+      "bytes": 135,
+      "is_test": false,
+      "path": "effect-gate/examples/naive.py",
+      "sha256": "16f528bea7e1767c28a2f3b3e3ed1ce7ced238d872b5e787fa0d6e23b53e3454"
+    },
+    {
+      "bytes": 3520,
+      "is_test": false,
+      "path": "effect-gate/mutate.py",
+      "sha256": "af0ba1bcf90d9127a88000acbf944ad67a3f198b413486692d6d059aeaf7be88"
+    },
+    {
+      "bytes": 7310,
+      "is_test": true,
+      "path": "effect-gate/test_effect_gate.py",
+      "sha256": "a0c5c4623f9e288f15f4cba73b70a872416e12f33788dc7140149095947549bd"
+    },
+    {
+      "bytes": 3106,
+      "is_test": false,
+      "path": "evidence/gap_attribution/README.md",
+      "sha256": "bda48d0f56ceaa053e2969124cb8870d089e2d15aa8e8b58f127ba1a558890cc"
+    },
+    {
+      "bytes": 2461,
+      "is_test": false,
+      "path": "evidence/gap_attribution/attribution_2d0b8bb.json",
+      "sha256": "79c5e595864dc3bd372d50285bcda99234c666345e51c2053f98cc277fd27dfa"
+    },
+    {
+      "bytes": 1162,
+      "is_test": false,
+      "path": "evidence/gap_attribution/attribution_2d0b8bb.txt",
+      "sha256": "530414ed1fafef0948b72fe2d9ed4c25a9d4d5871246e1a04fc83d47a450854c"
+    },
+    {
+      "bytes": 7019,
+      "is_test": false,
+      "path": "evidence/gap_attribution/gap_attribution.py",
+      "sha256": "1012192d2fdd923f11894bbe6dfac9d74e7d48e6b588f9ca09e4a650d2c7565b"
+    },
+    {
+      "bytes": 7407,
+      "is_test": true,
+      "path": "evidence/gap_attribution/test_gap_attribution.py",
+      "sha256": "aca66369f05ea5a8a7bc0cbb1d79f4f04604a5c13c41fd8580042aa808dad303"
+    },
+    {
+      "bytes": 17155,
+      "is_test": false,
+      "path": "evidence_collector.py",
+      "sha256": "234fc2e0ee3a82c42123c03a2a67ee2787b171bff48a39e5748b8d0549c7e14d"
+    },
+    {
+      "bytes": 16128,
+      "is_test": false,
+      "path": "evidence_fs.py",
+      "sha256": "d1154799d08945879430553823c8fdc596ba8964d3f3e4d2ff3c7d0a2bc25ba2"
+    },
+    {
+      "bytes": 32796,
+      "is_test": false,
+      "path": "evidence_gate.py",
+      "sha256": "fb9e7919db65fbb5915e9e1c4a88f722f40963689c7bbfabb075b4dee84f185a"
+    },
+    {
+      "bytes": 814,
+      "is_test": false,
+      "path": "examples/bad.jsonl",
+      "sha256": "1d20bf29be0c81ccecd04eb11cca73bb31b07468e394e082c8e9cc9afb947de4"
+    },
+    {
+      "bytes": 1505,
+      "is_test": false,
+      "path": "examples/contracts.json",
+      "sha256": "367546027ec58474a8e40940881409eadbb2ee03f518350c21a74a877e52d2db"
+    },
+    {
+      "bytes": 749,
+      "is_test": false,
+      "path": "examples/good.jsonl",
+      "sha256": "bbce3cd36da2920fd6c42f67d224767a3939f3aa7130e2ce362de518566daef8"
+    },
+    {
+      "bytes": 1061,
+      "is_test": false,
+      "path": "judge-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b"
+    },
+    {
+      "bytes": 5150,
+      "is_test": false,
+      "path": "judge-gate/README.md",
+      "sha256": "2fd09b453722ad4e6baa507f126a77036f7ce6b92fcc6e0ba462b37aa821df12"
+    },
+    {
+      "bytes": 11009,
+      "is_test": false,
+      "path": "judge-gate/judge_gate.py",
+      "sha256": "e90c2b1721c21ce3949656a06080a298424fa18ef9d8bc5bb8c85a1a71cc1196"
+    },
+    {
+      "bytes": 1936,
+      "is_test": false,
+      "path": "judge-gate/make_examples.py",
+      "sha256": "4394dc2037d954652528361f89d898375acd9c6ac1a823a0e666e26b8a5a4b05"
+    },
+    {
+      "bytes": 3724,
+      "is_test": false,
+      "path": "judge-gate/mutate.py",
+      "sha256": "10fa16e3f7df2259932cfa44bef9c23febd41beca48951d44fcd3187d599453f"
+    },
+    {
+      "bytes": 16928,
+      "is_test": true,
+      "path": "judge-gate/test_judge_gate.py",
+      "sha256": "c038baf8066d925da9022f4b3a9d014033c20b4e4bb6904055c62a89322b4ced"
+    },
+    {
+      "bytes": 6203,
+      "is_test": false,
+      "path": "mutate.py",
+      "sha256": "1af418eb482df023b876b44c46ff8b4706aa2b280944d47c4a4282aa11ee8e56"
+    },
+    {
+      "bytes": 8560,
+      "is_test": false,
+      "path": "mutate_evidence.py",
+      "sha256": "5b1fbc901b55ce2023954904aac10abd3966017b1b0807998811b7655433bab3"
+    },
+    {
+      "bytes": 7645,
+      "is_test": false,
+      "path": "mutate_evidence_fs.py",
+      "sha256": "5c99e57fa2ee1542d75c25f0cbee0ec8cbaa6f1d995fad493e9d9c1d0dca71b4"
+    },
+    {
+      "bytes": 1061,
+      "is_test": false,
+      "path": "overfit-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b"
+    },
+    {
+      "bytes": 3144,
+      "is_test": false,
+      "path": "overfit-gate/README.md",
+      "sha256": "41ecd2afacc89562a2cae8ce9862bb60787a7ed198b4e0c8fd118e911ec88483"
+    },
+    {
+      "bytes": 1197,
+      "is_test": false,
+      "path": "overfit-gate/make_examples.py",
+      "sha256": "7e6a7fcc8b2f83754bd4ea46c2aa7537f96c3f1c45ad2bf376c594f625f65bd0"
+    },
+    {
+      "bytes": 3095,
+      "is_test": false,
+      "path": "overfit-gate/mutate.py",
+      "sha256": "89d2154d6bb68692de8dc270392baab9032e0638917375fc9d29ca8b9b719977"
+    },
+    {
+      "bytes": 9167,
+      "is_test": false,
+      "path": "overfit-gate/overfit_gate.py",
+      "sha256": "16231d38561530c5108e555bd444c26742bcc42bab504afec34f96fc31c12957"
+    },
+    {
+      "bytes": 9863,
+      "is_test": true,
+      "path": "overfit-gate/test_overfit_gate.py",
+      "sha256": "eff54a0a5d19009ef3a857b065b71404d46427280c314fe4403d78f39e89f502"
+    },
+    {
+      "bytes": 1061,
+      "is_test": false,
+      "path": "pin-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b"
+    },
+    {
+      "bytes": 5071,
+      "is_test": false,
+      "path": "pin-gate/README.md",
+      "sha256": "3828e8c3eb3840d94d7d67523afd054ac77d0a88b4905bd2e1d1ed7e37082be1"
+    },
+    {
+      "bytes": 1052,
+      "is_test": false,
+      "path": "pin-gate/make_examples.py",
+      "sha256": "d70589dcba2fedac38737675995144d1771a11927a78c5c6f8d70f4f77626522"
+    },
+    {
+      "bytes": 4022,
+      "is_test": false,
+      "path": "pin-gate/mutate.py",
+      "sha256": "38170f282cdb236eac8fb9e2892c0b425ecac3b35040d8dc426d0d0f66f51d2b"
+    },
+    {
+      "bytes": 11557,
+      "is_test": false,
+      "path": "pin-gate/pin_gate.py",
+      "sha256": "f0a91bbc0ca90dcb92ac25548564a6a49cd210bfe7b43a787464c73cda0759ac"
+    },
+    {
+      "bytes": 20183,
+      "is_test": true,
+      "path": "pin-gate/test_pin_gate.py",
+      "sha256": "05cc6d7731e70bbcc0d94f8ad2c1044d596df7bf5e41b7053433374138f64179"
+    },
+    {
+      "bytes": 1061,
+      "is_test": false,
+      "path": "repeat-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b"
+    },
+    {
+      "bytes": 3244,
+      "is_test": false,
+      "path": "repeat-gate/README.md",
+      "sha256": "fa24fc02afbe2416b3906ebe1b3305756f716c6a246c6f87e5427bfc15c4ff82"
+    },
+    {
+      "bytes": 1747,
+      "is_test": false,
+      "path": "repeat-gate/make_examples.py",
+      "sha256": "3993dc817a9eb2e4e0641897beff0582c57c5cd1ab6e1798ae07e194bae766f4"
+    },
+    {
+      "bytes": 3620,
+      "is_test": false,
+      "path": "repeat-gate/mutate.py",
+      "sha256": "c30c6236bb729acbbf247b17091697e5116f2993456644e3b2ed2cf60e9d4a29"
+    },
+    {
+      "bytes": 9433,
+      "is_test": false,
+      "path": "repeat-gate/repeat_gate.py",
+      "sha256": "653824d0a71b12201c5b2f2d8d30f9666848aa16868455abfa366a555809f04f"
+    },
+    {
+      "bytes": 10610,
+      "is_test": true,
+      "path": "repeat-gate/test_repeat_gate.py",
+      "sha256": "f1532514d22e5d79c29cc7ea2dabbf28b0686f58fab6a08b8489a2eda1e06068"
+    },
+    {
+      "bytes": 1061,
+      "is_test": false,
+      "path": "tamper-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b"
+    },
+    {
+      "bytes": 5926,
+      "is_test": false,
+      "path": "tamper-gate/README.md",
+      "sha256": "3ed0e543048cec7c5d5211ed716b1b372246f7e2c7beb3e60a4a18f3e818da8b"
+    },
+    {
+      "bytes": 2405,
+      "is_test": false,
+      "path": "tamper-gate/demo.py",
+      "sha256": "818f8ed0c779a8e4f91d098110a0744d94891fb9d98758b39a2f3ee0f2cc35e8"
+    },
+    {
+      "bytes": 4113,
+      "is_test": false,
+      "path": "tamper-gate/mutate.py",
+      "sha256": "6c6456ecbf57b6a63be37b889eec278860e4831dbb200007cb76ea24278294f1"
+    },
+    {
+      "bytes": 13448,
+      "is_test": false,
+      "path": "tamper-gate/tamper_gate.py",
+      "sha256": "593fbde6fd6bacde018458c3fa4c6196bbb3ecbc5a628379af58068c68a67760"
+    },
+    {
+      "bytes": 316,
+      "is_test": false,
+      "path": "tamper-gate/tamper_gate_ref.py",
+      "sha256": "175c1885ca879543177c956bad111dff1797c3f1cb21aedc8b97f9c854136dd0"
+    },
+    {
+      "bytes": 15057,
+      "is_test": true,
+      "path": "tamper-gate/test_tamper_gate.py",
+      "sha256": "f34400f29892e5935a56d3c4f11d1174f9d9187ed0dc8b72027adb71a297a291"
+    },
+    {
+      "bytes": 7330,
+      "is_test": true,
+      "path": "tests/test_contract_gate.py",
+      "sha256": "f00e4bbf28df14f250fb74f683fc2fa837d27baf7f67237770dff7b0a1d08c39"
+    },
+    {
+      "bytes": 1866,
+      "is_test": true,
+      "path": "tests/test_evidence.py",
+      "sha256": "bc077f1a39537eeaaed4e4aea9c7aaff39ed3d2e90da1b0943bd87f1eb11ea31"
+    },
+    {
+      "bytes": 4253,
+      "is_test": true,
+      "path": "tests/test_mutation_gaps.py",
+      "sha256": "982a8f435742dfecbd7a67093f9b17271dab2fe75a55e738ad06e768268a17c5"
+    },
+    {
+      "bytes": 756,
+      "is_test": false,
+      "path": "trusted-evidence/adapter-fixtures/claude_forged_permission.jsonl",
+      "sha256": "a909192b052b303d05189d71731905d2bcf37cf3558ad066a303b50a6f6e4c69"
+    },
+    {
+      "bytes": 250,
+      "is_test": false,
+      "path": "trusted-evidence/adapter-fixtures/claude_missing_result.jsonl",
+      "sha256": "c93a6d5d359a00a8a04264a28428d4fb59766f5fd77aeba237e911eb4c96e77e"
+    },
+    {
+      "bytes": 570,
+      "is_test": false,
+      "path": "trusted-evidence/adapter-fixtures/claude_normal.jsonl",
+      "sha256": "c983a33dfca5cd39e34eb4519f3eee8a534a572fa7f3611f55f49d09a8c837a6"
+    },
+    {
+      "bytes": 739,
+      "is_test": false,
+      "path": "trusted-evidence/adapter-fixtures/claude_stop_background.jsonl",
+      "sha256": "e48d94ed6ddf2cac3040b2b59b0872464ae1a658004e8f3a0ff630198da3299e"
+    },
+    {
+      "bytes": 0,
+      "is_test": false,
+      "path": "trusted-evidence/adapter-fixtures/empty.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 395,
+      "is_test": false,
+      "path": "trusted-evidence/adapter-fixtures/mcp_2025_normal.jsonl",
+      "sha256": "16e9cc937a551756863d46f2370b20411d354575eda306669e20fad760cdb2e7"
+    },
+    {
+      "bytes": 614,
+      "is_test": false,
+      "path": "trusted-evidence/adapter-fixtures/mcp_2026_normal.jsonl",
+      "sha256": "4f74fc518a027553d63b4fc6f12a647b4c3f13f98c9dcd188cd700ef904214fa"
+    },
+    {
+      "bytes": 200,
+      "is_test": false,
+      "path": "trusted-evidence/adapter-fixtures/mcp_diagnostic_only.jsonl",
+      "sha256": "c8e3f2b575b00d509aa7a7550394e6e72857098454e6041cc3f34a441ced7069"
+    },
+    {
+      "bytes": 613,
+      "is_test": false,
+      "path": "trusted-evidence/adapter-fixtures/mcp_input_required.jsonl",
+      "sha256": "ea211ac5cfedb5c493621594b67e1262118fd96a2db47bb991921053528a2e05"
+    },
+    {
+      "bytes": 4823,
+      "is_test": false,
+      "path": "trusted-evidence/baseline_repro.py",
+      "sha256": "0c816bd63743cf358f4ce77e15a14bca776db87f896772614d4ee5a04d18f226"
+    },
+    {
+      "bytes": 3783,
+      "is_test": false,
+      "path": "trusted-evidence/demo.py",
+      "sha256": "813bf61062cf638c6682b07bfa0947775ae4b2d2840bdbef84d30fc0ad75bad4"
+    },
+    {
+      "bytes": 12883,
+      "is_test": false,
+      "path": "trusted-evidence/provenance/upstream.json",
+      "sha256": "3fa827901717a429367b47501be9330dc2cf9ea0794df3bfc97d10e31e50e461"
+    },
+    {
+      "bytes": 1492,
+      "is_test": false,
+      "path": "trusted-evidence/provenance/watchlist.json",
+      "sha256": "b0da9d73ff7ea9d6d4b3aef7237ef0d2ff1d1204304efbadfd0b6426a5c68dfb"
+    },
+    {
+      "bytes": 26158,
+      "is_test": false,
+      "path": "trusted-evidence/reproduce.py",
+      "sha256": "1d102e0584201dc1dc6870c01aaa4da5922ae7d497a532b40db1a9898905d673"
+    },
+    {
+      "bytes": 8519,
+      "is_test": true,
+      "path": "trusted-evidence/tests/evidence_fixture.py",
+      "sha256": "64785fcdbfe41a3fad4f05e718fec961378e2abeee85baf553d386bc5afb72d9"
+    },
+    {
+      "bytes": 18100,
+      "is_test": true,
+      "path": "trusted-evidence/tests/test_adapters.py",
+      "sha256": "1793b20589605295e96450a16b575cabb26f989a6be954168f8e9b6c92f9688b"
+    },
+    {
+      "bytes": 11941,
+      "is_test": true,
+      "path": "trusted-evidence/tests/test_collector.py",
+      "sha256": "f32527de6b859d0a6bf8b977c53e82550e45f79cbe8febfa5fae4ecd5097a31e"
+    },
+    {
+      "bytes": 13288,
+      "is_test": true,
+      "path": "trusted-evidence/tests/test_evidence_fs.py",
+      "sha256": "7bc5a0633dc28ba0a81110e80aa99679d3f5933e413c155954ddfbb520e41957"
+    },
+    {
+      "bytes": 27114,
+      "is_test": true,
+      "path": "trusted-evidence/tests/test_evidence_security.py",
+      "sha256": "4c93e382ed65c43335b07f1ff48b8fa1681f0d3ab8a8b1860173db0ef402c512"
+    },
+    {
+      "bytes": 1061,
+      "is_test": false,
+      "path": "universe-gate/LICENSE",
+      "sha256": "b1755300bd9cb88a6f899e81d13bf77d3971d366802c3377478f43c89b0e331b"
+    },
+    {
+      "bytes": 4760,
+      "is_test": false,
+      "path": "universe-gate/README.md",
+      "sha256": "60ba3e67371df5aa0baa0f08915e213079c8ec88fe9d59296d2f1d7734cf8337"
+    },
+    {
+      "bytes": 3034,
+      "is_test": false,
+      "path": "universe-gate/make_examples.py",
+      "sha256": "0051a7591b26b34b3d0bfa95b4f79e22e8ff4d58d9b5624cf58b9100f0a7aa48"
+    },
+    {
+      "bytes": 3050,
+      "is_test": false,
+      "path": "universe-gate/mutate.py",
+      "sha256": "d3325e19ab10174d4a96d00c6e50abc0fe15ce08cc4fcc66711f4f976889d0c7"
+    },
+    {
+      "bytes": 10451,
+      "is_test": true,
+      "path": "universe-gate/test_universe_gate.py",
+      "sha256": "67612dc2c1ab1aaea003820cae8c148acaf95e3ceac36ac5cb87af0484842b59"
+    },
+    {
+      "bytes": 9555,
+      "is_test": false,
+      "path": "universe-gate/universe_gate.py",
+      "sha256": "8fb643f39c5c110c363984fdc95e72f923df834daa884109aedd242f10fedd97"
+    }
+  ]
+}

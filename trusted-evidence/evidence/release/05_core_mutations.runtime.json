@@ -1,0 +1,35 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "/tmp/contract-gate-reproduce-2kt7_jtw/repo/mutate_evidence.py",
+    "--output",
+    "/workspace/scratch/afe9ee0603ee/reproduction-run-integration/core_mutations.json"
+  ],
+  "cwd": "/tmp/contract-gate-reproduce-2kt7_jtw/repo",
+  "duration_seconds": 20.387676,
+  "finished_at_utc": "2026-12-20T17:51:52.450045+00:00",
+  "portable_command": "python3 -I -B mutate_evidence.py --output OUTPUT/core_mutations.json",
+  "returncode": 0,
+  "stage": "core_mutations",
+  "started_at_utc": "2026-12-20T17:51:32.062780+00:00",
+  "stderr": "",
+  "stderr_bytes": 0,
+  "stderr_file": "05_core_mutations.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "{\"total\": 38, \"killed\": 38, \"survived\": 0, \"invalid\": 0, \"all_killed\": true, \"acceptance_assertion_exposures\": 37, \"source_unchanged\": true, \"tests_unchanged\": true}\n",
+  "stdout_bytes": 166,
+  "stdout_file": "05_core_mutations.stdout.txt",
+  "stdout_sha256": "91819808b0843acb4c9a9e57e88156f1f7b28c7ac169f99f98b2ba09e39dbfbf",
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "validated": true,
+  "validation": {
+    "counting": "Extended assertion-only mutation harness.",
+    "killed": 38,
+    "report_file": "core_mutations.json",
+    "report_sha256": "0706a28ea7dcbc6cc40e649ef0ecacfe5345eef16f799b6ef819c89704e97971",
+    "total": 38
+  }
+}

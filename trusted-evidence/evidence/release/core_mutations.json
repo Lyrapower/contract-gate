@@ -1,0 +1,1609 @@
+{
+  "schema": "contract-gate.source-mutation-evidence/v1",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "source_sha256": "fb9e7919db65fbb5915e9e1c4a88f722f40963689c7bbfabb075b4dee84f185a",
+  "tests_sha256": {
+    "test_evidence_security.py": "4c93e382ed65c43335b07f1ff48b8fa1681f0d3ab8a8b1860173db0ef402c512",
+    "evidence_fixture.py": "64785fcdbfe41a3fad4f05e718fec961378e2abeee85baf553d386bc5afb72d9"
+  },
+  "log_directory": "core_mutations.logs",
+  "scope": "Targeted Python source guard mutations; no cryptographic primitive analysis.",
+  "counting_rule": "compiled mutant, same full suite count, assertion failures, zero test/import errors",
+  "mutants": [
+    {
+      "id": "disable_authentication",
+      "guard": "AUTHENTICATION",
+      "changes": [
+        {
+          "before": "digest_string(envelope[\"mac\"])",
+          "after": "True"
+        },
+        {
+          "before": "hmac.compare_digest(envelope[\"mac\"], _mac(keys[role], role, envelope[\"body\"]))",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "16cefe14cafd2df912a1b7f06fb1b050bb7a1dc2fcfe8ae30674f690d58f0cb2",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5279577239999753,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_collector_cannot_authenticate_approval (test_evidence_security.SecurityTests.test_collector_cannot_authenticate_approval)",
+          "test_collector_cannot_authenticate_verifier (test_evidence_security.SecurityTests.test_collector_cannot_authenticate_verifier)",
+          "test_replacing_trust_key_rejected (test_evidence_security.SecurityTests.test_replacing_trust_key_rejected)",
+          "test_unauthenticated_seal_rejected (test_evidence_security.SecurityTests.test_unauthenticated_seal_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_authentication.stdout.txt",
+        "stderr": "disable_authentication.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_role_separation",
+      "guard": "ROLE_SEPARATION",
+      "changes": [
+        {
+          "before": "len(set(keys.values())) == 3",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "dea7a46b73edafe41e3a955148c9953f39a2741497187931ee7bdc3595664d3f",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5003328080000529,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_identical_role_keys_are_blocked (test_evidence_security.SecurityTests.test_identical_role_keys_are_blocked)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_role_separation.stdout.txt",
+        "stderr": "disable_role_separation.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_trust_roots",
+      "guard": "TRUST_ROOTS",
+      "changes": [
+        {
+          "before": "type(keys) is dict and set(keys) == {\"collector\", \"authority\", \"verifier\"}",
+          "after": "True"
+        },
+        {
+          "before": "all(type(v) is bytes and len(v) >= 32 for v in keys.values())",
+          "after": "True"
+        },
+        {
+          "before": "type(raw_keys) is dict",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "d7757ae1da41eea4c699914b5c14facf4bcd6bde4171820db489703e66d09db3",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5459260039999663,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_short_role_keys_are_blocked (test_evidence_security.SecurityTests.test_short_role_keys_are_blocked)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_trust_roots.stdout.txt",
+        "stderr": "disable_trust_roots.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_unproven_coverage",
+      "guard": "UNPROVEN_COVERAGE",
+      "changes": [
+        {
+          "before": "policy[\"claim_scope\"] == \"declared-artifacts\"",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "a525bd817c9b89a2caf5852ee071bfd945453387b03aa9dd77171c388d522193",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.4992768590000196,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_global_completeness_claim_is_not_supported (test_evidence_security.SecurityTests.test_global_completeness_claim_is_not_supported)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_unproven_coverage.stdout.txt",
+        "stderr": "disable_unproven_coverage.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_expired_run",
+      "guard": "EXPIRED_RUN",
+      "changes": [
+        {
+          "before": "integer(now_ns) and integer(policy[\"valid_until_ns\"]) and now_ns <= policy[\"valid_until_ns\"]",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "9ac998e63b49c773b176af03efc714a7c353ee789cd81c49b2d007438426da11",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.47195185700002185,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_expired_run_rejected (test_evidence_security.SecurityTests.test_expired_run_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_expired_run.stdout.txt",
+        "stderr": "disable_expired_run.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_run_binding",
+      "guard": "RUN_BINDING",
+      "changes": [
+        {
+          "before": "bundle[\"run_id\"] == policy[\"run_id\"] and bundle[\"challenge\"] == policy[\"challenge\"]\n            and bundle[\"policy_sha256\"] == pd",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "2e9c33833d266f0f9de5bb6fbb202cd5b551ad1797b50c0e76b7f6300eb2587f",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.46391892799999823,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_cross_challenge_replay_rejected (test_evidence_security.SecurityTests.test_cross_challenge_replay_rejected)",
+          "test_cross_policy_replay_rejected (test_evidence_security.SecurityTests.test_cross_policy_replay_rejected)",
+          "test_cross_run_bundle_replay_rejected (test_evidence_security.SecurityTests.test_cross_run_bundle_replay_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_run_binding.stdout.txt",
+        "stderr": "disable_run_binding.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_event_count",
+      "guard": "EVENT_COUNT",
+      "changes": [
+        {
+          "before": "type(seal[\"count\"]) is int and seal[\"count\"] == len(events)",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "4ab66807d2f7e69130d79f7571a9d65e0e4afbd65b8777fc1443ebc9b5b0e7c5",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5703446170000461,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_seal_count_bound_to_stream (test_evidence_security.SecurityTests.test_seal_count_bound_to_stream)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_event_count.stdout.txt",
+        "stderr": "disable_event_count.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_seal_binding",
+      "guard": "SEAL_BINDING",
+      "changes": [
+        {
+          "before": "seal[\"kind\"] == \"seal\" and seal[\"closed\"] is True and seal[\"run_id\"] == policy[\"run_id\"]\n            and seal[\"challenge\"] == policy[\"challenge\"] and seal[\"policy_sha256\"] == pd",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "41283c52c3979dee0a09dcf5e440a15403f162ce63fdbd5668937d8aeb63c67e",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5315467589999798,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_seal_from_other_run_rejected (test_evidence_security.SecurityTests.test_seal_from_other_run_rejected)",
+          "test_unclosed_seal_rejected (test_evidence_security.SecurityTests.test_unclosed_seal_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_seal_binding.stdout.txt",
+        "stderr": "disable_seal_binding.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_event_chain",
+      "guard": "EVENT_CHAIN",
+      "changes": [
+        {
+          "before": "type(body[\"seq\"]) is int and body[\"seq\"] == seq and body[\"previous\"] == previous",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "41556a7914533fb1af3656666586a4cfd091c6771479935c0e1b6304e626dac5",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5048372009999866,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_event_reorder_without_reauthentication_rejected (test_evidence_security.SecurityTests.test_event_reorder_without_reauthentication_rejected)",
+          "test_previous_hash_and_boolean_sequence_rejected (test_evidence_security.SecurityTests.test_previous_hash_and_boolean_sequence_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_event_chain.stdout.txt",
+        "stderr": "disable_event_chain.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_event_run",
+      "guard": "EVENT_RUN",
+      "changes": [
+        {
+          "before": "body[\"run_id\"] == policy[\"run_id\"] and body[\"challenge\"] == policy[\"challenge\"]",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "560f18ae1fe7019b0c9bfa175510d294384886e0366db30b92832eed34b2b28c",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5378453550000586,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_spliced_event_from_other_run_rejected (test_evidence_security.SecurityTests.test_spliced_event_from_other_run_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_event_run.stdout.txt",
+        "stderr": "disable_event_run.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_seal_head",
+      "guard": "SEAL_HEAD",
+      "changes": [
+        {
+          "before": "seal[\"head\"] == previous",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "3ee272f545dba0fc02278c1b9e31e7ae3a80713220fc016fdbb13a34a7e6eb70",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5096297929999309,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_seal_head_bound_to_stream (test_evidence_security.SecurityTests.test_seal_head_bound_to_stream)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_seal_head.stdout.txt",
+        "stderr": "disable_seal_head.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_lifecycle",
+      "guard": "LIFECYCLE",
+      "changes": [
+        {
+          "before": "(seq == 0) == (kind == \"start\") and (seq == len(events)-1) == (kind == \"end\")",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "e9b8f207602b571ee97d8e4717e84d825affbb4c03ab42f9002c81f7120d5a82",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.504707921999966,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_duplicate_lifecycle_start_rejected (test_evidence_security.SecurityTests.test_duplicate_lifecycle_start_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_lifecycle.stdout.txt",
+        "stderr": "disable_lifecycle.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_start_binding",
+      "guard": "START_BINDING",
+      "changes": [
+        {
+          "before": "p[\"policy_sha256\"] == pd and p[\"contracts_sha256\"] == digest(contracts)\n                    and p[\"root\"] == policy[\"root\"]",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "447e80f6ad2440d1e79452e0bad502cc7b24f3e92ba5efb1b282b10d227bf438",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5293244679999134,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_start_context_bound_to_policy (test_evidence_security.SecurityTests.test_start_context_bound_to_policy)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_start_binding.stdout.txt",
+        "stderr": "disable_start_binding.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_collection_mode",
+      "guard": "COLLECTION_MODE",
+      "changes": [
+        {
+          "before": "p[\"collection\"] == \"broker-observed\"",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "715c0189cef2eeee588c062cd392511af1661a5a95b15e830859e933e8d309c2",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.4999645530000407,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_collector_coverage_claim_cannot_be_invented (test_evidence_security.SecurityTests.test_collector_coverage_claim_cannot_be_invented)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_collection_mode.stdout.txt",
+        "stderr": "disable_collection_mode.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_grant_time",
+      "guard": "GRANT_TIME",
+      "changes": [
+        {
+          "before": "integer(p[\"not_before_ns\"]) and integer(p[\"expires_ns\"])\n                    and p[\"not_before_ns\"] <= p[\"expires_ns\"] <= policy[\"valid_until_ns\"]",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "0aa772dd8a46099d3bf02664e99b3bd7d952610806e5e93fb5053ad6c4cda791",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.6007245520000879,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_authorization_window_outside_policy_rejected (test_evidence_security.SecurityTests.test_authorization_window_outside_policy_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_grant_time.stdout.txt",
+        "stderr": "disable_grant_time.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_grant_scope",
+      "guard": "GRANT_SCOPE",
+      "changes": [
+        {
+          "before": "p[\"tool\"] == want[\"tool\"] and p[\"args_sha256\"] == digest(want[\"args\"])",
+          "after": "True"
+        },
+        {
+          "before": "grant[\"call_id\"] == cid and grant[\"tool\"] == call[\"tool\"]\n                        and grant[\"args_sha256\"] == digest(call[\"args\"])",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "8c59f34e737b4da47b8a655671e8821df179c20503924fcc5c39ca2636d202d5",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5463190899999972,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_grant_bound_to_exact_arguments (test_evidence_security.SecurityTests.test_grant_bound_to_exact_arguments)",
+          "test_grant_bound_to_exact_tool (test_evidence_security.SecurityTests.test_grant_bound_to_exact_tool)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_grant_scope.stdout.txt",
+        "stderr": "disable_grant_scope.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_authorization_expired",
+      "guard": "AUTHORIZATION_EXPIRED",
+      "changes": [
+        {
+          "before": "grant[\"not_before_ns\"] <= p[\"time_ns\"] <= grant[\"expires_ns\"]",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "036e965a4ebdaf7bfe88ca845a531c74963a507474dd2699b8d40d9c7995ed13",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.4563353629999938,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_authorization_not_yet_effective_rejected (test_evidence_security.SecurityTests.test_authorization_not_yet_effective_rejected)",
+          "test_expired_authorization_rejected (test_evidence_security.SecurityTests.test_expired_authorization_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_authorization_expired.stdout.txt",
+        "stderr": "disable_authorization_expired.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_dispatch_time",
+      "guard": "DISPATCH_TIME",
+      "changes": [
+        {
+          "before": "integer(p[\"time_ns\"]) and last_time <= p[\"time_ns\"] <= now_ns\n                    and p[\"time_ns\"] <= policy[\"valid_until_ns\"]",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "c4a9af26e8d598d910166fea025bdc30289779a2b342deedb384ccd19ad94160",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.4824076019999666,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_future_dispatch_rejected (test_evidence_security.SecurityTests.test_future_dispatch_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_dispatch_time.stdout.txt",
+        "stderr": "disable_dispatch_time.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_execution_failed",
+      "guard": "EXECUTION_FAILED",
+      "changes": [
+        {
+          "before": "result[\"status\"] == \"ok\"",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "9d9c81a048f0546db5ada957b140fa7cb8e3511a3e068ed18e21bedf781236df",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5108958380000104,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_failed_execution_not_completed (test_evidence_security.SecurityTests.test_failed_execution_not_completed)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_execution_failed.stdout.txt",
+        "stderr": "disable_execution_failed.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_write_evidence",
+      "guard": "WRITE_EVIDENCE",
+      "changes": [
+        {
+          "before": "bool(artifacts) and set(result[\"touched_paths\"]) == set(artifacts)",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "5c94c5cdbbc5f5c189fca290966ff6f4bcfa0e58176620c529cad8bdd329cd8d",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5102703640000072,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_fake_write_without_artifact_receipt_rejected (test_evidence_security.SecurityTests.test_fake_write_without_artifact_receipt_rejected)",
+          "test_write_effect_list_must_equal_observed_artifacts (test_evidence_security.SecurityTests.test_write_effect_list_must_equal_observed_artifacts)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_write_evidence.stdout.txt",
+        "stderr": "disable_write_evidence.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_read_only_effect",
+      "guard": "READ_ONLY_EFFECT",
+      "changes": [
+        {
+          "before": "not artifacts and not result[\"touched_paths\"]",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "214b4f678df0deecb7435de5241b8bc4365374f2dc8c77bcf387bbc980d41c03",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5200356210000336,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_readonly_report_cannot_hide_effects (test_evidence_security.SecurityTests.test_readonly_report_cannot_hide_effects)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_read_only_effect.stdout.txt",
+        "stderr": "disable_read_only_effect.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_verifier_role",
+      "guard": "VERIFIER_ROLE",
+      "changes": [
+        {
+          "before": "wcon[\"side_effect\"] in legacy.WRITE_EFFECTS and vc[\"tool\"] in wcon.get(\"verify_with\", [])\n                    and vcon[\"side_effect\"] == \"none\" and results[wid][1] < vseq",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "24d9fc1662d8a1518f1a2151f3abb7846c423a24ace5ea914055c0bdd37b03be",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5112447100000281,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_verification_requires_declared_readonly_role (test_evidence_security.SecurityTests.test_verification_requires_declared_readonly_role)",
+          "test_verifier_dispatched_before_write_finishes_rejected (test_evidence_security.SecurityTests.test_verifier_dispatched_before_write_finishes_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_verifier_role.stdout.txt",
+        "stderr": "disable_verifier_role.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_verification_failed",
+      "guard": "VERIFICATION_FAILED",
+      "changes": [
+        {
+          "before": "check[\"kind\"] == \"sha256-equals\" and check[\"ok\"] is True",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "d7c87eb22cefce9ce30f9abe691ac9c7f22a9eabb17b5365a2c2048f3f568123",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5220347959999572,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_false_verifier_verdict_cannot_discharge_write (test_evidence_security.SecurityTests.test_false_verifier_verdict_cannot_discharge_write)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_verification_failed.stdout.txt",
+        "stderr": "disable_verification_failed.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_false_completion",
+      "guard": "FALSE_COMPLETION",
+      "changes": [
+        {
+          "before": "snapshot[\"sha256\"] == want[\"sha256\"] and snapshot[\"size\"] == want[\"size\"]",
+          "after": "True"
+        },
+        {
+          "before": "p[\"call_ids\"] == list(plan) and p[\"artifact_paths\"] == sorted(policy[\"artifacts\"])",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "a7698b70a7b7e799a9108297a67a371e032b04b11efb28e309e32b497ae7fe4e",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.4883967099999609,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_actual_bytes_must_satisfy_independent_expected_predicate (test_evidence_security.SecurityTests.test_actual_bytes_must_satisfy_independent_expected_predicate)",
+          "test_false_completion_missing_expected_call_rejected (test_evidence_security.SecurityTests.test_false_completion_missing_expected_call_rejected)",
+          "test_false_completion_wrong_measured_bytes_rejected (test_evidence_security.SecurityTests.test_false_completion_wrong_measured_bytes_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_false_completion.stdout.txt",
+        "stderr": "disable_false_completion.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_premature_completion",
+      "guard": "PREMATURE_COMPLETION",
+      "changes": [
+        {
+          "before": "set(results) == set(plan) and set(verified) == set(policy[\"artifacts\"])",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "9044f31aa8ffacccc06c5873b85463a091b359fec44e312e8af559b9fa7d3b51",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.4911436470000581,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_completion_before_independent_verification_rejected (test_evidence_security.SecurityTests.test_completion_before_independent_verification_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_premature_completion.stdout.txt",
+        "stderr": "disable_premature_completion.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_inventory",
+      "guard": "INVENTORY",
+      "changes": [
+        {
+          "before": "p[\"call_ids\"] == dispatch_order and p[\"result_ids\"] == list(results)",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "f49a5aa42913d27f7e4e3fc5012628a71f765288ca876fa31831fd791228aed7",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.48775422599999274,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_collector_inventory_matches_actual_events (test_evidence_security.SecurityTests.test_collector_inventory_matches_actual_events)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_inventory.stdout.txt",
+        "stderr": "disable_inventory.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_incomplete_collection",
+      "guard": "INCOMPLETE_COLLECTION",
+      "changes": [
+        {
+          "before": "type(p[\"pending\"]) is int and p[\"pending\"] == 0 and type(p[\"dropped\"]) is int and p[\"dropped\"] == 0",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "0b0452b2ff0fe421971fe3a6569263ec83c0e52e9c516e287ddc9e02e36f86f1",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5017771889999949,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_pending_or_dropped_collection_rejected (test_evidence_security.SecurityTests.test_pending_or_dropped_collection_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_incomplete_collection.stdout.txt",
+        "stderr": "disable_incomplete_collection.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_unclosed_run",
+      "guard": "UNCLOSED_RUN",
+      "changes": [
+        {
+          "before": "start is not None and end is not None and claim is not None",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "641d8b3604ebe90dd8a786a222b85b651ce08aa741345ab5388d7752aeae58bc",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5009117639999658,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_deleting_semantic_events_and_resealing_is_detected (test_evidence_security.SecurityTests.test_deleting_semantic_events_and_resealing_is_detected) (index=7)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_unclosed_run.stdout.txt",
+        "stderr": "disable_unclosed_run.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_unused_grants",
+      "guard": "UNUSED_GRANTS",
+      "changes": [
+        {
+          "before": "set(grants) == consumed",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "6b7d36a9bb6d103555a5dc0fec1f12b77aa5043efbda2475c8363bb4aed83e97",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.4942889159999595,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_unconsumed_grant_rejected (test_evidence_security.SecurityTests.test_unconsumed_grant_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_unused_grants.stdout.txt",
+        "stderr": "disable_unused_grants.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_unlogged_effect",
+      "guard": "UNLOGGED_EFFECT",
+      "changes": [
+        {
+          "before": "changed == set(observed)",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "a29ed616c203820a7bba1ab8204097b48db29330861fc60e9e2dcd8a9b480d12",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5223164569999881,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_signed_unlogged_persistent_effect_rejected (test_evidence_security.SecurityTests.test_signed_unlogged_persistent_effect_rejected)",
+          "test_undeclared_input_modification_rejected (test_evidence_security.SecurityTests.test_undeclared_input_modification_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_unlogged_effect.stdout.txt",
+        "stderr": "disable_unlogged_effect.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_post_verify_tamper",
+      "guard": "POST_VERIFY_TAMPER",
+      "changes": [
+        {
+          "before": "after.get(path) == snap and verified[path] == snap",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "6af7daa2ee0ca55f5d72a7feeb4d0bf98478da2fc456254e1eb84d66ea85adf2",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.49330978500006495,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_post_verification_tamper_in_signed_closure_rejected (test_evidence_security.SecurityTests.test_post_verification_tamper_in_signed_closure_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_post_verify_tamper.stdout.txt",
+        "stderr": "disable_post_verify_tamper.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_current_tree_changed",
+      "guard": "CURRENT_TREE_CHANGED",
+      "changes": [
+        {
+          "before": "current == after",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "767c6d995d12ad038dd0182115e2ab4e283df6340c50b206195706bf690aeb38",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.4655309859999761,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_actual_missing_artifact_not_accepted (test_evidence_security.SecurityTests.test_actual_missing_artifact_not_accepted)",
+          "test_consumed_bytes_immutable_after_path_replacement (test_evidence_security.SecurityTests.test_consumed_bytes_immutable_after_path_replacement)",
+          "test_same_inode_modified_bytes_rejected (test_evidence_security.SecurityTests.test_same_inode_modified_bytes_rejected)",
+          "test_same_path_different_inode_even_identical_bytes_rejected (test_evidence_security.SecurityTests.test_same_path_different_inode_even_identical_bytes_rejected)",
+          "test_unreported_persistent_effect_after_closure_rejected (test_evidence_security.SecurityTests.test_unreported_persistent_effect_after_closure_rejected)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_current_tree_changed.stdout.txt",
+        "stderr": "disable_current_tree_changed.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_external_effect_unverified",
+      "guard": "EXTERNAL_EFFECT_UNVERIFIED",
+      "changes": [
+        {
+          "before": "not any(contracts[\"tools\"][c[\"tool\"]][\"side_effect\"] in legacy.EXTERNAL for c in trace)",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "6f29f159421c14e97c74233b2028fa3290e823863997001258861893ad5b8b9a",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.48715961099992455,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_external_side_effect_needs_grant_and_remote_effect_proof (test_evidence_security.SecurityTests.test_external_side_effect_needs_grant_and_remote_effect_proof)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_external_effect_unverified.stdout.txt",
+        "stderr": "disable_external_effect_unverified.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_handoff_changed",
+      "guard": "HANDOFF_CHANGED",
+      "changes": [
+        {
+          "before": "fs.snapshot_tree(root) == bundle[\"events\"][-1][\"body\"][\"payload\"][\"final_tree\"]",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "daae16b2ebe1c151e362ed12dee37792586f01601aa23ad0768100f67098b367",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.49501303599993207,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_handoff_rejects_unlogged_write_after_byte_read (test_evidence_security.SecurityTests.test_handoff_rejects_unlogged_write_after_byte_read)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_handoff_changed.stdout.txt",
+        "stderr": "disable_handoff_changed.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_state_permissions",
+      "guard": "STATE_PERMISSIONS",
+      "changes": [
+        {
+          "before": "st.st_uid == os.geteuid() and stat.S_IMODE(st.st_mode) & 0o077 == 0\n                and {\"dev\": st.st_dev, \"ino\": st.st_ino} == identity",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "c4b73eb0148bdc8c065d788442a96a316eb691056c2cc1ab0e79ff82511cf4e8",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5149120959999891,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_world_accessible_state_is_blocked (test_evidence_security.SecurityTests.test_world_accessible_state_is_blocked)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_state_permissions.stdout.txt",
+        "stderr": "disable_state_permissions.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_trust_location",
+      "guard": "TRUST_LOCATION",
+      "changes": [
+        {
+          "before": "os.path.commonpath((r, p)) != r",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "f3dcc0249c66f38389824f02ebfd55131f26d063dbc00319243465d630ffbc89",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5066235929999721,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_state_within_artifact_root_is_blocked (test_evidence_security.SecurityTests.test_state_within_artifact_root_is_blocked)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "disable_trust_location.stdout.txt",
+        "stderr": "disable_trust_location.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "disable_isolated_python_required",
+      "guard": "ISOLATED_PYTHON_REQUIRED",
+      "changes": [
+        {
+          "before": "sys.flags.isolated",
+          "after": "True"
+        }
+      ],
+      "mutation_type": "disable_all_require_predicates_with_this_rule",
+      "source_sha256": "083a1466b9543e34d9d747fcec517797944144a2b3cb6c2a27c746af4922e675",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.4782939340000212,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_cli_without_isolation_flag_is_blocked (test_evidence_security.SecurityTests.test_cli_without_isolation_flag_is_blocked)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": false,
+        "stdout": "disable_isolated_python_required.stdout.txt",
+        "stderr": "disable_isolated_python_required.stderr.txt"
+      },
+      "outcome": "killed"
+    },
+    {
+      "id": "allow_replayed_consumption",
+      "guard": "REPLAY",
+      "changes": [
+        {
+          "before": "raise EvidenceError(\"REPLAY\", \"run/challenge was already consumed\") from e",
+          "after": "return"
+        }
+      ],
+      "mutation_type": "allow_existing_consumption_marker",
+      "source_sha256": "f59df8f8c27135fabd1135ba5d97078443f39369ecc778323b51f93388bd8073",
+      "run": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-m",
+          "unittest",
+          "discover",
+          "-s",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+          "-p",
+          "test_evidence_security.py",
+          "-v"
+        ],
+        "source_path": "/tmp/evidence-mutants-njl6bzsu/evidence_gate.py",
+        "returncode": 1,
+        "elapsed_seconds": 0.5184164319999809,
+        "timed_out": false,
+        "tests_run": 94,
+        "assertion_failures": [
+          "test_cli_true_runtime_verify_and_replay (test_evidence_security.SecurityTests.test_cli_true_runtime_verify_and_replay)",
+          "test_concurrent_consumption_allows_exactly_one_winner (test_evidence_security.SecurityTests.test_concurrent_consumption_allows_exactly_one_winner)",
+          "test_policy_change_cannot_reset_consumption_identity (test_evidence_security.SecurityTests.test_policy_change_cannot_reset_consumption_identity)",
+          "test_verify_does_not_consume_challenge_but_consume_does (test_evidence_security.SecurityTests.test_verify_does_not_consume_challenge_but_consume_does)"
+        ],
+        "runtime_errors": [],
+        "accepted_false_assertion_exposed": true,
+        "stdout": "allow_replayed_consumption.stdout.txt",
+        "stderr": "allow_replayed_consumption.stderr.txt"
+      },
+      "outcome": "killed"
+    }
+  ],
+  "total": 38,
+  "killed": 38,
+  "survived": 0,
+  "invalid": 0,
+  "all_killed": true,
+  "baseline": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/tests",
+      "-p",
+      "test_evidence_security.py",
+      "-v"
+    ],
+    "source_path": "/tmp/contract-gate-reproduce-2kt7_jtw/repo/evidence_gate.py",
+    "returncode": 0,
+    "elapsed_seconds": 0.6060687190000635,
+    "timed_out": false,
+    "tests_run": 94,
+    "assertion_failures": [],
+    "runtime_errors": [],
+    "accepted_false_assertion_exposed": false,
+    "stdout": "baseline.stdout.txt",
+    "stderr": "baseline.stderr.txt"
+  },
+  "source_unchanged": true,
+  "tests_unchanged": true,
+  "acceptance_assertion_exposures": 37
+}

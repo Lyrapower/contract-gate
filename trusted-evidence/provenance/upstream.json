@@ -1,0 +1,464 @@
+{
+  "repository": "https://github.com/Lyrapower/contract-gate",
+  "commit": "169980fe9b39798ed17345657a5943676fb15bd5",
+  "tree_sha": "3c1a5bdb69775328e596a322e4d0b0a785896f7b",
+  "retrieval": "GitHub connector immutable commit; original blob identifiers verified separately on local bytes",
+  "files": [
+    {
+      "path": ".gitignore",
+      "git_blob_sha": "7a60b85e148f80966a550e5ab6a762a907c69ca6",
+      "size": 19,
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE",
+      "git_blob_sha": "79b86fe9803b4347d73f8063bf9339a89aa30095",
+      "size": 1083,
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha": "23a809818db297b59e89649b7555a835de659111",
+      "size": 6976,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/.gitignore",
+      "git_blob_sha": "fe3919a71158cc28a799f481bf03bb4cae3db3f2",
+      "size": 32,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/LICENSE",
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/README.md",
+      "git_blob_sha": "b3798f9b9ad2556298cf2b166c64057fb6361672",
+      "size": 5953,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/claim_gate.py",
+      "git_blob_sha": "ee4b72d485919f09a7831dbb565db149749dc6ff",
+      "size": 14927,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/examples/bad.json",
+      "git_blob_sha": "0ee658754e8204c0d3a237e26b681351a212c203",
+      "size": 1067,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/examples/demo/calc.py",
+      "git_blob_sha": "3fd6cec89f3282d5e3729bfe92dd414068a3c486",
+      "size": 108,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/examples/demo/flaky.py",
+      "git_blob_sha": "ee2ee4c4dc043ec1f1a3dac511ecc841b714cf5c",
+      "size": 282,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/examples/demo/leftover.tmp",
+      "git_blob_sha": "0aad2b338831a7dda3da0a8b7292e64f1f3e9c02",
+      "size": 12,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/examples/demo/out.txt",
+      "git_blob_sha": "0617e8438b6caf72f5deef9ab3aae5d2111c3b2f",
+      "size": 35,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/examples/demo/test_calc.py",
+      "git_blob_sha": "4a959506688e47aab116cfb8a4a52b3dbd1b1b0c",
+      "size": 386,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/examples/good.json",
+      "git_blob_sha": "473821037e662520cf97ca0cf73b0cd270429af7",
+      "size": 874,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/examples/policy.json",
+      "git_blob_sha": "ca38d529528b4aff1ea6135919a7420a3bf38f76",
+      "size": 190,
+      "mode": "100644"
+    },
+    {
+      "path": "claim-gate/tests/test_claim_gate.py",
+      "git_blob_sha": "8b50320b7ebeb05c728e1cab4f3e59b1647cfd02",
+      "size": 25816,
+      "mode": "100644"
+    },
+    {
+      "path": "contract_gate.py",
+      "git_blob_sha": "4a29d4fc8dc668ffaaf2b157e21ebd87bd8d01ba",
+      "size": 11649,
+      "mode": "100644"
+    },
+    {
+      "path": "effect-gate/LICENSE",
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "mode": "100644"
+    },
+    {
+      "path": "effect-gate/README.md",
+      "git_blob_sha": "398db0dec52afdfbea6735917486dd1cc37da52b",
+      "size": 3901,
+      "mode": "100644"
+    },
+    {
+      "path": "effect-gate/effect_gate.py",
+      "git_blob_sha": "2eaba0c727a6aa9444d2a3ffeb9c3b4983faa364",
+      "size": 8238,
+      "mode": "100644"
+    },
+    {
+      "path": "effect-gate/examples/fake_ack.py",
+      "git_blob_sha": "8c49fd5076d1e30658d057b904873d368a96c165",
+      "size": 221,
+      "mode": "100644"
+    },
+    {
+      "path": "effect-gate/examples/full.py",
+      "git_blob_sha": "6ff90f8cab5a5f8861ff418e26f4bd0ec1c35713",
+      "size": 255,
+      "mode": "100644"
+    },
+    {
+      "path": "effect-gate/examples/idem_only.py",
+      "git_blob_sha": "33edf1d2363d9f6afa805c38fb6f211507b43928",
+      "size": 162,
+      "mode": "100644"
+    },
+    {
+      "path": "effect-gate/examples/liar.py",
+      "git_blob_sha": "e29e405099de62642f4bdb65cd2510fd6ea02346",
+      "size": 200,
+      "mode": "100644"
+    },
+    {
+      "path": "effect-gate/examples/naive.py",
+      "git_blob_sha": "138230741d14ff4070825b4094095a8181220ab5",
+      "size": 135,
+      "mode": "100644"
+    },
+    {
+      "path": "effect-gate/mutate.py",
+      "git_blob_sha": "3ce58efd384b7d96f087d595446050a990cfcd88",
+      "size": 3520,
+      "mode": "100644"
+    },
+    {
+      "path": "effect-gate/test_effect_gate.py",
+      "git_blob_sha": "009723c9182a19e4cacaff72cb923994b99a1d2e",
+      "size": 7310,
+      "mode": "100644"
+    },
+    {
+      "path": "evidence/gap_attribution/README.md",
+      "git_blob_sha": "b1c5653b04cdaa4c8a4e629d39de021afe95c384",
+      "size": 3106,
+      "mode": "100644"
+    },
+    {
+      "path": "evidence/gap_attribution/attribution_2d0b8bb.json",
+      "git_blob_sha": "41bf164a820c092d12e175b8299df26b5ba7d81e",
+      "size": 2461,
+      "mode": "100644"
+    },
+    {
+      "path": "evidence/gap_attribution/attribution_2d0b8bb.txt",
+      "git_blob_sha": "5aa9a2aa683904445d0f62d368ba2775424a89cb",
+      "size": 1162,
+      "mode": "100644"
+    },
+    {
+      "path": "evidence/gap_attribution/gap_attribution.py",
+      "git_blob_sha": "93ae2f5af8bca6fae8d32e8a78c7a4da34637329",
+      "size": 7019,
+      "mode": "100644"
+    },
+    {
+      "path": "evidence/gap_attribution/test_gap_attribution.py",
+      "git_blob_sha": "73e2b9fcd27086b8aa307d84214629e0c26f906c",
+      "size": 7407,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/bad.jsonl",
+      "git_blob_sha": "1c7c44e903db2129d6e4b1410665874882b25d05",
+      "size": 814,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/contracts.json",
+      "git_blob_sha": "ab2f0e4fa7c37b4af0db56304daed937d0f97b1f",
+      "size": 1505,
+      "mode": "100644"
+    },
+    {
+      "path": "examples/good.jsonl",
+      "git_blob_sha": "1002d8ceb895def966fee9e518f115e77cc6dbe1",
+      "size": 749,
+      "mode": "100644"
+    },
+    {
+      "path": "judge-gate/LICENSE",
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "mode": "100644"
+    },
+    {
+      "path": "judge-gate/README.md",
+      "git_blob_sha": "022dae87f1ec86d719c087a881f87fb7f038b81a",
+      "size": 5150,
+      "mode": "100644"
+    },
+    {
+      "path": "judge-gate/judge_gate.py",
+      "git_blob_sha": "47ff314d50a07802000c3c88b1c50dcaab18b4fe",
+      "size": 11009,
+      "mode": "100644"
+    },
+    {
+      "path": "judge-gate/make_examples.py",
+      "git_blob_sha": "ee7c9cd4ef46ea4547f24d72978e10b8e26b7c1f",
+      "size": 1936,
+      "mode": "100644"
+    },
+    {
+      "path": "judge-gate/mutate.py",
+      "git_blob_sha": "bd558f5544a081efdf6c7d2173f6f40db253c497",
+      "size": 3724,
+      "mode": "100644"
+    },
+    {
+      "path": "judge-gate/test_judge_gate.py",
+      "git_blob_sha": "e622426ae39c315baedb810b6aeb504b567b0d60",
+      "size": 16928,
+      "mode": "100644"
+    },
+    {
+      "path": "mutate.py",
+      "git_blob_sha": "bb58e5def9c882f37645b40f889622d00133040a",
+      "size": 6203,
+      "mode": "100644"
+    },
+    {
+      "path": "overfit-gate/LICENSE",
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "mode": "100644"
+    },
+    {
+      "path": "overfit-gate/README.md",
+      "git_blob_sha": "204ecedc3b25d9d34ec37ecab1fd5777ce0fc439",
+      "size": 3144,
+      "mode": "100644"
+    },
+    {
+      "path": "overfit-gate/make_examples.py",
+      "git_blob_sha": "90c2a94f328e5024e2d439af85d69a4a203764bb",
+      "size": 1197,
+      "mode": "100644"
+    },
+    {
+      "path": "overfit-gate/mutate.py",
+      "git_blob_sha": "37de46390b3c5f7457917efd3e6a4d8851db4bcd",
+      "size": 3095,
+      "mode": "100644"
+    },
+    {
+      "path": "overfit-gate/overfit_gate.py",
+      "git_blob_sha": "fa3b451b6de372af903cb2b65ffe8c09aa7e90cf",
+      "size": 9167,
+      "mode": "100644"
+    },
+    {
+      "path": "overfit-gate/test_overfit_gate.py",
+      "git_blob_sha": "32b14bae8da24cfc02cbd814ddd7b26a8c5170c5",
+      "size": 9863,
+      "mode": "100644"
+    },
+    {
+      "path": "pin-gate/LICENSE",
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "mode": "100644"
+    },
+    {
+      "path": "pin-gate/README.md",
+      "git_blob_sha": "1a7a26b2a5a38cddffd1cdab994259bbded4def1",
+      "size": 5071,
+      "mode": "100644"
+    },
+    {
+      "path": "pin-gate/make_examples.py",
+      "git_blob_sha": "62a04828245d3e5e8bf1df00f8eaf6f1ad4d4b8e",
+      "size": 1052,
+      "mode": "100644"
+    },
+    {
+      "path": "pin-gate/mutate.py",
+      "git_blob_sha": "5438e7675c36f7a39749150683fdb6b82bc7749a",
+      "size": 4022,
+      "mode": "100644"
+    },
+    {
+      "path": "pin-gate/pin_gate.py",
+      "git_blob_sha": "d54c71b9ef81523508b3b08208c52ac819f64026",
+      "size": 11557,
+      "mode": "100644"
+    },
+    {
+      "path": "pin-gate/test_pin_gate.py",
+      "git_blob_sha": "9bf70123cd2195cc62ea3344b2ff5bd6fc53c9e0",
+      "size": 20183,
+      "mode": "100644"
+    },
+    {
+      "path": "repeat-gate/LICENSE",
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "mode": "100644"
+    },
+    {
+      "path": "repeat-gate/README.md",
+      "git_blob_sha": "0cd966a91dd834f517abced5bee9d2faea4c1d54",
+      "size": 3244,
+      "mode": "100644"
+    },
+    {
+      "path": "repeat-gate/make_examples.py",
+      "git_blob_sha": "61e6bab4645a5d33bac957e29cf8717642e29b55",
+      "size": 1747,
+      "mode": "100644"
+    },
+    {
+      "path": "repeat-gate/mutate.py",
+      "git_blob_sha": "3036f37dc67b03c2dbf2d6465eef325ca8f1ba17",
+      "size": 3620,
+      "mode": "100644"
+    },
+    {
+      "path": "repeat-gate/repeat_gate.py",
+      "git_blob_sha": "f647162501f52aae7625970b8b90da00bc5064a5",
+      "size": 9433,
+      "mode": "100644"
+    },
+    {
+      "path": "repeat-gate/test_repeat_gate.py",
+      "git_blob_sha": "a51ba1db14b1a84d4ae7420942b05edd518484e3",
+      "size": 10610,
+      "mode": "100644"
+    },
+    {
+      "path": "tamper-gate/LICENSE",
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "mode": "100644"
+    },
+    {
+      "path": "tamper-gate/README.md",
+      "git_blob_sha": "82e9d0445d34b8938c8877d8aba8378e65255a5f",
+      "size": 5926,
+      "mode": "100644"
+    },
+    {
+      "path": "tamper-gate/demo.py",
+      "git_blob_sha": "5aac3c75af94ad2b0ccdaedc872e64f164e4864b",
+      "size": 2405,
+      "mode": "100644"
+    },
+    {
+      "path": "tamper-gate/mutate.py",
+      "git_blob_sha": "be63cebbec4a174f7f5e889d0b9461dae8e04a73",
+      "size": 4113,
+      "mode": "100644"
+    },
+    {
+      "path": "tamper-gate/tamper_gate.py",
+      "git_blob_sha": "83cb72a5869fd2ab0abcd06e1f13bfa212b866a5",
+      "size": 13448,
+      "mode": "100644"
+    },
+    {
+      "path": "tamper-gate/tamper_gate_ref.py",
+      "git_blob_sha": "14752f1bf87307c46d86f0a95aa0626cc29ea3c2",
+      "size": 316,
+      "mode": "100644"
+    },
+    {
+      "path": "tamper-gate/test_tamper_gate.py",
+      "git_blob_sha": "c7f40fff4a16542721786fd82316f313b55fd0ed",
+      "size": 15057,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_contract_gate.py",
+      "git_blob_sha": "406782b4b16dcbb667b982db84b303d69b7b8b47",
+      "size": 7330,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_evidence.py",
+      "git_blob_sha": "ec2fa3df68090711ba33c3e40a3868f0a40439be",
+      "size": 1866,
+      "mode": "100644"
+    },
+    {
+      "path": "tests/test_mutation_gaps.py",
+      "git_blob_sha": "c1313d90618e7ebfac000bd86b587260cd93cf66",
+      "size": 4253,
+      "mode": "100644"
+    },
+    {
+      "path": "universe-gate/LICENSE",
+      "git_blob_sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "mode": "100644"
+    },
+    {
+      "path": "universe-gate/README.md",
+      "git_blob_sha": "ff103fd95fd364a0a8a02951727c8531f5d4577b",
+      "size": 4760,
+      "mode": "100644"
+    },
+    {
+      "path": "universe-gate/make_examples.py",
+      "git_blob_sha": "0c79a421a3b8cdebb8a645f71ac23c5edb4ba22b",
+      "size": 3034,
+      "mode": "100644"
+    },
+    {
+      "path": "universe-gate/mutate.py",
+      "git_blob_sha": "ce3d975ebb5500466b9377709f9436e3b89b90e3",
+      "size": 3050,
+      "mode": "100644"
+    },
+    {
+      "path": "universe-gate/test_universe_gate.py",
+      "git_blob_sha": "73452457d1fd7342067d18a6f1a268aefadee62c",
+      "size": 10451,
+      "mode": "100644"
+    },
+    {
+      "path": "universe-gate/universe_gate.py",
+      "git_blob_sha": "15e165496f27699d5af18ca2367ff27166b45aa7",
+      "size": 9555,
+      "mode": "100644"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "/tmp/contract-gate-reproduce-2kt7_jtw/repo/trusted-evidence/baseline_repro.py",
+    "/tmp/contract-gate-reproduce-2kt7_jtw/repo/contract_gate.py",
+    "/workspace/scratch/afe9ee0603ee/reproduction-run-integration/baseline_gaps.json"
+  ],
+  "cwd": "/tmp/contract-gate-reproduce-2kt7_jtw/repo",
+  "duration_seconds": 0.214709,
+  "finished_at_utc": "2026-12-20T17:51:53.036543+00:00",
+  "portable_command": "python3 -I -B trusted-evidence/baseline_repro.py contract_gate.py OUTPUT/baseline_gaps.json",
+  "returncode": 0,
+  "stage": "baseline_gaps",
+  "started_at_utc": "2026-12-20T17:51:52.821840+00:00",
+  "stderr": "",
+  "stderr_bytes": 0,
+  "stderr_file": "07_baseline_gaps.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout": "{\"output\": \"/workspace/scratch/afe9ee0603ee/reproduction-run-integration/baseline_gaps.json\", \"cases\": 7, \"all_observed\": true}\n",
+  "stdout_bytes": 128,
+  "stdout_file": "07_baseline_gaps.stdout.txt",
+  "stdout_sha256": "89523508cdba2ae3048c532bad6ec900b87b18718945b4c141e1615579fe9430",
+  "timed_out": false,
+  "timeout_seconds": 180,
+  "validated": true,
+  "validation": {
+    "interpretation": "Reproduced legacy evidence limitations; these are not trusted-evidence acceptances.",
+    "observed_cases": 7,
+    "report_file": "baseline_gaps.json",
+    "report_sha256": "6da28e821a5df68cb9b71bcf9c810c14cbbab42a88e131f8455fea3d518976ca"
+  }
+}

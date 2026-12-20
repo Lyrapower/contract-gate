@@ -1,0 +1,27 @@
+{
+  "reviewer_scope": "Independent baseline runtime probes, core/collector/filesystem/adapter source review, core adversarial suite, targeted source mutations",
+  "baseline_git_blob_sha1": "4a29d4fc8dc668ffaaf2b157e21ebd87bd8d01ba",
+  "baseline_unchanged": true,
+  "baseline_runtime_cases": 7,
+  "legacy_tests": 37,
+  "core_security_tests": 94,
+  "core_mutants": {
+    "total": 38,
+    "killed": 38,
+    "survived": 0,
+    "invalid": 0,
+    "all_killed": true,
+    "acceptance_assertion_exposures": 37,
+    "source_unchanged": true,
+    "tests_unchanged": true
+  },
+  "core_source_sha256": "fb9e7919db65fbb5915e9e1c4a88f722f40963689c7bbfabb075b4dee84f185a",
+  "findings": [],
+  "scope_limits": [
+    "No live Claude Code or MCP collection/enforcement run was observed by this reviewer.",
+    "Reference harness holds all three distinct role keys; role/process/OS isolation in deployment is NOT YET ACCEPTED.",
+    "Before/after tree observations cannot detect never-observed transient or reverted activity.",
+    "External and irreversible effect completion intentionally remains NOT YET ACCEPTED.",
+    "Accepted local evidence only confirms the pinned local plan, recorded authenticated receipts, independently expected bytes, and checked consumption."
+  ]
+}

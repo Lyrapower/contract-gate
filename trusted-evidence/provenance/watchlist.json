@@ -1,0 +1,14 @@
+{
+  "url": "https://github.com/scadastrangelove/awesome-ai-security-tools/pull/372#issuecomment-7864721757",
+  "author": "scadastrangelove",
+  "created_at": "2026-12-19T09:34:40Z",
+  "body": "Thanks for the clear disclosure and the example. I added contract-gate to the watchlist as a check on recorded events after execution. The entry explains what still depends on the integration, particularly trace completeness and whether a recorded check represents a verified result.\n\nPublished: [contract-gate](https://github.com/scadastrangelove/awesome-ai-security-tools/blob/cfb1518b824eed93d37a73544b798e18d8b0b732/WATCHLIST.md#L99).",
+  "watchlist": {
+    "content": "- [contract-gate](https://github.com/Lyrapower/contract-gate) - MIT offline checker for recorded tool-call traces, including approval order, retry identifiers and artifact verification. It checks recorded values and path strings after execution; missing events and filesystem identity remain outside its scope. [PR #372](https://github.com/scadastrangelove/awesome-ai-security-tools/pull/372). *Metadata 2026-12-19: 0 stars · created 2026-12-08 · last commit 2026-12-17.*",
+    "encoding": "utf-8",
+    "sha": "f5734aacd1b60e2f92b828163e6f81e78b12399b",
+    "display_url": "https://github.com/scadastrangelove/awesome-ai-security-tools/blob/cfb1518b824eed93d37a73544b798e18d8b0b732/WATCHLIST.md",
+    "display_title": "WATCHLIST.md",
+    "selection": "contract-gate entry only from immutable WATCHLIST.md reference"
+  }
+}

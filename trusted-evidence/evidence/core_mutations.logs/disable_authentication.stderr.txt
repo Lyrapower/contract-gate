@@ -1,0 +1,145 @@
+test_actor_label_cannot_replace_authenticated_role (test_evidence_security.SecurityTests.test_actor_label_cannot_replace_authenticated_role) ... ok
+test_actual_bytes_must_satisfy_independent_expected_predicate (test_evidence_security.SecurityTests.test_actual_bytes_must_satisfy_independent_expected_predicate) ... ok
+test_actual_missing_artifact_not_accepted (test_evidence_security.SecurityTests.test_actual_missing_artifact_not_accepted) ... ok
+test_authorization_not_yet_effective_rejected (test_evidence_security.SecurityTests.test_authorization_not_yet_effective_rejected) ... ok
+test_authorization_window_outside_policy_rejected (test_evidence_security.SecurityTests.test_authorization_window_outside_policy_rejected) ... ok
+test_boolean_identity_metadata_rejected (test_evidence_security.SecurityTests.test_boolean_identity_metadata_rejected) ... ok
+test_cli_true_runtime_verify_and_replay (test_evidence_security.SecurityTests.test_cli_true_runtime_verify_and_replay) ... ok
+test_cli_without_isolation_flag_is_blocked (test_evidence_security.SecurityTests.test_cli_without_isolation_flag_is_blocked) ... ok
+test_collector_cannot_authenticate_approval (test_evidence_security.SecurityTests.test_collector_cannot_authenticate_approval) ... FAIL
+test_collector_cannot_authenticate_verifier (test_evidence_security.SecurityTests.test_collector_cannot_authenticate_verifier) ... FAIL
+test_collector_coverage_claim_cannot_be_invented (test_evidence_security.SecurityTests.test_collector_coverage_claim_cannot_be_invented) ... ok
+test_collector_inventory_matches_actual_events (test_evidence_security.SecurityTests.test_collector_inventory_matches_actual_events) ... ok
+test_completion_before_independent_verification_rejected (test_evidence_security.SecurityTests.test_completion_before_independent_verification_rejected) ... ok
+test_concurrent_consumption_allows_exactly_one_winner (test_evidence_security.SecurityTests.test_concurrent_consumption_allows_exactly_one_winner) ... ok
+test_consumed_bytes_immutable_after_path_replacement (test_evidence_security.SecurityTests.test_consumed_bytes_immutable_after_path_replacement) ... ok
+test_contracts_pinned_against_substitution (test_evidence_security.SecurityTests.test_contracts_pinned_against_substitution) ... ok
+test_cross_challenge_replay_rejected (test_evidence_security.SecurityTests.test_cross_challenge_replay_rejected) ... ok
+test_cross_policy_replay_rejected (test_evidence_security.SecurityTests.test_cross_policy_replay_rejected) ... ok
+test_cross_run_bundle_replay_rejected (test_evidence_security.SecurityTests.test_cross_run_bundle_replay_rejected) ... ok
+test_deleting_every_event_individually_is_detected (test_evidence_security.SecurityTests.test_deleting_every_event_individually_is_detected) ... ok
+test_deleting_semantic_events_and_resealing_is_detected (test_evidence_security.SecurityTests.test_deleting_semantic_events_and_resealing_is_detected) ... ok
+test_dispatch_arguments_bound_to_plan (test_evidence_security.SecurityTests.test_dispatch_arguments_bound_to_plan) ... ok
+test_duplicate_dispatch_rejected (test_evidence_security.SecurityTests.test_duplicate_dispatch_rejected) ... ok
+test_duplicate_grant_rejected (test_evidence_security.SecurityTests.test_duplicate_grant_rejected) ... ok
+test_duplicate_json_keys_and_nonfinite_numbers_rejected (test_evidence_security.SecurityTests.test_duplicate_json_keys_and_nonfinite_numbers_rejected) ... ok
+test_duplicate_lifecycle_start_rejected (test_evidence_security.SecurityTests.test_duplicate_lifecycle_start_rejected) ... ok
+test_empty_artifact_requirements_are_not_completion (test_evidence_security.SecurityTests.test_empty_artifact_requirements_are_not_completion) ... ok
+test_empty_checks_cannot_discharge_write (test_evidence_security.SecurityTests.test_empty_checks_cannot_discharge_write) ... ok
+test_empty_plan_is_not_accepted (test_evidence_security.SecurityTests.test_empty_plan_is_not_accepted) ... ok
+test_empty_trace_is_not_accepted (test_evidence_security.SecurityTests.test_empty_trace_is_not_accepted) ... ok
+test_event_reorder_without_reauthentication_rejected (test_evidence_security.SecurityTests.test_event_reorder_without_reauthentication_rejected) ... ok
+test_expired_authorization_rejected (test_evidence_security.SecurityTests.test_expired_authorization_rejected) ... ok
+test_expired_run_rejected (test_evidence_security.SecurityTests.test_expired_run_rejected) ... ok
+test_external_side_effect_needs_grant_and_remote_effect_proof (test_evidence_security.SecurityTests.test_external_side_effect_needs_grant_and_remote_effect_proof) ... ok
+test_failed_execution_not_completed (test_evidence_security.SecurityTests.test_failed_execution_not_completed) ... ok
+test_fake_write_without_artifact_receipt_rejected (test_evidence_security.SecurityTests.test_fake_write_without_artifact_receipt_rejected) ... ok
+test_false_completion_missing_expected_call_rejected (test_evidence_security.SecurityTests.test_false_completion_missing_expected_call_rejected) ... ok
+test_false_completion_wrong_measured_bytes_rejected (test_evidence_security.SecurityTests.test_false_completion_wrong_measured_bytes_rejected) ... ok
+test_false_verifier_verdict_cannot_discharge_write (test_evidence_security.SecurityTests.test_false_verifier_verdict_cannot_discharge_write) ... ok
+test_future_dispatch_rejected (test_evidence_security.SecurityTests.test_future_dispatch_rejected) ... ok
+test_global_completeness_claim_is_not_supported (test_evidence_security.SecurityTests.test_global_completeness_claim_is_not_supported) ... ok
+test_grant_bound_to_exact_arguments (test_evidence_security.SecurityTests.test_grant_bound_to_exact_arguments) ... ok
+test_grant_bound_to_exact_tool (test_evidence_security.SecurityTests.test_grant_bound_to_exact_tool) ... ok
+test_grant_reuse_for_second_dispatch_rejected (test_evidence_security.SecurityTests.test_grant_reuse_for_second_dispatch_rejected) ... ok
+test_handoff_rejects_unlogged_write_after_byte_read (test_evidence_security.SecurityTests.test_handoff_rejects_unlogged_write_after_byte_read) ... ok
+test_handoff_revalidates_before_returning_bytes (test_evidence_security.SecurityTests.test_handoff_revalidates_before_returning_bytes) ... ok
+test_hardlinked_output_rejected (test_evidence_security.SecurityTests.test_hardlinked_output_rejected) ... ok
+test_identical_role_keys_are_blocked (test_evidence_security.SecurityTests.test_identical_role_keys_are_blocked) ... ok
+test_imported_transcript_cannot_be_authenticated_bundle (test_evidence_security.SecurityTests.test_imported_transcript_cannot_be_authenticated_bundle) ... ok
+test_isolated_cli_ignores_cwd_pythonpath_and_planted_pyc (test_evidence_security.SecurityTests.test_isolated_cli_ignores_cwd_pythonpath_and_planted_pyc) ... ok
+test_late_authorization_rejected (test_evidence_security.SecurityTests.test_late_authorization_rejected) ... ok
+test_local_effect_without_confirmation_can_be_planned (test_evidence_security.SecurityTests.test_local_effect_without_confirmation_can_be_planned) ... ok
+test_malformed_bundle_returns_structured_rejection (test_evidence_security.SecurityTests.test_malformed_bundle_returns_structured_rejection) ... ok
+test_missing_contract_field_not_accepted (test_evidence_security.SecurityTests.test_missing_contract_field_not_accepted) ... ok
+test_missing_grant_not_replaced_by_legacy_confirmed_by (test_evidence_security.SecurityTests.test_missing_grant_not_replaced_by_legacy_confirmed_by) ... ok
+test_orphan_and_duplicate_results_rejected (test_evidence_security.SecurityTests.test_orphan_and_duplicate_results_rejected) ... ok
+test_oversized_json_input_rejected (test_evidence_security.SecurityTests.test_oversized_json_input_rejected) ... ok
+test_pending_or_dropped_collection_rejected (test_evidence_security.SecurityTests.test_pending_or_dropped_collection_rejected) ... ok
+test_policy_change_cannot_reset_consumption_identity (test_evidence_security.SecurityTests.test_policy_change_cannot_reset_consumption_identity) ... ok
+test_post_verification_tamper_in_signed_closure_rejected (test_evidence_security.SecurityTests.test_post_verification_tamper_in_signed_closure_rejected) ... ok
+test_previous_hash_and_boolean_sequence_rejected (test_evidence_security.SecurityTests.test_previous_hash_and_boolean_sequence_rejected) ... ok
+test_readonly_report_cannot_hide_effects (test_evidence_security.SecurityTests.test_readonly_report_cannot_hide_effects) ... ok
+test_replacing_trust_key_rejected (test_evidence_security.SecurityTests.test_replacing_trust_key_rejected) ... FAIL
+test_result_path_not_equal_artifact_rejected (test_evidence_security.SecurityTests.test_result_path_not_equal_artifact_rejected) ... ok
+test_root_identity_substitution_rejected (test_evidence_security.SecurityTests.test_root_identity_substitution_rejected) ... ok
+test_same_inode_modified_bytes_rejected (test_evidence_security.SecurityTests.test_same_inode_modified_bytes_rejected) ... ok
+test_same_path_different_inode_even_identical_bytes_rejected (test_evidence_security.SecurityTests.test_same_path_different_inode_even_identical_bytes_rejected) ... ok
+test_seal_count_bound_to_stream (test_evidence_security.SecurityTests.test_seal_count_bound_to_stream) ... ok
+test_seal_from_other_run_rejected (test_evidence_security.SecurityTests.test_seal_from_other_run_rejected) ... ok
+test_seal_head_bound_to_stream (test_evidence_security.SecurityTests.test_seal_head_bound_to_stream) ... ok
+test_short_role_keys_are_blocked (test_evidence_security.SecurityTests.test_short_role_keys_are_blocked) ... ok
+test_signed_unlogged_persistent_effect_rejected (test_evidence_security.SecurityTests.test_signed_unlogged_persistent_effect_rejected) ... ok
+test_spliced_event_from_other_run_rejected (test_evidence_security.SecurityTests.test_spliced_event_from_other_run_rejected) ... ok
+test_start_context_bound_to_policy (test_evidence_security.SecurityTests.test_start_context_bound_to_policy) ... ok
+test_state_within_artifact_root_is_blocked (test_evidence_security.SecurityTests.test_state_within_artifact_root_is_blocked) ... ok
+test_suffix_and_prefix_truncation_are_detected (test_evidence_security.SecurityTests.test_suffix_and_prefix_truncation_are_detected) ... ok
+test_symlink_output_rejected (test_evidence_security.SecurityTests.test_symlink_output_rejected) ... ok
+test_unauthenticated_seal_rejected (test_evidence_security.SecurityTests.test_unauthenticated_seal_rejected) ... FAIL
+test_unclosed_seal_rejected (test_evidence_security.SecurityTests.test_unclosed_seal_rejected) ... ok
+test_unconsumed_grant_rejected (test_evidence_security.SecurityTests.test_unconsumed_grant_rejected) ... ok
+test_undeclared_input_modification_rejected (test_evidence_security.SecurityTests.test_undeclared_input_modification_rejected) ... ok
+test_unknown_tool_never_bypasses_legacy_contract (test_evidence_security.SecurityTests.test_unknown_tool_never_bypasses_legacy_contract) ... ok
+test_unreported_persistent_effect_after_closure_rejected (test_evidence_security.SecurityTests.test_unreported_persistent_effect_after_closure_rejected) ... ok
+test_unsupported_schema_not_silently_ignored (test_evidence_security.SecurityTests.test_unsupported_schema_not_silently_ignored) ... ok
+test_untrusted_true_label_does_not_bypass_schema (test_evidence_security.SecurityTests.test_untrusted_true_label_does_not_bypass_schema) ... ok
+test_valid_real_artifact_and_independent_producer (test_evidence_security.SecurityTests.test_valid_real_artifact_and_independent_producer) ... ok
+test_verification_must_target_artifact (test_evidence_security.SecurityTests.test_verification_must_target_artifact) ... ok
+test_verification_requires_declared_readonly_role (test_evidence_security.SecurityTests.test_verification_requires_declared_readonly_role) ... ok
+test_verified_file_identity_is_bound_to_write (test_evidence_security.SecurityTests.test_verified_file_identity_is_bound_to_write) ... ok
+test_verifier_dispatched_before_write_finishes_rejected (test_evidence_security.SecurityTests.test_verifier_dispatched_before_write_finishes_rejected) ... ok
+test_verifier_result_output_still_checked_by_legacy_contract (test_evidence_security.SecurityTests.test_verifier_result_output_still_checked_by_legacy_contract) ... ok
+test_verify_does_not_consume_challenge_but_consume_does (test_evidence_security.SecurityTests.test_verify_does_not_consume_challenge_but_consume_does) ... ok
+test_world_accessible_state_is_blocked (test_evidence_security.SecurityTests.test_world_accessible_state_is_blocked) ... ok
+test_write_effect_list_must_equal_observed_artifacts (test_evidence_security.SecurityTests.test_write_effect_list_must_equal_observed_artifacts) ... ok
+
+======================================================================
+FAIL: test_collector_cannot_authenticate_approval (test_evidence_security.SecurityTests.test_collector_cannot_authenticate_approval)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/afe9ee0603ee/contract-gate/trusted-evidence/tests/test_evidence_security.py", line 191, in test_collector_cannot_authenticate_approval
+    self.rejected(code="AUTHENTICATION")
+  File "/workspace/scratch/afe9ee0603ee/contract-gate/trusted-evidence/tests/test_evidence_security.py", line 36, in rejected
+    self.assertEqual(report["issues"][0]["code"], code, report)
+AssertionError: 'EVENT_CHAIN' != 'AUTHENTICATION'
+- EVENT_CHAIN
++ AUTHENTICATION
+ : {'status': 'REJECTED', 'accepted': False, 'global_execution_complete': False, 'issues': [{'code': 'EVENT_CHAIN', 'detail': 'event reordered, omitted, duplicated or spliced'}], 'limitations': ['Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.', 'Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.', 'A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.', 'Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.', 'A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.']}
+
+======================================================================
+FAIL: test_collector_cannot_authenticate_verifier (test_evidence_security.SecurityTests.test_collector_cannot_authenticate_verifier)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/afe9ee0603ee/contract-gate/trusted-evidence/tests/test_evidence_security.py", line 196, in test_collector_cannot_authenticate_verifier
+    self.rejected(code="AUTHENTICATION")
+  File "/workspace/scratch/afe9ee0603ee/contract-gate/trusted-evidence/tests/test_evidence_security.py", line 36, in rejected
+    self.assertEqual(report["issues"][0]["code"], code, report)
+AssertionError: 'EVENT_CHAIN' != 'AUTHENTICATION'
+- EVENT_CHAIN
++ AUTHENTICATION
+ : {'status': 'REJECTED', 'accepted': False, 'global_execution_complete': False, 'issues': [{'code': 'EVENT_CHAIN', 'detail': 'event reordered, omitted, duplicated or spliced'}], 'limitations': ['Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.', 'Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.', 'A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.', 'Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.', 'A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.']}
+
+======================================================================
+FAIL: test_replacing_trust_key_rejected (test_evidence_security.SecurityTests.test_replacing_trust_key_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/afe9ee0603ee/contract-gate/trusted-evidence/tests/test_evidence_security.py", line 161, in test_replacing_trust_key_rejected
+    self.rejected(code="AUTHENTICATION")
+  File "/workspace/scratch/afe9ee0603ee/contract-gate/trusted-evidence/tests/test_evidence_security.py", line 31, in rejected
+    self.assertIs(report["accepted"], False, report)
+AssertionError: True is not False : {'status': 'VERIFIED_SCOPED', 'accepted': True, 'scope': 'declared-artifacts', 'global_execution_complete': False, 'run_id': 'test-run', 'challenge': 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'policy_sha256': '212350402808efc562b57f042e916812a2ca37217b7d0d16dee60445a76f7ca0', 'bundle_sha256': '031671033ec32f4dec24659287816f6782113bb7512f47b33c8ddb20c0db01f1', 'events_checked': 9, 'calls_checked': 2, 'artifacts': {'output.txt': {'path': 'output.txt', 'sha256': 'f4c38f1ab98bbe3b1bcc4e399bc82e5d043191be6b347745c084c47627826e87', 'size': 25, 'dev': 39, 'ino': 11234, 'mtime_ns': 1797789033652829886, 'ctime_ns': 1797789033652829886, 'mode': 420, 'nlink': 1}}, 'issues': [], 'limitations': ['Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.', 'Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.', 'A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.', 'Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.', 'A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.']}
+
+======================================================================
+FAIL: test_unauthenticated_seal_rejected (test_evidence_security.SecurityTests.test_unauthenticated_seal_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/afe9ee0603ee/contract-gate/trusted-evidence/tests/test_evidence_security.py", line 121, in test_unauthenticated_seal_rejected
+    self.rejected(code="AUTHENTICATION")
+  File "/workspace/scratch/afe9ee0603ee/contract-gate/trusted-evidence/tests/test_evidence_security.py", line 31, in rejected
+    self.assertIs(report["accepted"], False, report)
+AssertionError: True is not False : {'status': 'VERIFIED_SCOPED', 'accepted': True, 'scope': 'declared-artifacts', 'global_execution_complete': False, 'run_id': 'test-run', 'challenge': 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa', 'policy_sha256': 'bb34738f77bf716719693ec9e950f977c690a3ba1c0611bd3f10d74a2c74282f', 'bundle_sha256': '18bccf55b9cd91f94213e29871eae6fed65a2c42c2f8b6833382e6ab7ee4d71e', 'events_checked': 9, 'calls_checked': 2, 'artifacts': {'output.txt': {'path': 'output.txt', 'sha256': 'f4c38f1ab98bbe3b1bcc4e399bc82e5d043191be6b347745c084c47627826e87', 'size': 25, 'dev': 39, 'ino': 11331, 'mtime_ns': 1797789033679117280, 'ctime_ns': 1797789033679117280, 'mode': 420, 'nlink': 1}}, 'issues': [], 'limitations': ['Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.', 'Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.', 'A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.', 'Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.', 'A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.']}
+
+----------------------------------------------------------------------
+Ran 94 tests in 0.447s
+
+FAILED (failures=4)

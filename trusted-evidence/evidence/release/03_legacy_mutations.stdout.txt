@@ -1,0 +1,39 @@
+caught   bool counts as integer
+caught   bool counts as number
+caught   type check off
+caught   enum off
+caught   minimum inclusive flipped
+caught   maximum off
+caught   minLength off
+caught   required off
+caught   nested properties unchecked
+caught   extra fields allowed
+caught   array items unchecked
+caught   unknown schema type accepted
+caught   missing field not linted
+caught   bad side_effect accepted
+caught   non-bool idempotent accepted
+caught   unknown verifier accepted
+caught   non-object args accepted
+caught   non-object result accepted
+caught   duplicate call_id accepted
+caught   NaN accepted
+caught   blank tool accepted
+caught   unknown tool skipped silently
+caught   R3 off
+caught   blank confirmed_by accepted
+caught   irreversible needs no confirmation by default
+caught   R4 repeat off
+caught   blank key counts as shared
+caught   retry check off
+caught   idempotent tools also checked
+caught   R5 off
+caught   R6 off
+caught   R7 never reported
+caught   verify by any tool
+caught   failed verify counts
+caught   verify of stale write counts
+caught   violations exit 0
+caught   lint failure exit 1
+caught   input error exit 1
+38/38 caught

@@ -1,0 +1,684 @@
+{
+  "checks": {
+    "cli_consumed_once": true,
+    "cli_post_verify_tamper_rejected": true,
+    "cli_replay_rejected": true,
+    "cli_verified": true,
+    "real_writer_and_independent_verifier": true
+  },
+  "scenarios": {
+    "post_verify_tamper_rejected": {
+      "before": {
+        "accepted": true,
+        "artifacts": {
+          "result.txt": {
+            "ctime_ns": 1797789112683777179,
+            "dev": 39,
+            "ino": 62304,
+            "mode": 384,
+            "mtime_ns": 1797789112683777179,
+            "nlink": 1,
+            "path": "result.txt",
+            "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+            "size": 77
+          }
+        },
+        "bundle_sha256": "684f1eb75f1733353e90a47f906cfbb3a9b218ac5825fe6796ee011657b3f6bd",
+        "calls_checked": 2,
+        "challenge": "7966a45b8aec4bf1aa9151d69aee13667e1d1526adc6a7b327054c13e539f87b",
+        "events_checked": 9,
+        "global_execution_complete": false,
+        "issues": [],
+        "limitations": [
+          "Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.",
+          "Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.",
+          "A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.",
+          "Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.",
+          "A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path."
+        ],
+        "policy_sha256": "2f53054489b8b655a64c143c2b7dcdbec968339aadb4f61ed7ad24ab3b34dc36",
+        "run_id": "demo-b30557937545e0b529ff8db95131858c",
+        "scope": "declared-artifacts",
+        "status": "VERIFIED_SCOPED"
+      },
+      "expected": "consume rejects changed bytes/identity after an earlier successful verification",
+      "report": {
+        "accepted": false,
+        "global_execution_complete": false,
+        "issues": [
+          {
+            "code": "CURRENT_TREE_CHANGED",
+            "detail": "filesystem changed after collector closure"
+          }
+        ],
+        "limitations": [
+          "Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.",
+          "Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.",
+          "A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.",
+          "Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.",
+          "A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path."
+        ],
+        "status": "REJECTED"
+      },
+      "runtime": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/evidence_gate.py",
+          "consume",
+          "--contracts",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/tamper/trust/contracts.json",
+          "--policy",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/tamper/trust/policy.json",
+          "--bundle",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/tamper/evidence.bundle.json",
+          "--keys",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/tamper/trust/keys.json",
+          "--root",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/tamper/artifacts",
+          "--state-dir",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/tamper/trust/replay"
+        ],
+        "elapsed_ns": 40368559,
+        "returncode": 1,
+        "stderr": "",
+        "stdout": "{\n  \"accepted\": false,\n  \"global_execution_complete\": false,\n  \"issues\": [\n    {\n      \"code\": \"CURRENT_TREE_CHANGED\",\n      \"detail\": \"filesystem changed after collector closure\"\n    }\n  ],\n  \"limitations\": [\n    \"Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.\",\n    \"Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.\",\n    \"A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.\",\n    \"Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.\",\n    \"A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.\"\n  ],\n  \"status\": \"REJECTED\"\n}\n",
+        "timeout_seconds": 15
+      }
+    },
+    "replay_rejected": {
+      "expected_issue": "REPLAY",
+      "report": {
+        "accepted": false,
+        "global_execution_complete": false,
+        "issues": [
+          {
+            "code": "REPLAY",
+            "detail": "REPLAY: run/challenge was already consumed"
+          }
+        ],
+        "limitations": [
+          "Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.",
+          "Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.",
+          "A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.",
+          "Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.",
+          "A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path."
+        ],
+        "status": "REJECTED"
+      },
+      "runtime": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/evidence_gate.py",
+          "consume",
+          "--contracts",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/trust/contracts.json",
+          "--policy",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/trust/policy.json",
+          "--bundle",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/evidence.bundle.json",
+          "--keys",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/trust/keys.json",
+          "--root",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/artifacts",
+          "--state-dir",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/trust/replay"
+        ],
+        "elapsed_ns": 40459839,
+        "returncode": 1,
+        "stderr": "",
+        "stdout": "{\n  \"accepted\": false,\n  \"global_execution_complete\": false,\n  \"issues\": [\n    {\n      \"code\": \"REPLAY\",\n      \"detail\": \"REPLAY: run/challenge was already consumed\"\n    }\n  ],\n  \"limitations\": [\n    \"Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.\",\n    \"Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.\",\n    \"A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.\",\n    \"Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.\",\n    \"A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.\"\n  ],\n  \"status\": \"REJECTED\"\n}\n",
+        "timeout_seconds": 15
+      }
+    },
+    "single_use_handoff": {
+      "expected": "VERIFIED_SCOPED with consumed=true",
+      "report": {
+        "accepted": true,
+        "artifacts": {
+          "result.txt": {
+            "ctime_ns": 1797789112518100396,
+            "dev": 39,
+            "ino": 62294,
+            "mode": 384,
+            "mtime_ns": 1797789112518100396,
+            "nlink": 1,
+            "path": "result.txt",
+            "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+            "size": 77
+          }
+        },
+        "bundle_sha256": "306902fcefbb6306e6e114dc0b9efe2ec0a869349d9d44d374777da6b68c348c",
+        "calls_checked": 2,
+        "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+        "consumed": true,
+        "consumed_bytes": {
+          "result.txt": {
+            "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+            "size": 77
+          }
+        },
+        "events_checked": 9,
+        "global_execution_complete": false,
+        "issues": [],
+        "limitations": [
+          "Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.",
+          "Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.",
+          "A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.",
+          "Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.",
+          "A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path."
+        ],
+        "policy_sha256": "bced1c43cc59121c7777de83a22d8774352d4a5569af32ebabf2778540cc7c0d",
+        "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+        "scope": "declared-artifacts",
+        "status": "VERIFIED_SCOPED"
+      },
+      "runtime": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/evidence_gate.py",
+          "consume",
+          "--contracts",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/trust/contracts.json",
+          "--policy",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/trust/policy.json",
+          "--bundle",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/evidence.bundle.json",
+          "--keys",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/trust/keys.json",
+          "--root",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/artifacts",
+          "--state-dir",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/trust/replay"
+        ],
+        "elapsed_ns": 39862367,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "{\n  \"accepted\": true,\n  \"artifacts\": {\n    \"result.txt\": {\n      \"ctime_ns\": 1797789112518100396,\n      \"dev\": 39,\n      \"ino\": 62294,\n      \"mode\": 384,\n      \"mtime_ns\": 1797789112518100396,\n      \"nlink\": 1,\n      \"path\": \"result.txt\",\n      \"sha256\": \"666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f\",\n      \"size\": 77\n    }\n  },\n  \"bundle_sha256\": \"306902fcefbb6306e6e114dc0b9efe2ec0a869349d9d44d374777da6b68c348c\",\n  \"calls_checked\": 2,\n  \"challenge\": \"cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67\",\n  \"consumed\": true,\n  \"consumed_bytes\": {\n    \"result.txt\": {\n      \"sha256\": \"666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f\",\n      \"size\": 77\n    }\n  },\n  \"events_checked\": 9,\n  \"global_execution_complete\": false,\n  \"issues\": [],\n  \"limitations\": [\n    \"Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.\",\n    \"Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.\",\n    \"A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.\",\n    \"Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.\",\n    \"A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.\"\n  ],\n  \"policy_sha256\": \"bced1c43cc59121c7777de83a22d8774352d4a5569af32ebabf2778540cc7c0d\",\n  \"run_id\": \"demo-99ba1b1a9e021816d3a0734d61546fa6\",\n  \"scope\": \"declared-artifacts\",\n  \"status\": \"VERIFIED_SCOPED\"\n}\n",
+        "timeout_seconds": 15
+      }
+    }
+  },
+  "smoke_assertions_met": true,
+  "valid_run": {
+    "authorization_mode": "operator-pinned demonstration policy; no interactive human approval asserted",
+    "bundle": {
+      "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+      "events": [
+        {
+          "body": {
+            "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+            "kind": "start",
+            "payload": {
+              "baseline": {},
+              "collection": "broker-observed",
+              "contracts_sha256": "81f6d7623749b7378ebc83d735940c72aa8142d8b38bc46c430f4950909cee95",
+              "policy_sha256": "bced1c43cc59121c7777de83a22d8774352d4a5569af32ebabf2778540cc7c0d",
+              "root": {
+                "dev": 39,
+                "ino": 62288
+              }
+            },
+            "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+            "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+            "seq": 0,
+            "source": "collector"
+          },
+          "mac": "5c1e308404ab4c53143508baa1172ec5979a6155fd071b2d97a5ccf38cc692b8"
+        },
+        {
+          "body": {
+            "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+            "kind": "grant",
+            "payload": {
+              "args_sha256": "37d3e927f64ceafacb341b4f83865d265879454328879c38e6b32a489ff0ec52",
+              "call_id": "write-1",
+              "expires_ns": 1797792712503431795,
+              "grant_id": "grant-4c8c54b32f17089e5bb894c32a2aa056",
+              "not_before_ns": 1797789112504058024,
+              "tool": "write_artifact"
+            },
+            "previous": "0677c1fd4b9a63ca93c60b15f8b20db473a07a636034a1e68165a72cedae2333",
+            "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+            "seq": 1,
+            "source": "authority"
+          },
+          "mac": "9e209f7b9363fdea2a92432f0051e05bce3dcab38dee91ad7ec572d0ad2281bb"
+        },
+        {
+          "body": {
+            "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+            "kind": "dispatch",
+            "payload": {
+              "call": {
+                "args": {
+                  "path": "result.txt",
+                  "text": "contract-gate trusted execution evidence\nindependent byte predicate verified\n"
+                },
+                "call_id": "write-1",
+                "tool": "write_artifact"
+              },
+              "grant_id": "grant-4c8c54b32f17089e5bb894c32a2aa056",
+              "time_ns": 1797789112504155617
+            },
+            "previous": "ecf55a928c6f94d9e8755819bb4db6f0404db6b99d5b0902bb8e91aed99953ea",
+            "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+            "seq": 2,
+            "source": "collector"
+          },
+          "mac": "5ff84cf5f5c98ab2fb5c575d05baa38879474541f1ee9a2e6385a309ea7aec48"
+        },
+        {
+          "body": {
+            "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+            "kind": "result",
+            "payload": {
+              "artifacts": [
+                {
+                  "ctime_ns": 1797789112518100396,
+                  "dev": 39,
+                  "ino": 62294,
+                  "mode": 384,
+                  "mtime_ns": 1797789112518100396,
+                  "nlink": 1,
+                  "path": "result.txt",
+                  "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+                  "size": 77
+                }
+              ],
+              "call_id": "write-1",
+              "result": {
+                "output": {
+                  "bytes_written": 77,
+                  "path": "result.txt"
+                },
+                "status": "ok",
+                "touched_paths": [
+                  "result.txt"
+                ]
+              }
+            },
+            "previous": "b9f05b6a9cdb3f44c3d03530e4630df5a99c19778610de9e08de56e771170bb1",
+            "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+            "seq": 3,
+            "source": "collector"
+          },
+          "mac": "8c8a9a684b98273be5fb9d551b4c079e6cbf540eeae52ca8425844f0b3ef6361"
+        },
+        {
+          "body": {
+            "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+            "kind": "dispatch",
+            "payload": {
+              "call": {
+                "args": {
+                  "path": "result.txt"
+                },
+                "call_id": "verify-1",
+                "tool": "verify_file"
+              },
+              "grant_id": null,
+              "time_ns": 1797789112520872672
+            },
+            "previous": "c5bb439fc178c4d1c70d2f6f15b2ac057f35751583fda8ba682bc7283c061f0a",
+            "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+            "seq": 4,
+            "source": "collector"
+          },
+          "mac": "e6635509dd68ad4b7aaa864e62d58da46e7c5ed19658cc62b45f0cd8598c6f13"
+        },
+        {
+          "body": {
+            "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+            "kind": "result",
+            "payload": {
+              "artifacts": [],
+              "call_id": "verify-1",
+              "result": {
+                "output": {
+                  "verified": true
+                },
+                "status": "ok",
+                "touched_paths": []
+              }
+            },
+            "previous": "c1a03ac62f4c664711796aa51625c2c6e723123f7fc875608b9b8bcaa90cec3a",
+            "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+            "seq": 5,
+            "source": "collector"
+          },
+          "mac": "c5e181ca022b9a407fa909cd03a342e4c5c3985825d2cd2331e88e154d82e8ae"
+        },
+        {
+          "body": {
+            "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+            "kind": "verify",
+            "payload": {
+              "checks": [
+                {
+                  "artifact": {
+                    "ctime_ns": 1797789112518100396,
+                    "dev": 39,
+                    "ino": 62294,
+                    "mode": 384,
+                    "mtime_ns": 1797789112518100396,
+                    "nlink": 1,
+                    "path": "result.txt",
+                    "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+                    "size": 77
+                  },
+                  "kind": "sha256-equals",
+                  "ok": true
+                }
+              ],
+              "verifier_call_id": "verify-1",
+              "write_call_id": "write-1"
+            },
+            "previous": "a732081eb4065d44607fde97a89aa4ff753d79371f5d9525d93ebec8b5b3a35e",
+            "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+            "seq": 6,
+            "source": "verifier"
+          },
+          "mac": "bb92bc41547c6b824acf00ef6ef68d9e112f8b4846c656ca81524b3bcecbf5e0"
+        },
+        {
+          "body": {
+            "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+            "kind": "claim",
+            "payload": {
+              "artifact_paths": [
+                "result.txt"
+              ],
+              "call_ids": [
+                "write-1",
+                "verify-1"
+              ],
+              "completed": true
+            },
+            "previous": "0dd22fc2996c6b024dbf3c6110478f090010db8872c9f34ae3cb693175b95116",
+            "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+            "seq": 7,
+            "source": "collector"
+          },
+          "mac": "c8fcc6ffa50b15eb38a05f7f6c188f00d4542be0c7a6f5601d50bebb5e2d0138"
+        },
+        {
+          "body": {
+            "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+            "kind": "end",
+            "payload": {
+              "call_ids": [
+                "write-1",
+                "verify-1"
+              ],
+              "dropped": 0,
+              "final_tree": {
+                "result.txt": {
+                  "ctime_ns": 1797789112518100396,
+                  "dev": 39,
+                  "ino": 62294,
+                  "mode": 384,
+                  "mtime_ns": 1797789112518100396,
+                  "nlink": 1,
+                  "path": "result.txt",
+                  "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+                  "size": 77
+                }
+              },
+              "pending": 0,
+              "result_ids": [
+                "write-1",
+                "verify-1"
+              ]
+            },
+            "previous": "7d9d4101e587afb7ce10855ea4ce17bf3206d1e28a2a7759884b5c49db94287c",
+            "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+            "seq": 8,
+            "source": "collector"
+          },
+          "mac": "64ed6d8e5bf6fc832876373b3b9e7539416758da9ff6c66c806117b56b2f119b"
+        }
+      ],
+      "policy_sha256": "bced1c43cc59121c7777de83a22d8774352d4a5569af32ebabf2778540cc7c0d",
+      "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+      "schema": "contract-gate/evidence/v1",
+      "seal": {
+        "body": {
+          "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+          "closed": true,
+          "count": 9,
+          "head": "845e5df2c48fc6baa83149556856311448651fa936cd02e2982e54fcdcc93765",
+          "kind": "seal",
+          "policy_sha256": "bced1c43cc59121c7777de83a22d8774352d4a5569af32ebabf2778540cc7c0d",
+          "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6"
+        },
+        "mac": "a954df149083036dc62bb4f8734bd9324b5cc215168e6a7c84db458a0e1cec5e"
+      }
+    },
+    "contracts": {
+      "tools": {
+        "verify_file": {
+          "idempotent": true,
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "path": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "path"
+            ],
+            "type": "object"
+          },
+          "output_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "verified": {
+                "enum": [
+                  true
+                ],
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "verified"
+            ],
+            "type": "object"
+          },
+          "side_effect": "none",
+          "verify_target_field": "path"
+        },
+        "write_artifact": {
+          "idempotent": false,
+          "input_path_fields": [],
+          "input_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "path": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "text": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "text"
+            ],
+            "type": "object"
+          },
+          "mutates_input": false,
+          "output_path_field": "path",
+          "output_schema": {
+            "additionalProperties": false,
+            "properties": {
+              "bytes_written": {
+                "minimum": 0,
+                "type": "integer"
+              },
+              "path": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "path",
+              "bytes_written"
+            ],
+            "type": "object"
+          },
+          "requires_confirmation": true,
+          "side_effect": "local_write",
+          "verify_with": [
+            "verify_file"
+          ]
+        }
+      }
+    },
+    "key_material_included": false,
+    "limitations": [
+      "Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.",
+      "Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.",
+      "A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.",
+      "Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.",
+      "A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.",
+      "Reference harness holds all distinct role keys; separate signing services are NOT YET ACCEPTED.",
+      "Child processes have isolated Python startup and a minimal environment, not hostile same-UID isolation."
+    ],
+    "policy": {
+      "allowed_write_paths": [
+        "result.txt"
+      ],
+      "artifacts": {
+        "result.txt": {
+          "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+          "size": 77
+        }
+      },
+      "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+      "claim_scope": "declared-artifacts",
+      "contracts_sha256": "81f6d7623749b7378ebc83d735940c72aa8142d8b38bc46c430f4950909cee95",
+      "required_calls": [
+        {
+          "args": {
+            "path": "result.txt",
+            "text": "contract-gate trusted execution evidence\nindependent byte predicate verified\n"
+          },
+          "call_id": "write-1",
+          "tool": "write_artifact"
+        },
+        {
+          "args": {
+            "path": "result.txt"
+          },
+          "call_id": "verify-1",
+          "tool": "verify_file"
+        }
+      ],
+      "root": {
+        "dev": 39,
+        "ino": 62288
+      },
+      "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+      "schema": "contract-gate/policy/v1",
+      "valid_until_ns": 1797792712503431795
+    },
+    "report": {
+      "accepted": true,
+      "artifacts": {
+        "result.txt": {
+          "ctime_ns": 1797789112518100396,
+          "dev": 39,
+          "ino": 62294,
+          "mode": 384,
+          "mtime_ns": 1797789112518100396,
+          "nlink": 1,
+          "path": "result.txt",
+          "sha256": "666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f",
+          "size": 77
+        }
+      },
+      "bundle_sha256": "306902fcefbb6306e6e114dc0b9efe2ec0a869349d9d44d374777da6b68c348c",
+      "calls_checked": 2,
+      "challenge": "cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67",
+      "events_checked": 9,
+      "global_execution_complete": false,
+      "issues": [],
+      "limitations": [
+        "Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.",
+        "Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.",
+        "A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.",
+        "Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.",
+        "A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path."
+      ],
+      "policy_sha256": "bced1c43cc59121c7777de83a22d8774352d4a5569af32ebabf2778540cc7c0d",
+      "run_id": "demo-99ba1b1a9e021816d3a0734d61546fa6",
+      "scope": "declared-artifacts",
+      "status": "VERIFIED_SCOPED"
+    },
+    "reproduction": "Rerun trusted-evidence/demo.py to generate fresh private keys, root identities, and evidence.",
+    "runtime": {
+      "gate_cli_verify": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/evidence_gate.py",
+          "verify",
+          "--contracts",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/trust/contracts.json",
+          "--policy",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/trust/policy.json",
+          "--bundle",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/evidence.bundle.json",
+          "--keys",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/trust/keys.json",
+          "--root",
+          "/tmp/contract-gate-real-smoke-zuqd_psa/valid/artifacts"
+        ],
+        "elapsed_ns": 39576130,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "{\n  \"accepted\": true,\n  \"artifacts\": {\n    \"result.txt\": {\n      \"ctime_ns\": 1797789112518100396,\n      \"dev\": 39,\n      \"ino\": 62294,\n      \"mode\": 384,\n      \"mtime_ns\": 1797789112518100396,\n      \"nlink\": 1,\n      \"path\": \"result.txt\",\n      \"sha256\": \"666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f\",\n      \"size\": 77\n    }\n  },\n  \"bundle_sha256\": \"306902fcefbb6306e6e114dc0b9efe2ec0a869349d9d44d374777da6b68c348c\",\n  \"calls_checked\": 2,\n  \"challenge\": \"cbbc9b331b4761dd2f11ed15e38ebe11587f4a889909968f090fc663f5d61b67\",\n  \"events_checked\": 9,\n  \"global_execution_complete\": false,\n  \"issues\": [],\n  \"limitations\": [\n    \"Only the exact operator-pinned plan, broker-observed events and current artifact bytes are covered.\",\n    \"Keys, policy, verifier code, replay state and collector must be protected from the agent by an external trust boundary.\",\n    \"A hash chain cannot reveal an action never observed by the collector or a transient write restored before snapshots.\",\n    \"Live Claude Code/MCP enforcement and hostile same-UID process isolation: NOT YET ACCEPTED.\",\n    \"A verified pathname is not a future capability; consume the bytes returned by consume_bundle, not a reopened path.\"\n  ],\n  \"policy_sha256\": \"bced1c43cc59121c7777de83a22d8774352d4a5569af32ebabf2778540cc7c0d\",\n  \"run_id\": \"demo-99ba1b1a9e021816d3a0734d61546fa6\",\n  \"scope\": \"declared-artifacts\",\n  \"status\": \"VERIFIED_SCOPED\"\n}\n",
+        "timeout_seconds": 15
+      },
+      "independent_verifier": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-c",
+          "\nimport hashlib, json, os, pathlib, sys, types\nsource = pathlib.Path(sys.argv[1])\nmodule = types.ModuleType(\"_demo_independent_fs\")\nmodule.__file__ = str(source)\nexec(compile(source.read_bytes(), str(source), \"exec\"), module.__dict__)\np = json.loads(sys.stdin.read())\nobserved = module.snapshot_file(p[\"root\"], p[\"path\"])\ndata = module.read_verified(p[\"root\"], observed)\nok = hashlib.sha256(data).hexdigest() == p[\"expected_sha256\"] and len(data) == p[\"expected_size\"]\nprint(json.dumps({\"verified\": ok, \"artifact\": observed, \"pid\": os.getpid(), \"isolated\": bool(sys.flags.isolated), \"checked_size\": len(data)}))\nraise SystemExit(0 if ok else 1)\n",
+          "/tmp/contract-gate-reproduce-2kt7_jtw/repo/evidence_fs.py"
+        ],
+        "elapsed_ns": 24960357,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "{\"verified\": true, \"artifact\": {\"path\": \"result.txt\", \"sha256\": \"666583ee4fb8c72d47d0bdfbe1147e587c8587ba7cd04f65651b7ede0cef8f1f\", \"size\": 77, \"dev\": 39, \"ino\": 62294, \"mtime_ns\": 1797789112518100396, \"ctime_ns\": 1797789112518100396, \"mode\": 384, \"nlink\": 1}, \"pid\": 977, \"isolated\": true, \"checked_size\": 77}\n",
+        "timeout_seconds": 15
+      },
+      "writer": {
+        "argv": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "-c",
+          "\nimport json, os, sys\np = json.loads(sys.stdin.read())\nroot = os.open(p[\"root\"], os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)\ntry:\n    fd = os.open(\"result.txt\", os.O_WRONLY | os.O_CREAT | os.O_EXCL | os.O_NOFOLLOW, 0o600, dir_fd=root)\n    with os.fdopen(fd, \"wb\") as out:\n        data = p[\"text\"].encode(\"utf-8\")\n        out.write(data)\n        out.flush()\n        os.fsync(out.fileno())\n    os.fsync(root)\nfinally:\n    os.close(root)\nprint(json.dumps({\"path\": \"result.txt\", \"bytes_written\": len(data), \"pid\": os.getpid(), \"isolated\": bool(sys.flags.isolated)}))\n"
+        ],
+        "elapsed_ns": 16308555,
+        "returncode": 0,
+        "stderr": "",
+        "stdout": "{\"path\": \"result.txt\", \"bytes_written\": 77, \"pid\": 976, \"isolated\": true}\n",
+        "timeout_seconds": 15
+      }
+    },
+    "schema": "contract-gate/demo-evidence/v1"
+  }
+}
