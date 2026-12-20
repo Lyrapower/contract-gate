@@ -81,6 +81,8 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 [`repeat-gate/`](repeat-gate/) checks whether an agent passes the same task every time, not just once: from repeated eval runs it computes an unbiased pass^k per task (all k runs succeed) and blocks below your bar. Gaps in run ids, missing tasks or too few runs never count as a pass. Zero dependencies, its own README and tests.
 
+[`pin-gate/`](pin-gate/) pins MCP tool definitions when you approve them and fails when a server later changes a description, schema or annotation (a "rug pull"). It also flags annotations that move toward more risk (read-only to writable), hidden Unicode characters, new or unapproved servers, and the same tool name on several servers. Zero dependencies, its own README and tests.
+
 ## License
 
 MIT
