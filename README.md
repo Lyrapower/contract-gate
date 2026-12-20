@@ -85,6 +85,8 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 [`judge-gate/`](judge-gate/) checks an LLM judge used for pairwise evaluation before you trust its verdicts: from judgments in both answer orders and repeated runs, it measures position bias, order flips beyond run-to-run noise, and Cohen's kappa against human labels with a bootstrap lower bound. Consistency alone never passes; without human labels it reports unverifiable. Zero dependencies, its own README and tests.
 
+[`tamper-gate/`](tamper-gate/) snapshots a repo before a coding agent runs and checks afterwards whether it touched the tests or the machinery that runs them: edited or deleted tests, new `conftest.py`, `pytest.toml` or `.pth` hooks, modules named like the stdlib, and bytecode planted in `__pycache__` that Python runs instead of an unchanged test file. Zero dependencies, its own README and tests.
+
 ## License
 
 MIT
