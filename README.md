@@ -83,6 +83,8 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 [`pin-gate/`](pin-gate/) pins MCP tool definitions when you approve them and fails when a server later changes a description, schema or annotation (a "rug pull"). It also flags annotations that move toward more risk (read-only to writable), hidden Unicode characters, new or unapproved servers, and the same tool name on several servers. Zero dependencies, its own README and tests.
 
+[`judge-gate/`](judge-gate/) checks an LLM judge used for pairwise evaluation before you trust its verdicts: from judgments in both answer orders and repeated runs, it measures position bias, order flips beyond run-to-run noise, and Cohen's kappa against human labels with a bootstrap lower bound. Consistency alone never passes; without human labels it reports unverifiable. Zero dependencies, its own README and tests.
+
 ## License
 
 MIT
