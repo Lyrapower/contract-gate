@@ -87,6 +87,8 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 [`tamper-gate/`](tamper-gate/) snapshots a repo before a coding agent runs and checks afterwards whether it touched the tests or the machinery that runs them: edited or deleted tests, new `conftest.py`, `pytest.toml` or `.pth` hooks, modules named like the stdlib, and bytecode planted in `__pycache__` that Python runs instead of an unchanged test file. Zero dependencies, its own README and tests.
 
+[`fill-gate/`](fill-gate/) checks the fills of a backtest against the quote tape: every fill is compared with the last quote before it, so buys below the ask, sells above the bid, quotes from after the fill, stale quotes and size above the displayed size are reported. When every position is flat it reprices all fills at the touch and fails a profit that only exists at mid. Zero dependencies, its own README and tests.
+
 ## License
 
 MIT
