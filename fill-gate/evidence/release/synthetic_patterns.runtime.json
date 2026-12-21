@@ -1,0 +1,37 @@
+{
+  "portable_command": "python3 -I -B baseline_probe.py --output OUTPUT/synthetic_patterns.json",
+  "report_file": "synthetic_patterns.json",
+  "report_sha256": "97027ada176bb822a18df413cfd98bb8ad5f1c4f0bcf67525b878032488bbd75",
+  "runtime": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "/tmp/fill-gate-reproduce-u7zdk2ev/source/baseline_probe.py",
+      "--output",
+      "/workspace/scratch/afe9ee0603ee/fill-gate-reproduction-capability-final/synthetic_patterns.json"
+    ],
+    "cwd": "/tmp/fill-gate-reproduce-u7zdk2ev/source",
+    "duration_seconds": 0.114443,
+    "finished_at_utc": "2026-12-21T05:06:42.402077+00:00",
+    "returncode": 0,
+    "started_at_utc": "2026-12-21T05:06:42.287641+00:00",
+    "stderr": "",
+    "stderr_bytes": 0,
+    "stderr_file": "synthetic_patterns.stderr.txt",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "{\"status\": \"SYNTHETIC_PATTERNS_OBSERVED\", \"cases_total\": 4, \"cases_verified\": 4, \"all_expectations_met\": true}\n",
+    "stdout_bytes": 111,
+    "stdout_file": "synthetic_patterns.stdout.txt",
+    "stdout_sha256": "bc62a66459880c3be82b7bf0e079587538d393585fc9af880a9662688156d849",
+    "timed_out": false,
+    "timeout_seconds": 180
+  },
+  "stage": "synthetic_patterns",
+  "validated": true,
+  "validated_result": {
+    "cases_total": 4,
+    "cases_verified": 4,
+    "scope": "patterns"
+  }
+}

@@ -1,0 +1,4 @@
+{"fill_id":"buy-at-ask","quote_id":"q1","side":"buy","price":2.40}
+{"fill_id":"sell-at-bid","quote_id":"q1","side":"sell","price":2.39}
+{"fill_id":"buy-worse","quote_id":"q2","side":"buy","price":10.06}
+{"fill_id":"sell-worse","quote_id":"q2","side":"sell","price":9.99}

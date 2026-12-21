@@ -1,0 +1,50 @@
+N01 KILLED reverse buy/sell improvement directions
+N02 KILLED round decimal tokens through the ambient Decimal context
+N03 KILLED silently accept default numerical ambiguity
+N04 KILLED allow roundoff in strict policy
+N05 KILLED ignore the explicitly selected float64 allowance
+N06 KILLED double the declared four-ULP allowance
+N07 KILLED use the smaller operand ULP at a binary exponent boundary
+N08 KILLED remove the entire-ULP-band cap
+N09 KILLED clamp an excessive ULP band to the cap instead of refusing it
+N10 KILLED permit zero/subnormal operands to receive a rounding allowance
+N11 KILLED accept a delta beyond the four-ULP boundary
+N12 KILLED make the supported four-ULP boundary exclusive
+N13 KILLED make the explicit economic tolerance boundary exclusive
+N14 KILLED add an undeclared whole price unit to economic tolerance
+N15 KILLED compare the full delta instead of its residual above explicit tolerance
+N16 KILLED reject an entire ULP band exactly equal to its permitted cap
+N17 SURVIVED accept implicit binary floats in the exact-decimal API
+N18 KILLED remove nonnegative/positive input bounds
+N19 KILLED allow the first out-of-range decimal exponent
+N20 KILLED remove the decimal token-length bound
+J01 KILLED replace the duplicate-aware JSON hook with last-wins dict
+J02 KILLED disable duplicate decoded-key rejection at every depth
+J03 KILLED turn nonfinite JSON constants into null without rejecting them
+J04 KILLED remove the pre-decoder nesting-depth bound
+J05 KILLED count Unicode characters instead of encoded UTF-8 bytes
+J06 KILLED disable bounded input-size checks
+J07 KILLED omit validation of decoded Unicode surrogates
+C01 KILLED remove support for one initial CSV BOM
+C02 KILLED silently strip noninitial and repeated CSV BOM characters
+C03 KILLED allow duplicate CSV columns after normalization
+C04 KILLED allow excess CSV values to be dropped by zip
+C05 KILLED overwrite earlier quotes with the same identifier
+C06 KILLED accept a header-only quote dataset
+P01 KILLED silently skip blank JSONL records
+P02 KILLED allow duplicate fill identifiers in parser and direct evaluator
+P03 KILLED ignore unknown fill fields
+P04 KILLED allow nonobject metadata
+P05 KILLED allow crossed quotes
+P06 KILLED allow an unsupported side enum
+P07 KILLED accept blank/noncanonical string identifiers
+L01 KILLED return success for real price-improvement violations
+L02 KILLED return success for unresolved numerical ambiguity
+L03 KILLED return success for malformed input
+L04 KILLED discard the report exit status at the CLI boundary
+L05 KILLED claim unobserved execution was verified
+L06 KILLED claim completeness of an unobserved trace
+F01 KILLED allow FIFO and other nonregular input descriptors
+F02 KILLED ignore observed in-place or pathname changes during input reading
+F03 KILLED hash bytes other than the exact input that was read
+{"all_mutants_killed": false, "attempted": 49, "inputs_unchanged": true, "invalid": 0, "killed": 48, "status": "NOT YET ACCEPTED", "survived": 1, "timeouts": 0, "total": 49}

@@ -1,0 +1,40 @@
+{
+  "portable_command": "python3 -I -B mutation.py --output OUTPUT/mutations.json",
+  "report_file": "mutations.json",
+  "report_sha256": "a3fef80042b493ef5502e7f6f66e99f272d6df0fe5eb95b7a3aa3f2ad11216df",
+  "runtime": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "/tmp/fill-gate-reproduce-u7zdk2ev/source/mutation.py",
+      "--output",
+      "/workspace/scratch/afe9ee0603ee/fill-gate-reproduction-capability-final/mutations.json"
+    ],
+    "cwd": "/tmp/fill-gate-reproduce-u7zdk2ev/source",
+    "duration_seconds": 42.354701,
+    "finished_at_utc": "2026-12-21T05:07:24.758330+00:00",
+    "returncode": 0,
+    "started_at_utc": "2026-12-21T05:06:42.403636+00:00",
+    "stderr": "",
+    "stderr_bytes": 0,
+    "stderr_file": "mutations.stderr.txt",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "N01 KILLED reverse buy/sell improvement directions\nN02 KILLED round decimal tokens through the ambient Decimal context\nN03 KILLED silently accept default numerical ambiguity\nN04 KILLED allow roundoff in strict policy\nN05 KILLED ignore the explicitly selected float64 allowance\nN06 KILLED double the declared four-ULP allowance\nN07 KILLED use the smaller operand ULP at a binary exponent boundary\nN08 KILLED remove the entire-ULP-band cap\nN09 KILLED clamp an excessive ULP band to the cap instead of refusing it\nN10 KILLED permit zero/subnormal operands to receive a rounding allowance\nN11 KILLED accept a delta beyond the four-ULP boundary\nN12 KILLED make the supported four-ULP boundary exclusive\nN13 KILLED make the explicit economic tolerance boundary exclusive\nN14 KILLED add an undeclared whole price unit to economic tolerance\nN15 KILLED compare the full delta instead of its residual above explicit tolerance\nN16 KILLED reject an entire ULP band exactly equal to its permitted cap\nN17 KILLED accept implicit binary floats in the exact-decimal API\nN18 KILLED remove nonnegative/positive input bounds\nN19 KILLED allow the first out-of-range decimal exponent\nN20 KILLED remove the decimal token-length bound\nJ01 KILLED replace the duplicate-aware JSON hook with last-wins dict\nJ02 KILLED disable duplicate decoded-key rejection at every depth\nJ03 KILLED turn nonfinite JSON constants into null without rejecting them\nJ04 KILLED remove the pre-decoder nesting-depth bound\nJ05 KILLED count Unicode characters instead of encoded UTF-8 bytes\nJ06 KILLED disable bounded input-size checks\nJ07 KILLED omit validation of decoded Unicode surrogates\nC01 KILLED remove support for one initial CSV BOM\nC02 KILLED silently strip noninitial and repeated CSV BOM characters\nC03 KILLED allow duplicate CSV columns after normalization\nC04 KILLED allow excess CSV values to be dropped by zip\nC05 KILLED overwrite earlier quotes with the same identifier\nC06 KILLED accept a header-only quote dataset\nP01 KILLED silently skip blank JSONL records\nP02 KILLED allow duplicate fill identifiers in parser and direct evaluator\nP03 KILLED ignore unknown fill fields\nP04 KILLED allow nonobject metadata\nP05 KILLED allow crossed quotes\nP06 KILLED allow an unsupported side enum\nP07 KILLED accept blank/noncanonical string identifiers\nL01 KILLED return success for real price-improvement violations\nL02 KILLED return success for unresolved numerical ambiguity\nL03 KILLED return success for malformed input\nL04 KILLED discard the report exit status at the CLI boundary\nL05 KILLED claim unobserved execution was verified\nL06 KILLED claim completeness of an unobserved trace\nF01 KILLED allow FIFO and other nonregular input descriptors\nF02 KILLED ignore observed in-place or pathname changes during input reading\nF03 KILLED hash bytes other than the exact input that was read\n{\"all_mutants_killed\": true, \"attempted\": 49, \"inputs_unchanged\": true, \"invalid\": 0, \"killed\": 49, \"status\": \"TARGETED_MUTATIONS_VERIFIED\", \"survived\": 0, \"timeouts\": 0, \"total\": 49}\n",
+    "stdout_bytes": 3031,
+    "stdout_file": "mutations.stdout.txt",
+    "stdout_sha256": "d72a40dc6708d3cbabc1e93ee404b8ede7ebc1965e1a811dbef5383fa318f653",
+    "timed_out": false,
+    "timeout_seconds": 180
+  },
+  "stage": "mutations",
+  "validated": true,
+  "validated_result": {
+    "counting": "Compiled source candidates; same full suite; assertion failures only.",
+    "invalid": 0,
+    "killed": 49,
+    "survived": 0,
+    "timeouts": 0,
+    "total": 49
+  }
+}

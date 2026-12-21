@@ -1,0 +1,37 @@
+{
+  "portable_command": "python3 -I -B smoke.py --out OUTPUT/smoke.json",
+  "report_file": "smoke.json",
+  "report_sha256": "de1738bb8eab0ca391fa445f14798f7345cecaba59d8248af87b9f904d81edd2",
+  "runtime": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "/tmp/fill-gate-reproduce-2a0yo5m7/source/smoke.py",
+      "--out",
+      "/workspace/scratch/afe9ee0603ee/fill-gate-reproduction-initial/smoke.json"
+    ],
+    "cwd": "/tmp/fill-gate-reproduce-2a0yo5m7/source",
+    "duration_seconds": 0.966756,
+    "finished_at_utc": "2026-12-21T05:01:50.614721+00:00",
+    "returncode": 0,
+    "started_at_utc": "2026-12-21T05:01:49.647975+00:00",
+    "stderr": "",
+    "stderr_bytes": 0,
+    "stderr_file": "cli_smoke.stderr.txt",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "{\n  \"all_expectations_met\": true,\n  \"cases_total\": 22,\n  \"cases_verified\": 22,\n  \"evidence_file\": \"/workspace/scratch/afe9ee0603ee/fill-gate-reproduction-initial/smoke.json\",\n  \"evidence_sha256\": \"de1738bb8eab0ca391fa445f14798f7345cecaba59d8248af87b9f904d81edd2\",\n  \"execution_verified\": false,\n  \"status\": \"LOCAL_SMOKE_VERIFIED\",\n  \"trace_complete\": false\n}\n",
+    "stdout_bytes": 359,
+    "stdout_file": "cli_smoke.stdout.txt",
+    "stdout_sha256": "0cc1b9eade25993d57c881d48bf1ed69e7f1df4b2cbc15fc54c14fabb57d0c97",
+    "timed_out": false,
+    "timeout_seconds": 180
+  },
+  "stage": "cli_smoke",
+  "validated": true,
+  "validated_result": {
+    "cases_total": 22,
+    "cases_verified": 22,
+    "scope": "smoke"
+  }
+}

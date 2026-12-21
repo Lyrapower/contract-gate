@@ -1,0 +1,4238 @@
+{
+  "all_expectations_met": true,
+  "cases": [
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 0,
+            "expected": 0
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        },
+        {
+          "check": "all_expected_fills_reported_once",
+          "detail": {
+            "actual": [
+              "buy-at-ask",
+              "sell-at-bid",
+              "buy-worse",
+              "sell-worse"
+            ],
+            "expected": [
+              "buy-at-ask",
+              "sell-at-bid",
+              "buy-worse",
+              "sell-worse"
+            ]
+          },
+          "met": true
+        },
+        {
+          "check": "row_0_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_0_status_string",
+          "met": true
+        },
+        {
+          "check": "row_0_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_0_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_0_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_0",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_0",
+          "met": true
+        },
+        {
+          "check": "row_1_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_1_status_string",
+          "met": true
+        },
+        {
+          "check": "row_1_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_1_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_1_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_1",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_1",
+          "met": true
+        },
+        {
+          "check": "row_2_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_2_status_string",
+          "met": true
+        },
+        {
+          "check": "row_2_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_2_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_2_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_2",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_2",
+          "met": true
+        },
+        {
+          "check": "row_3_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_3_status_string",
+          "met": true
+        },
+        {
+          "check": "row_3_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_3_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_3_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_3",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_3",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/exact_and_worse_fills_both_sides/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/exact_and_worse_fills_both_sides/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/exact_and_worse_fills_both_sides/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/exact_and_worse_fills_both_sides/cwd",
+      "duration_seconds": 0.037986,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 0,
+        "fills": "fills_exact.jsonl",
+        "ids": [
+          "buy-at-ask",
+          "sell-at-bid",
+          "buy-worse",
+          "sell-worse"
+        ],
+        "name": "exact_and_worse_fills_both_sides",
+        "quotes": "quotes.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.391694+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "exact_and_worse_fills_both_sides",
+      "output_truncated": false,
+      "report": {
+        "accepted": true,
+        "ambiguous_count": 0,
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 0,
+        "explicit_tolerance": "0",
+        "fill_count": 4,
+        "max_roundoff": "0.000000000001",
+        "numeric_policy": "classify",
+        "quote_authenticity_verified": false,
+        "quote_count": 2,
+        "results": [
+          {
+            "exact_improvement": "0",
+            "fill_id": "buy-at-ask",
+            "price": "2.4",
+            "quote_id": "q1",
+            "reference": "2.4",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "buy",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "0",
+            "fill_id": "sell-at-bid",
+            "price": "2.39",
+            "quote_id": "q1",
+            "reference": "2.39",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "sell",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "-0.01",
+            "fill_id": "buy-worse",
+            "price": "10.06",
+            "quote_id": "q2",
+            "reference": "10.05",
+            "roundoff_bound": "0.00000000000000710542735760100185871124267578125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "buy",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "-0.01",
+            "fill_id": "sell-worse",
+            "price": "9.99",
+            "quote_id": "q2",
+            "reference": "10",
+            "roundoff_bound": "0.00000000000000710542735760100185871124267578125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "sell",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          }
+        ],
+        "roundoff_ulps": 4,
+        "scope": "supplied-records/no-price-improvement",
+        "sources": {
+          "fills": {
+            "bytes": 271,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/exact_and_worse_fills_both_sides/fills.jsonl",
+            "sha256": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c"
+          },
+          "quotes": {
+            "bytes": 45,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/exact_and_worse_fills_both_sides/quotes.csv",
+            "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+          }
+        },
+        "status": "CHECKED_SCOPED",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1",
+        "violation_count": 0
+      },
+      "returncode": 0,
+      "started_at_utc": "2026-12-21T05:06:41.353714+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": true, \"ambiguous_count\": 0, \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 0, \"explicit_tolerance\": \"0\", \"fill_count\": 4, \"max_roundoff\": \"0.000000000001\", \"numeric_policy\": \"classify\", \"quote_authenticity_verified\": false, \"quote_count\": 2, \"results\": [{\"exact_improvement\": \"0\", \"fill_id\": \"buy-at-ask\", \"price\": \"2.4\", \"quote_id\": \"q1\", \"reference\": \"2.4\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"buy\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"0\", \"fill_id\": \"sell-at-bid\", \"price\": \"2.39\", \"quote_id\": \"q1\", \"reference\": \"2.39\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"sell\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"-0.01\", \"fill_id\": \"buy-worse\", \"price\": \"10.06\", \"quote_id\": \"q2\", \"reference\": \"10.05\", \"roundoff_bound\": \"0.00000000000000710542735760100185871124267578125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"buy\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"-0.01\", \"fill_id\": \"sell-worse\", \"price\": \"9.99\", \"quote_id\": \"q2\", \"reference\": \"10\", \"roundoff_bound\": \"0.00000000000000710542735760100185871124267578125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"sell\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}], \"roundoff_ulps\": 4, \"scope\": \"supplied-records/no-price-improvement\", \"sources\": {\"fills\": {\"bytes\": 271, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/exact_and_worse_fills_both_sides/fills.jsonl\", \"sha256\": \"ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c\"}, \"quotes\": {\"bytes\": 45, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/exact_and_worse_fills_both_sides/quotes.csv\", \"sha256\": \"11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560\"}}, \"status\": \"CHECKED_SCOPED\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\", \"violation_count\": 0}\n",
+      "stdout_bytes": 2051,
+      "stdout_sha256": "e2bb810f4c58785452e832bd4ce7552c0db15d7c87f1f287570b7370a2b12ac1",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 3,
+            "expected": 3
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        },
+        {
+          "check": "all_expected_fills_reported_once",
+          "detail": {
+            "actual": [
+              "tail-buy"
+            ],
+            "expected": [
+              "tail-buy"
+            ]
+          },
+          "met": true
+        },
+        {
+          "check": "row_0_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_0_status_string",
+          "met": true
+        },
+        {
+          "check": "row_0_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_0_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_0_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "row_classification_0",
+          "detail": {
+            "actual": "NUMERIC_AMBIGUITY",
+            "expected": "NUMERIC_AMBIGUITY"
+          },
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_0",
+          "met": true
+        },
+        {
+          "check": "exact_improvement_preserved_0",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_0",
+          "met": true
+        },
+        {
+          "check": "roundoff_candidate_stays_under_absolute_cap_0",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_classify/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_classify/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_classify/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_classify/cwd",
+      "duration_seconds": 0.03676,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "bounded_roundoff": true,
+        "exit": 3,
+        "fills": "fills_float_tail_buy.jsonl",
+        "ids": [
+          "tail-buy"
+        ],
+        "improvement": "0.0000000000000005",
+        "name": "buy_float_tail_classify",
+        "quotes": "quotes.csv",
+        "row_status": "NUMERIC_AMBIGUITY"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.428906+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "buy_float_tail_classify",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "ambiguous_count": 1,
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 3,
+        "explicit_tolerance": "0",
+        "fill_count": 1,
+        "max_roundoff": "0.000000000001",
+        "numeric_policy": "classify",
+        "quote_authenticity_verified": false,
+        "quote_count": 2,
+        "results": [
+          {
+            "exact_improvement": "0.0000000000000005",
+            "fill_id": "tail-buy",
+            "price": "2.3999999999999995",
+            "quote_id": "q1",
+            "reference": "2.4",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "buy",
+            "status": "NUMERIC_AMBIGUITY",
+            "tolerance": "0"
+          }
+        ],
+        "roundoff_ulps": 4,
+        "scope": "supplied-records/no-price-improvement",
+        "sources": {
+          "fills": {
+            "bytes": 79,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_classify/fills.jsonl",
+            "sha256": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa"
+          },
+          "quotes": {
+            "bytes": 45,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_classify/quotes.csv",
+            "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+          }
+        },
+        "status": "NOT_YET_ACCEPTED",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1",
+        "violation_count": 0
+      },
+      "returncode": 3,
+      "started_at_utc": "2026-12-21T05:06:41.392163+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"ambiguous_count\": 1, \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 3, \"explicit_tolerance\": \"0\", \"fill_count\": 1, \"max_roundoff\": \"0.000000000001\", \"numeric_policy\": \"classify\", \"quote_authenticity_verified\": false, \"quote_count\": 2, \"results\": [{\"exact_improvement\": \"0.0000000000000005\", \"fill_id\": \"tail-buy\", \"price\": \"2.3999999999999995\", \"quote_id\": \"q1\", \"reference\": \"2.4\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"buy\", \"status\": \"NUMERIC_AMBIGUITY\", \"tolerance\": \"0\"}], \"roundoff_ulps\": 4, \"scope\": \"supplied-records/no-price-improvement\", \"sources\": {\"fills\": {\"bytes\": 79, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_classify/fills.jsonl\", \"sha256\": \"14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa\"}, \"quotes\": {\"bytes\": 45, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_classify/quotes.csv\", \"sha256\": \"11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560\"}}, \"status\": \"NOT_YET_ACCEPTED\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\", \"violation_count\": 0}\n",
+      "stdout_bytes": 1186,
+      "stdout_sha256": "8eaa3bc4a03f89204509c8038f3c661b4c8e89bcb1306225ff580038eeabecf9",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 0,
+            "expected": 0
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        },
+        {
+          "check": "all_expected_fills_reported_once",
+          "detail": {
+            "actual": [
+              "tail-buy"
+            ],
+            "expected": [
+              "tail-buy"
+            ]
+          },
+          "met": true
+        },
+        {
+          "check": "row_0_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_0_status_string",
+          "met": true
+        },
+        {
+          "check": "row_0_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_0_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_0_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "row_classification_0",
+          "detail": {
+            "actual": "ROUNDOFF_ALLOWED",
+            "expected": "ROUNDOFF_ALLOWED"
+          },
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_0",
+          "met": true
+        },
+        {
+          "check": "exact_improvement_preserved_0",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_0",
+          "met": true
+        },
+        {
+          "check": "roundoff_candidate_stays_under_absolute_cap_0",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_explicit_float64/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_explicit_float64/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_explicit_float64/fills.jsonl",
+        "--json",
+        "--numeric-policy",
+        "float64"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_explicit_float64/cwd",
+      "duration_seconds": 0.035963,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "args": [
+          "--numeric-policy",
+          "float64"
+        ],
+        "bounded_roundoff": true,
+        "exit": 0,
+        "fills": "fills_float_tail_buy.jsonl",
+        "ids": [
+          "tail-buy"
+        ],
+        "improvement": "0.0000000000000005",
+        "name": "buy_float_tail_explicit_float64",
+        "quotes": "quotes.csv",
+        "row_status": "ROUNDOFF_ALLOWED"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.465394+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "buy_float_tail_explicit_float64",
+      "output_truncated": false,
+      "report": {
+        "accepted": true,
+        "ambiguous_count": 0,
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 0,
+        "explicit_tolerance": "0",
+        "fill_count": 1,
+        "max_roundoff": "0.000000000001",
+        "numeric_policy": "float64",
+        "quote_authenticity_verified": false,
+        "quote_count": 2,
+        "results": [
+          {
+            "exact_improvement": "0.0000000000000005",
+            "fill_id": "tail-buy",
+            "price": "2.3999999999999995",
+            "quote_id": "q1",
+            "reference": "2.4",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "buy",
+            "status": "ROUNDOFF_ALLOWED",
+            "tolerance": "0"
+          }
+        ],
+        "roundoff_ulps": 4,
+        "scope": "supplied-records/no-price-improvement",
+        "sources": {
+          "fills": {
+            "bytes": 79,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_explicit_float64/fills.jsonl",
+            "sha256": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa"
+          },
+          "quotes": {
+            "bytes": 45,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_explicit_float64/quotes.csv",
+            "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+          }
+        },
+        "status": "CHECKED_SCOPED",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1",
+        "violation_count": 0
+      },
+      "returncode": 0,
+      "started_at_utc": "2026-12-21T05:06:41.429437+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": true, \"ambiguous_count\": 0, \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 0, \"explicit_tolerance\": \"0\", \"fill_count\": 1, \"max_roundoff\": \"0.000000000001\", \"numeric_policy\": \"float64\", \"quote_authenticity_verified\": false, \"quote_count\": 2, \"results\": [{\"exact_improvement\": \"0.0000000000000005\", \"fill_id\": \"tail-buy\", \"price\": \"2.3999999999999995\", \"quote_id\": \"q1\", \"reference\": \"2.4\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"buy\", \"status\": \"ROUNDOFF_ALLOWED\", \"tolerance\": \"0\"}], \"roundoff_ulps\": 4, \"scope\": \"supplied-records/no-price-improvement\", \"sources\": {\"fills\": {\"bytes\": 79, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_explicit_float64/fills.jsonl\", \"sha256\": \"14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa\"}, \"quotes\": {\"bytes\": 45, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_explicit_float64/quotes.csv\", \"sha256\": \"11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560\"}}, \"status\": \"CHECKED_SCOPED\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\", \"violation_count\": 0}\n",
+      "stdout_bytes": 1197,
+      "stdout_sha256": "4c128a0c4a18a9583695563519268a5abd9358da5e8fb59fb572f8dd1a1a8c10",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 1,
+            "expected": 1
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        },
+        {
+          "check": "all_expected_fills_reported_once",
+          "detail": {
+            "actual": [
+              "tail-buy"
+            ],
+            "expected": [
+              "tail-buy"
+            ]
+          },
+          "met": true
+        },
+        {
+          "check": "row_0_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_0_status_string",
+          "met": true
+        },
+        {
+          "check": "row_0_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_0_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_0_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_0",
+          "met": true
+        },
+        {
+          "check": "exact_improvement_preserved_0",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_0",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_strict/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_strict/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_strict/fills.jsonl",
+        "--json",
+        "--numeric-policy",
+        "strict"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_strict/cwd",
+      "duration_seconds": 0.039609,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "args": [
+          "--numeric-policy",
+          "strict"
+        ],
+        "exit": 1,
+        "fills": "fills_float_tail_buy.jsonl",
+        "ids": [
+          "tail-buy"
+        ],
+        "improvement": "0.0000000000000005",
+        "name": "buy_float_tail_strict",
+        "quotes": "quotes.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.505383+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "buy_float_tail_strict",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "ambiguous_count": 0,
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 1,
+        "explicit_tolerance": "0",
+        "fill_count": 1,
+        "max_roundoff": "0.000000000001",
+        "numeric_policy": "strict",
+        "quote_authenticity_verified": false,
+        "quote_count": 2,
+        "results": [
+          {
+            "exact_improvement": "0.0000000000000005",
+            "fill_id": "tail-buy",
+            "price": "2.3999999999999995",
+            "quote_id": "q1",
+            "reference": "2.4",
+            "roundoff_bound": "0",
+            "roundoff_reason": "strict_policy",
+            "side": "buy",
+            "status": "PRICE_IMPROVEMENT",
+            "tolerance": "0"
+          }
+        ],
+        "roundoff_ulps": 4,
+        "scope": "supplied-records/no-price-improvement",
+        "sources": {
+          "fills": {
+            "bytes": 79,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_strict/fills.jsonl",
+            "sha256": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa"
+          },
+          "quotes": {
+            "bytes": 45,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_strict/quotes.csv",
+            "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+          }
+        },
+        "status": "VIOLATIONS",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1",
+        "violation_count": 1
+      },
+      "returncode": 1,
+      "started_at_utc": "2026-12-21T05:06:41.465784+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"ambiguous_count\": 0, \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 1, \"explicit_tolerance\": \"0\", \"fill_count\": 1, \"max_roundoff\": \"0.000000000001\", \"numeric_policy\": \"strict\", \"quote_authenticity_verified\": false, \"quote_count\": 2, \"results\": [{\"exact_improvement\": \"0.0000000000000005\", \"fill_id\": \"tail-buy\", \"price\": \"2.3999999999999995\", \"quote_id\": \"q1\", \"reference\": \"2.4\", \"roundoff_bound\": \"0\", \"roundoff_reason\": \"strict_policy\", \"side\": \"buy\", \"status\": \"PRICE_IMPROVEMENT\", \"tolerance\": \"0\"}], \"roundoff_ulps\": 4, \"scope\": \"supplied-records/no-price-improvement\", \"sources\": {\"fills\": {\"bytes\": 79, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_strict/fills.jsonl\", \"sha256\": \"14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa\"}, \"quotes\": {\"bytes\": 45, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/buy_float_tail_strict/quotes.csv\", \"sha256\": \"11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560\"}}, \"status\": \"VIOLATIONS\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\", \"violation_count\": 1}\n",
+      "stdout_bytes": 1111,
+      "stdout_sha256": "39bb0d0aee4b5ca62419c78f929320522af8a9bd7391bcd4ed22380baeaf4320",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 3,
+            "expected": 3
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        },
+        {
+          "check": "all_expected_fills_reported_once",
+          "detail": {
+            "actual": [
+              "tail-sell"
+            ],
+            "expected": [
+              "tail-sell"
+            ]
+          },
+          "met": true
+        },
+        {
+          "check": "row_0_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_0_status_string",
+          "met": true
+        },
+        {
+          "check": "row_0_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_0_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_0_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "row_classification_0",
+          "detail": {
+            "actual": "NUMERIC_AMBIGUITY",
+            "expected": "NUMERIC_AMBIGUITY"
+          },
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_0",
+          "met": true
+        },
+        {
+          "check": "exact_improvement_preserved_0",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_0",
+          "met": true
+        },
+        {
+          "check": "roundoff_candidate_stays_under_absolute_cap_0",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_classify/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_classify/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_classify/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_classify/cwd",
+      "duration_seconds": 0.039122,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "bounded_roundoff": true,
+        "exit": 3,
+        "fills": "fills_float_tail_sell.jsonl",
+        "ids": [
+          "tail-sell"
+        ],
+        "improvement": "0.0000000000000006",
+        "name": "sell_float_tail_classify",
+        "quotes": "quotes.csv",
+        "row_status": "NUMERIC_AMBIGUITY"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.545125+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "sell_float_tail_classify",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "ambiguous_count": 1,
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 3,
+        "explicit_tolerance": "0",
+        "fill_count": 1,
+        "max_roundoff": "0.000000000001",
+        "numeric_policy": "classify",
+        "quote_authenticity_verified": false,
+        "quote_count": 2,
+        "results": [
+          {
+            "exact_improvement": "0.0000000000000006",
+            "fill_id": "tail-sell",
+            "price": "2.3900000000000006",
+            "quote_id": "q1",
+            "reference": "2.39",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "sell",
+            "status": "NUMERIC_AMBIGUITY",
+            "tolerance": "0"
+          }
+        ],
+        "roundoff_ulps": 4,
+        "scope": "supplied-records/no-price-improvement",
+        "sources": {
+          "fills": {
+            "bytes": 81,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_classify/fills.jsonl",
+            "sha256": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d"
+          },
+          "quotes": {
+            "bytes": 45,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_classify/quotes.csv",
+            "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+          }
+        },
+        "status": "NOT_YET_ACCEPTED",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1",
+        "violation_count": 0
+      },
+      "returncode": 3,
+      "started_at_utc": "2026-12-21T05:06:41.506007+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"ambiguous_count\": 1, \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 3, \"explicit_tolerance\": \"0\", \"fill_count\": 1, \"max_roundoff\": \"0.000000000001\", \"numeric_policy\": \"classify\", \"quote_authenticity_verified\": false, \"quote_count\": 2, \"results\": [{\"exact_improvement\": \"0.0000000000000006\", \"fill_id\": \"tail-sell\", \"price\": \"2.3900000000000006\", \"quote_id\": \"q1\", \"reference\": \"2.39\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"sell\", \"status\": \"NUMERIC_AMBIGUITY\", \"tolerance\": \"0\"}], \"roundoff_ulps\": 4, \"scope\": \"supplied-records/no-price-improvement\", \"sources\": {\"fills\": {\"bytes\": 81, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_classify/fills.jsonl\", \"sha256\": \"ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d\"}, \"quotes\": {\"bytes\": 45, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_classify/quotes.csv\", \"sha256\": \"11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560\"}}, \"status\": \"NOT_YET_ACCEPTED\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\", \"violation_count\": 0}\n",
+      "stdout_bytes": 1191,
+      "stdout_sha256": "b59b511ab65a42eed30b6d17caf82e0179e1a55316e62b9a2fcd31a722730a08",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 0,
+            "expected": 0
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        },
+        {
+          "check": "all_expected_fills_reported_once",
+          "detail": {
+            "actual": [
+              "tail-sell"
+            ],
+            "expected": [
+              "tail-sell"
+            ]
+          },
+          "met": true
+        },
+        {
+          "check": "row_0_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_0_status_string",
+          "met": true
+        },
+        {
+          "check": "row_0_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_0_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_0_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "row_classification_0",
+          "detail": {
+            "actual": "ROUNDOFF_ALLOWED",
+            "expected": "ROUNDOFF_ALLOWED"
+          },
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_0",
+          "met": true
+        },
+        {
+          "check": "exact_improvement_preserved_0",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_0",
+          "met": true
+        },
+        {
+          "check": "roundoff_candidate_stays_under_absolute_cap_0",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_explicit_float64/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_explicit_float64/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_explicit_float64/fills.jsonl",
+        "--json",
+        "--numeric-policy",
+        "float64"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_explicit_float64/cwd",
+      "duration_seconds": 0.035801,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "args": [
+          "--numeric-policy",
+          "float64"
+        ],
+        "bounded_roundoff": true,
+        "exit": 0,
+        "fills": "fills_float_tail_sell.jsonl",
+        "ids": [
+          "tail-sell"
+        ],
+        "improvement": "0.0000000000000006",
+        "name": "sell_float_tail_explicit_float64",
+        "quotes": "quotes.csv",
+        "row_status": "ROUNDOFF_ALLOWED"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.581309+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "sell_float_tail_explicit_float64",
+      "output_truncated": false,
+      "report": {
+        "accepted": true,
+        "ambiguous_count": 0,
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 0,
+        "explicit_tolerance": "0",
+        "fill_count": 1,
+        "max_roundoff": "0.000000000001",
+        "numeric_policy": "float64",
+        "quote_authenticity_verified": false,
+        "quote_count": 2,
+        "results": [
+          {
+            "exact_improvement": "0.0000000000000006",
+            "fill_id": "tail-sell",
+            "price": "2.3900000000000006",
+            "quote_id": "q1",
+            "reference": "2.39",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "sell",
+            "status": "ROUNDOFF_ALLOWED",
+            "tolerance": "0"
+          }
+        ],
+        "roundoff_ulps": 4,
+        "scope": "supplied-records/no-price-improvement",
+        "sources": {
+          "fills": {
+            "bytes": 81,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_explicit_float64/fills.jsonl",
+            "sha256": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d"
+          },
+          "quotes": {
+            "bytes": 45,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_explicit_float64/quotes.csv",
+            "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+          }
+        },
+        "status": "CHECKED_SCOPED",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1",
+        "violation_count": 0
+      },
+      "returncode": 0,
+      "started_at_utc": "2026-12-21T05:06:41.545518+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": true, \"ambiguous_count\": 0, \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 0, \"explicit_tolerance\": \"0\", \"fill_count\": 1, \"max_roundoff\": \"0.000000000001\", \"numeric_policy\": \"float64\", \"quote_authenticity_verified\": false, \"quote_count\": 2, \"results\": [{\"exact_improvement\": \"0.0000000000000006\", \"fill_id\": \"tail-sell\", \"price\": \"2.3900000000000006\", \"quote_id\": \"q1\", \"reference\": \"2.39\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"sell\", \"status\": \"ROUNDOFF_ALLOWED\", \"tolerance\": \"0\"}], \"roundoff_ulps\": 4, \"scope\": \"supplied-records/no-price-improvement\", \"sources\": {\"fills\": {\"bytes\": 81, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_explicit_float64/fills.jsonl\", \"sha256\": \"ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d\"}, \"quotes\": {\"bytes\": 45, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_explicit_float64/quotes.csv\", \"sha256\": \"11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560\"}}, \"status\": \"CHECKED_SCOPED\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\", \"violation_count\": 0}\n",
+      "stdout_bytes": 1202,
+      "stdout_sha256": "4d221e705636e9b9ad613ef1870816f0943db0224078925c43f1f9d47d958d0d",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 1,
+            "expected": 1
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        },
+        {
+          "check": "all_expected_fills_reported_once",
+          "detail": {
+            "actual": [
+              "tail-sell"
+            ],
+            "expected": [
+              "tail-sell"
+            ]
+          },
+          "met": true
+        },
+        {
+          "check": "row_0_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_0_status_string",
+          "met": true
+        },
+        {
+          "check": "row_0_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_0_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_0_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_0",
+          "met": true
+        },
+        {
+          "check": "exact_improvement_preserved_0",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_0",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_strict/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_strict/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_strict/fills.jsonl",
+        "--json",
+        "--numeric-policy",
+        "strict"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_strict/cwd",
+      "duration_seconds": 0.038276,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "args": [
+          "--numeric-policy",
+          "strict"
+        ],
+        "exit": 1,
+        "fills": "fills_float_tail_sell.jsonl",
+        "ids": [
+          "tail-sell"
+        ],
+        "improvement": "0.0000000000000006",
+        "name": "sell_float_tail_strict",
+        "quotes": "quotes.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.619884+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "sell_float_tail_strict",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "ambiguous_count": 0,
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 1,
+        "explicit_tolerance": "0",
+        "fill_count": 1,
+        "max_roundoff": "0.000000000001",
+        "numeric_policy": "strict",
+        "quote_authenticity_verified": false,
+        "quote_count": 2,
+        "results": [
+          {
+            "exact_improvement": "0.0000000000000006",
+            "fill_id": "tail-sell",
+            "price": "2.3900000000000006",
+            "quote_id": "q1",
+            "reference": "2.39",
+            "roundoff_bound": "0",
+            "roundoff_reason": "strict_policy",
+            "side": "sell",
+            "status": "PRICE_IMPROVEMENT",
+            "tolerance": "0"
+          }
+        ],
+        "roundoff_ulps": 4,
+        "scope": "supplied-records/no-price-improvement",
+        "sources": {
+          "fills": {
+            "bytes": 81,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_strict/fills.jsonl",
+            "sha256": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d"
+          },
+          "quotes": {
+            "bytes": 45,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_strict/quotes.csv",
+            "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+          }
+        },
+        "status": "VIOLATIONS",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1",
+        "violation_count": 1
+      },
+      "returncode": 1,
+      "started_at_utc": "2026-12-21T05:06:41.581697+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"ambiguous_count\": 0, \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 1, \"explicit_tolerance\": \"0\", \"fill_count\": 1, \"max_roundoff\": \"0.000000000001\", \"numeric_policy\": \"strict\", \"quote_authenticity_verified\": false, \"quote_count\": 2, \"results\": [{\"exact_improvement\": \"0.0000000000000006\", \"fill_id\": \"tail-sell\", \"price\": \"2.3900000000000006\", \"quote_id\": \"q1\", \"reference\": \"2.39\", \"roundoff_bound\": \"0\", \"roundoff_reason\": \"strict_policy\", \"side\": \"sell\", \"status\": \"PRICE_IMPROVEMENT\", \"tolerance\": \"0\"}], \"roundoff_ulps\": 4, \"scope\": \"supplied-records/no-price-improvement\", \"sources\": {\"fills\": {\"bytes\": 81, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_strict/fills.jsonl\", \"sha256\": \"ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d\"}, \"quotes\": {\"bytes\": 45, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/sell_float_tail_strict/quotes.csv\", \"sha256\": \"11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560\"}}, \"status\": \"VIOLATIONS\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\", \"violation_count\": 1}\n",
+      "stdout_bytes": 1116,
+      "stdout_sha256": "d577c77cc51656fe4d9883e04c9fe114d5644f89a7d30bb0386a431fd1260041",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 1,
+            "expected": 1
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        },
+        {
+          "check": "all_expected_fills_reported_once",
+          "detail": {
+            "actual": [
+              "real-buy-improvement",
+              "real-sell-improvement"
+            ],
+            "expected": [
+              "real-buy-improvement",
+              "real-sell-improvement"
+            ]
+          },
+          "met": true
+        },
+        {
+          "check": "row_0_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_0_status_string",
+          "met": true
+        },
+        {
+          "check": "row_0_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_0_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_0_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_0",
+          "met": true
+        },
+        {
+          "check": "exact_improvement_preserved_0",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_0",
+          "met": true
+        },
+        {
+          "check": "row_1_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_1_status_string",
+          "met": true
+        },
+        {
+          "check": "row_1_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_1_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_1_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_1",
+          "met": true
+        },
+        {
+          "check": "exact_improvement_preserved_1",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_1",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/real_improvement_both_sides_rejected/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/real_improvement_both_sides_rejected/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/real_improvement_both_sides_rejected/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/real_improvement_both_sides_rejected/cwd",
+      "duration_seconds": 0.038841,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 1,
+        "fills": "fills_real_improvement.jsonl",
+        "ids": [
+          "real-buy-improvement",
+          "real-sell-improvement"
+        ],
+        "improvement": "0.01",
+        "name": "real_improvement_both_sides_rejected",
+        "quotes": "quotes.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.659214+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "7fbf779ca375545b704dc443ebebbea03e5e9df33266b839ce90ff8165339d12",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "7fbf779ca375545b704dc443ebebbea03e5e9df33266b839ce90ff8165339d12",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "real_improvement_both_sides_rejected",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "ambiguous_count": 0,
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 1,
+        "explicit_tolerance": "0",
+        "fill_count": 2,
+        "max_roundoff": "0.000000000001",
+        "numeric_policy": "classify",
+        "quote_authenticity_verified": false,
+        "quote_count": 2,
+        "results": [
+          {
+            "exact_improvement": "0.01",
+            "fill_id": "real-buy-improvement",
+            "price": "2.39",
+            "quote_id": "q1",
+            "reference": "2.4",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "buy",
+            "status": "PRICE_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "0.01",
+            "fill_id": "real-sell-improvement",
+            "price": "2.4",
+            "quote_id": "q1",
+            "reference": "2.39",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "sell",
+            "status": "PRICE_IMPROVEMENT",
+            "tolerance": "0"
+          }
+        ],
+        "roundoff_ulps": 4,
+        "scope": "supplied-records/no-price-improvement",
+        "sources": {
+          "fills": {
+            "bytes": 156,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/real_improvement_both_sides_rejected/fills.jsonl",
+            "sha256": "7fbf779ca375545b704dc443ebebbea03e5e9df33266b839ce90ff8165339d12"
+          },
+          "quotes": {
+            "bytes": 45,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/real_improvement_both_sides_rejected/quotes.csv",
+            "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+          }
+        },
+        "status": "VIOLATIONS",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1",
+        "violation_count": 2
+      },
+      "returncode": 1,
+      "started_at_utc": "2026-12-21T05:06:41.620384+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"ambiguous_count\": 0, \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 1, \"explicit_tolerance\": \"0\", \"fill_count\": 2, \"max_roundoff\": \"0.000000000001\", \"numeric_policy\": \"classify\", \"quote_authenticity_verified\": false, \"quote_count\": 2, \"results\": [{\"exact_improvement\": \"0.01\", \"fill_id\": \"real-buy-improvement\", \"price\": \"2.39\", \"quote_id\": \"q1\", \"reference\": \"2.4\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"buy\", \"status\": \"PRICE_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"0.01\", \"fill_id\": \"real-sell-improvement\", \"price\": \"2.4\", \"quote_id\": \"q1\", \"reference\": \"2.39\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"sell\", \"status\": \"PRICE_IMPROVEMENT\", \"tolerance\": \"0\"}], \"roundoff_ulps\": 4, \"scope\": \"supplied-records/no-price-improvement\", \"sources\": {\"fills\": {\"bytes\": 156, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/real_improvement_both_sides_rejected/fills.jsonl\", \"sha256\": \"7fbf779ca375545b704dc443ebebbea03e5e9df33266b839ce90ff8165339d12\"}, \"quotes\": {\"bytes\": 45, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/real_improvement_both_sides_rejected/quotes.csv\", \"sha256\": \"11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560\"}}, \"status\": \"VIOLATIONS\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\", \"violation_count\": 2}\n",
+      "stdout_bytes": 1500,
+      "stdout_sha256": "5df2870ad57ff831c6d89dc633b6b417fefffe9920f0ca4e7d68fce84e803129",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 0,
+            "expected": 0
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        },
+        {
+          "check": "all_expected_fills_reported_once",
+          "detail": {
+            "actual": [
+              "real-buy-improvement",
+              "real-sell-improvement"
+            ],
+            "expected": [
+              "real-buy-improvement",
+              "real-sell-improvement"
+            ]
+          },
+          "met": true
+        },
+        {
+          "check": "row_0_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_0_status_string",
+          "met": true
+        },
+        {
+          "check": "row_0_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_0_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_0_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_0",
+          "met": true
+        },
+        {
+          "check": "exact_improvement_preserved_0",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_0",
+          "met": true
+        },
+        {
+          "check": "row_1_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_1_status_string",
+          "met": true
+        },
+        {
+          "check": "row_1_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_1_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_1_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_1",
+          "met": true
+        },
+        {
+          "check": "exact_improvement_preserved_1",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_1",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/explicit_exact_tolerance_boundary/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/explicit_exact_tolerance_boundary/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/explicit_exact_tolerance_boundary/fills.jsonl",
+        "--json",
+        "--tolerance",
+        "0.01"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/explicit_exact_tolerance_boundary/cwd",
+      "duration_seconds": 0.037904,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "args": [
+          "--tolerance",
+          "0.01"
+        ],
+        "exit": 0,
+        "fills": "fills_real_improvement.jsonl",
+        "ids": [
+          "real-buy-improvement",
+          "real-sell-improvement"
+        ],
+        "improvement": "0.01",
+        "name": "explicit_exact_tolerance_boundary",
+        "quotes": "quotes.csv",
+        "tolerance": "0.01"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.697491+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "7fbf779ca375545b704dc443ebebbea03e5e9df33266b839ce90ff8165339d12",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "7fbf779ca375545b704dc443ebebbea03e5e9df33266b839ce90ff8165339d12",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "explicit_exact_tolerance_boundary",
+      "output_truncated": false,
+      "report": {
+        "accepted": true,
+        "ambiguous_count": 0,
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 0,
+        "explicit_tolerance": "0.01",
+        "fill_count": 2,
+        "max_roundoff": "0.000000000001",
+        "numeric_policy": "classify",
+        "quote_authenticity_verified": false,
+        "quote_count": 2,
+        "results": [
+          {
+            "exact_improvement": "0.01",
+            "fill_id": "real-buy-improvement",
+            "price": "2.39",
+            "quote_id": "q1",
+            "reference": "2.4",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "buy",
+            "status": "TOLERANCE_ALLOWED",
+            "tolerance": "0.01"
+          },
+          {
+            "exact_improvement": "0.01",
+            "fill_id": "real-sell-improvement",
+            "price": "2.4",
+            "quote_id": "q1",
+            "reference": "2.39",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "sell",
+            "status": "TOLERANCE_ALLOWED",
+            "tolerance": "0.01"
+          }
+        ],
+        "roundoff_ulps": 4,
+        "scope": "supplied-records/no-price-improvement",
+        "sources": {
+          "fills": {
+            "bytes": 156,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/explicit_exact_tolerance_boundary/fills.jsonl",
+            "sha256": "7fbf779ca375545b704dc443ebebbea03e5e9df33266b839ce90ff8165339d12"
+          },
+          "quotes": {
+            "bytes": 45,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/explicit_exact_tolerance_boundary/quotes.csv",
+            "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+          }
+        },
+        "status": "CHECKED_SCOPED",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1",
+        "violation_count": 0
+      },
+      "returncode": 0,
+      "started_at_utc": "2026-12-21T05:06:41.659599+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": true, \"ambiguous_count\": 0, \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 0, \"explicit_tolerance\": \"0.01\", \"fill_count\": 2, \"max_roundoff\": \"0.000000000001\", \"numeric_policy\": \"classify\", \"quote_authenticity_verified\": false, \"quote_count\": 2, \"results\": [{\"exact_improvement\": \"0.01\", \"fill_id\": \"real-buy-improvement\", \"price\": \"2.39\", \"quote_id\": \"q1\", \"reference\": \"2.4\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"buy\", \"status\": \"TOLERANCE_ALLOWED\", \"tolerance\": \"0.01\"}, {\"exact_improvement\": \"0.01\", \"fill_id\": \"real-sell-improvement\", \"price\": \"2.4\", \"quote_id\": \"q1\", \"reference\": \"2.39\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"sell\", \"status\": \"TOLERANCE_ALLOWED\", \"tolerance\": \"0.01\"}], \"roundoff_ulps\": 4, \"scope\": \"supplied-records/no-price-improvement\", \"sources\": {\"fills\": {\"bytes\": 156, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/explicit_exact_tolerance_boundary/fills.jsonl\", \"sha256\": \"7fbf779ca375545b704dc443ebebbea03e5e9df33266b839ce90ff8165339d12\"}, \"quotes\": {\"bytes\": 45, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/explicit_exact_tolerance_boundary/quotes.csv\", \"sha256\": \"11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560\"}}, \"status\": \"CHECKED_SCOPED\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\", \"violation_count\": 0}\n",
+      "stdout_bytes": 1506,
+      "stdout_sha256": "938a60f7030b12c91f07f2e0027581a687942437c36a9f81a99f2a32ff51c491",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 0,
+            "expected": 0
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        },
+        {
+          "check": "all_expected_fills_reported_once",
+          "detail": {
+            "actual": [
+              "buy-at-ask",
+              "sell-at-bid",
+              "buy-worse",
+              "sell-worse"
+            ],
+            "expected": [
+              "buy-at-ask",
+              "sell-at-bid",
+              "buy-worse",
+              "sell-worse"
+            ]
+          },
+          "met": true
+        },
+        {
+          "check": "row_0_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_0_status_string",
+          "met": true
+        },
+        {
+          "check": "row_0_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_0_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_0_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_0",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_0",
+          "met": true
+        },
+        {
+          "check": "row_1_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_1_status_string",
+          "met": true
+        },
+        {
+          "check": "row_1_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_1_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_1_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_1",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_1",
+          "met": true
+        },
+        {
+          "check": "row_2_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_2_status_string",
+          "met": true
+        },
+        {
+          "check": "row_2_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_2_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_2_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_2",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_2",
+          "met": true
+        },
+        {
+          "check": "row_3_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_3_status_string",
+          "met": true
+        },
+        {
+          "check": "row_3_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_3_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_3_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_3",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_3",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/utf8_bom_csv_accepted/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/utf8_bom_csv_accepted/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/utf8_bom_csv_accepted/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/utf8_bom_csv_accepted/cwd",
+      "duration_seconds": 0.038092,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 0,
+        "fills": "fills_exact.jsonl",
+        "ids": [
+          "buy-at-ask",
+          "sell-at-bid",
+          "buy-worse",
+          "sell-worse"
+        ],
+        "name": "utf8_bom_csv_accepted",
+        "quotes": "quotes_bom.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.736175+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "2eb8dc590f16739b88704c862a4e06371687565d14150c54dc1ac4dc04aedb8b"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "2eb8dc590f16739b88704c862a4e06371687565d14150c54dc1ac4dc04aedb8b"
+      },
+      "name": "utf8_bom_csv_accepted",
+      "output_truncated": false,
+      "report": {
+        "accepted": true,
+        "ambiguous_count": 0,
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 0,
+        "explicit_tolerance": "0",
+        "fill_count": 4,
+        "max_roundoff": "0.000000000001",
+        "numeric_policy": "classify",
+        "quote_authenticity_verified": false,
+        "quote_count": 2,
+        "results": [
+          {
+            "exact_improvement": "0",
+            "fill_id": "buy-at-ask",
+            "price": "2.4",
+            "quote_id": "q1",
+            "reference": "2.4",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "buy",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "0",
+            "fill_id": "sell-at-bid",
+            "price": "2.39",
+            "quote_id": "q1",
+            "reference": "2.39",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "sell",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "-0.01",
+            "fill_id": "buy-worse",
+            "price": "10.06",
+            "quote_id": "q2",
+            "reference": "10.05",
+            "roundoff_bound": "0.00000000000000710542735760100185871124267578125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "buy",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "-0.01",
+            "fill_id": "sell-worse",
+            "price": "9.99",
+            "quote_id": "q2",
+            "reference": "10",
+            "roundoff_bound": "0.00000000000000710542735760100185871124267578125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "sell",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          }
+        ],
+        "roundoff_ulps": 4,
+        "scope": "supplied-records/no-price-improvement",
+        "sources": {
+          "fills": {
+            "bytes": 271,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/utf8_bom_csv_accepted/fills.jsonl",
+            "sha256": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c"
+          },
+          "quotes": {
+            "bytes": 48,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/utf8_bom_csv_accepted/quotes.csv",
+            "sha256": "2eb8dc590f16739b88704c862a4e06371687565d14150c54dc1ac4dc04aedb8b"
+          }
+        },
+        "status": "CHECKED_SCOPED",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1",
+        "violation_count": 0
+      },
+      "returncode": 0,
+      "started_at_utc": "2026-12-21T05:06:41.698143+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": true, \"ambiguous_count\": 0, \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 0, \"explicit_tolerance\": \"0\", \"fill_count\": 4, \"max_roundoff\": \"0.000000000001\", \"numeric_policy\": \"classify\", \"quote_authenticity_verified\": false, \"quote_count\": 2, \"results\": [{\"exact_improvement\": \"0\", \"fill_id\": \"buy-at-ask\", \"price\": \"2.4\", \"quote_id\": \"q1\", \"reference\": \"2.4\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"buy\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"0\", \"fill_id\": \"sell-at-bid\", \"price\": \"2.39\", \"quote_id\": \"q1\", \"reference\": \"2.39\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"sell\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"-0.01\", \"fill_id\": \"buy-worse\", \"price\": \"10.06\", \"quote_id\": \"q2\", \"reference\": \"10.05\", \"roundoff_bound\": \"0.00000000000000710542735760100185871124267578125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"buy\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"-0.01\", \"fill_id\": \"sell-worse\", \"price\": \"9.99\", \"quote_id\": \"q2\", \"reference\": \"10\", \"roundoff_bound\": \"0.00000000000000710542735760100185871124267578125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"sell\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}], \"roundoff_ulps\": 4, \"scope\": \"supplied-records/no-price-improvement\", \"sources\": {\"fills\": {\"bytes\": 271, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/utf8_bom_csv_accepted/fills.jsonl\", \"sha256\": \"ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c\"}, \"quotes\": {\"bytes\": 48, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/utf8_bom_csv_accepted/quotes.csv\", \"sha256\": \"2eb8dc590f16739b88704c862a4e06371687565d14150c54dc1ac4dc04aedb8b\"}}, \"status\": \"CHECKED_SCOPED\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\", \"violation_count\": 0}\n",
+      "stdout_bytes": 2029,
+      "stdout_sha256": "936899dd45baa5575620a12e0524aa514d50ca38059263fe89d60b833b4cb016",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 0,
+            "expected": 0
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        },
+        {
+          "check": "all_expected_fills_reported_once",
+          "detail": {
+            "actual": [
+              "buy-at-ask",
+              "sell-at-bid",
+              "buy-worse",
+              "sell-worse"
+            ],
+            "expected": [
+              "buy-at-ask",
+              "sell-at-bid",
+              "buy-worse",
+              "sell-worse"
+            ]
+          },
+          "met": true
+        },
+        {
+          "check": "row_0_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_0_status_string",
+          "met": true
+        },
+        {
+          "check": "row_0_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_0_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_0_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_0",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_0",
+          "met": true
+        },
+        {
+          "check": "row_1_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_1_status_string",
+          "met": true
+        },
+        {
+          "check": "row_1_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_1_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_1_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_1",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_1",
+          "met": true
+        },
+        {
+          "check": "row_2_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_2_status_string",
+          "met": true
+        },
+        {
+          "check": "row_2_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_2_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_2_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_2",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_2",
+          "met": true
+        },
+        {
+          "check": "row_3_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_3_status_string",
+          "met": true
+        },
+        {
+          "check": "row_3_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_3_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_3_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_3",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_3",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/normalized_reordered_csv_header/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/normalized_reordered_csv_header/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/normalized_reordered_csv_header/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/normalized_reordered_csv_header/cwd",
+      "duration_seconds": 0.036481,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 0,
+        "fills": "fills_exact.jsonl",
+        "ids": [
+          "buy-at-ask",
+          "sell-at-bid",
+          "buy-worse",
+          "sell-worse"
+        ],
+        "name": "normalized_reordered_csv_header",
+        "quotes": "quotes_reordered.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.773150+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "e831dd6f72a05778586a5309fca0b6c6e28cdf1918b82a25395f082c92ccb339"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "e831dd6f72a05778586a5309fca0b6c6e28cdf1918b82a25395f082c92ccb339"
+      },
+      "name": "normalized_reordered_csv_header",
+      "output_truncated": false,
+      "report": {
+        "accepted": true,
+        "ambiguous_count": 0,
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 0,
+        "explicit_tolerance": "0",
+        "fill_count": 4,
+        "max_roundoff": "0.000000000001",
+        "numeric_policy": "classify",
+        "quote_authenticity_verified": false,
+        "quote_count": 2,
+        "results": [
+          {
+            "exact_improvement": "0",
+            "fill_id": "buy-at-ask",
+            "price": "2.4",
+            "quote_id": "q1",
+            "reference": "2.4",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "buy",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "0",
+            "fill_id": "sell-at-bid",
+            "price": "2.39",
+            "quote_id": "q1",
+            "reference": "2.39",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "sell",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "-0.01",
+            "fill_id": "buy-worse",
+            "price": "10.06",
+            "quote_id": "q2",
+            "reference": "10.05",
+            "roundoff_bound": "0.00000000000000710542735760100185871124267578125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "buy",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "-0.01",
+            "fill_id": "sell-worse",
+            "price": "9.99",
+            "quote_id": "q2",
+            "reference": "10",
+            "roundoff_bound": "0.00000000000000710542735760100185871124267578125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "sell",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          }
+        ],
+        "roundoff_ulps": 4,
+        "scope": "supplied-records/no-price-improvement",
+        "sources": {
+          "fills": {
+            "bytes": 271,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/normalized_reordered_csv_header/fills.jsonl",
+            "sha256": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c"
+          },
+          "quotes": {
+            "bytes": 49,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/normalized_reordered_csv_header/quotes.csv",
+            "sha256": "e831dd6f72a05778586a5309fca0b6c6e28cdf1918b82a25395f082c92ccb339"
+          }
+        },
+        "status": "CHECKED_SCOPED",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1",
+        "violation_count": 0
+      },
+      "returncode": 0,
+      "started_at_utc": "2026-12-21T05:06:41.736677+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": true, \"ambiguous_count\": 0, \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 0, \"explicit_tolerance\": \"0\", \"fill_count\": 4, \"max_roundoff\": \"0.000000000001\", \"numeric_policy\": \"classify\", \"quote_authenticity_verified\": false, \"quote_count\": 2, \"results\": [{\"exact_improvement\": \"0\", \"fill_id\": \"buy-at-ask\", \"price\": \"2.4\", \"quote_id\": \"q1\", \"reference\": \"2.4\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"buy\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"0\", \"fill_id\": \"sell-at-bid\", \"price\": \"2.39\", \"quote_id\": \"q1\", \"reference\": \"2.39\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"sell\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"-0.01\", \"fill_id\": \"buy-worse\", \"price\": \"10.06\", \"quote_id\": \"q2\", \"reference\": \"10.05\", \"roundoff_bound\": \"0.00000000000000710542735760100185871124267578125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"buy\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"-0.01\", \"fill_id\": \"sell-worse\", \"price\": \"9.99\", \"quote_id\": \"q2\", \"reference\": \"10\", \"roundoff_bound\": \"0.00000000000000710542735760100185871124267578125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"sell\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}], \"roundoff_ulps\": 4, \"scope\": \"supplied-records/no-price-improvement\", \"sources\": {\"fills\": {\"bytes\": 271, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/normalized_reordered_csv_header/fills.jsonl\", \"sha256\": \"ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c\"}, \"quotes\": {\"bytes\": 49, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/normalized_reordered_csv_header/quotes.csv\", \"sha256\": \"e831dd6f72a05778586a5309fca0b6c6e28cdf1918b82a25395f082c92ccb339\"}}, \"status\": \"CHECKED_SCOPED\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\", \"violation_count\": 0}\n",
+      "stdout_bytes": 2049,
+      "stdout_sha256": "d60255a7249bc16b6157b52def3ba62440a9d8328a7e64d3a60f31cc0cb1728d",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 2,
+            "expected": 2
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/normalized_header_collision_rejected/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/normalized_header_collision_rejected/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/normalized_header_collision_rejected/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/normalized_header_collision_rejected/cwd",
+      "duration_seconds": 0.041362,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 2,
+        "fills": "fills_exact.jsonl",
+        "name": "normalized_header_collision_rejected",
+        "quotes": "quotes_duplicate_header.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.814917+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "8a859e900a59868a2ea27478a98fc2c75a854b6e346d69ec66c09ee0d6c1ccdc"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "8a859e900a59868a2ea27478a98fc2c75a854b6e346d69ec66c09ee0d6c1ccdc"
+      },
+      "name": "normalized_header_collision_rejected",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "error": "duplicate CSV header after normalization",
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 2,
+        "quote_authenticity_verified": false,
+        "results": [],
+        "status": "INPUT_ERROR",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1"
+      },
+      "returncode": 2,
+      "started_at_utc": "2026-12-21T05:06:41.773572+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"error\": \"duplicate CSV header after normalization\", \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 2, \"quote_authenticity_verified\": false, \"results\": [], \"status\": \"INPUT_ERROR\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\"}\n",
+      "stdout_bytes": 302,
+      "stdout_sha256": "53d1f6b14cd3f2654a3f669d171c0d513cb1a20b4ecd8bbc10499aece81a0635",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 2,
+            "expected": 2
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_root_json_key_rejected/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_root_json_key_rejected/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_root_json_key_rejected/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_root_json_key_rejected/cwd",
+      "duration_seconds": 0.037652,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 2,
+        "fills": "fills_duplicate_root.jsonl",
+        "name": "duplicate_root_json_key_rejected",
+        "quotes": "quotes.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.853153+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "591284ede507f90bb1470afd04f08452a85cdaa2ce76814ff2e87e6586577a42",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "591284ede507f90bb1470afd04f08452a85cdaa2ce76814ff2e87e6586577a42",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "duplicate_root_json_key_rejected",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "error": "fill line 1: duplicate JSON field: 'price'",
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 2,
+        "quote_authenticity_verified": false,
+        "results": [],
+        "status": "INPUT_ERROR",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1"
+      },
+      "returncode": 2,
+      "started_at_utc": "2026-12-21T05:06:41.815509+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"error\": \"fill line 1: duplicate JSON field: 'price'\", \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 2, \"quote_authenticity_verified\": false, \"results\": [], \"status\": \"INPUT_ERROR\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\"}\n",
+      "stdout_bytes": 304,
+      "stdout_sha256": "dbbea971422e0d75525d22bcc954aae6c3b497f2a17c79014d585e6478253964",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 2,
+            "expected": 2
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_nested_json_key_rejected/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_nested_json_key_rejected/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_nested_json_key_rejected/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_nested_json_key_rejected/cwd",
+      "duration_seconds": 0.047858,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 2,
+        "fills": "fills_duplicate_nested.jsonl",
+        "name": "duplicate_nested_json_key_rejected",
+        "quotes": "quotes.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.901435+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "2e802c5687d4adb15cd9227c7adeae2df72ce540d5bffec3525510138afc2ed1",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "2e802c5687d4adb15cd9227c7adeae2df72ce540d5bffec3525510138afc2ed1",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "duplicate_nested_json_key_rejected",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "error": "fill line 1: duplicate JSON field: 'source'",
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 2,
+        "quote_authenticity_verified": false,
+        "results": [],
+        "status": "INPUT_ERROR",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1"
+      },
+      "returncode": 2,
+      "started_at_utc": "2026-12-21T05:06:41.853647+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"error\": \"fill line 1: duplicate JSON field: 'source'\", \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 2, \"quote_authenticity_verified\": false, \"results\": [], \"status\": \"INPUT_ERROR\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\"}\n",
+      "stdout_bytes": 305,
+      "stdout_sha256": "f541c777bb2b76abd9358fd6a1da4a8cb226651fa7be30336012c0d129fbed52",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 2,
+            "expected": 2
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_escaped_json_key_rejected/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_escaped_json_key_rejected/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_escaped_json_key_rejected/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_escaped_json_key_rejected/cwd",
+      "duration_seconds": 0.040129,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 2,
+        "fills": "fills_duplicate_escaped.jsonl",
+        "name": "duplicate_escaped_json_key_rejected",
+        "quotes": "quotes.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.941947+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "0199b88ceb6f33e7842327b6f516d580f8cc5f44b6471cff90d889d0bb906f63",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "0199b88ceb6f33e7842327b6f516d580f8cc5f44b6471cff90d889d0bb906f63",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "duplicate_escaped_json_key_rejected",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "error": "fill line 1: duplicate JSON field: 'price'",
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 2,
+        "quote_authenticity_verified": false,
+        "results": [],
+        "status": "INPUT_ERROR",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1"
+      },
+      "returncode": 2,
+      "started_at_utc": "2026-12-21T05:06:41.901829+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"error\": \"fill line 1: duplicate JSON field: 'price'\", \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 2, \"quote_authenticity_verified\": false, \"results\": [], \"status\": \"INPUT_ERROR\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\"}\n",
+      "stdout_bytes": 304,
+      "stdout_sha256": "dbbea971422e0d75525d22bcc954aae6c3b497f2a17c79014d585e6478253964",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 2,
+            "expected": 2
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_nested_escaped_json_key_rejected/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_nested_escaped_json_key_rejected/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_nested_escaped_json_key_rejected/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/duplicate_nested_escaped_json_key_rejected/cwd",
+      "duration_seconds": 0.04543,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 2,
+        "fills": "fills_duplicate_nested_escaped.jsonl",
+        "name": "duplicate_nested_escaped_json_key_rejected",
+        "quotes": "quotes.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:41.987773+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "48fd872a96f90db516e1a9413a8ab157b709016fa8a947602d7a5daaf43bccb2",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "48fd872a96f90db516e1a9413a8ab157b709016fa8a947602d7a5daaf43bccb2",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "duplicate_nested_escaped_json_key_rejected",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "error": "fill line 1: duplicate JSON field: 'source'",
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 2,
+        "quote_authenticity_verified": false,
+        "results": [],
+        "status": "INPUT_ERROR",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1"
+      },
+      "returncode": 2,
+      "started_at_utc": "2026-12-21T05:06:41.942353+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"error\": \"fill line 1: duplicate JSON field: 'source'\", \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 2, \"quote_authenticity_verified\": false, \"results\": [], \"status\": \"INPUT_ERROR\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\"}\n",
+      "stdout_bytes": 305,
+      "stdout_sha256": "f541c777bb2b76abd9358fd6a1da4a8cb226651fa7be30336012c0d129fbed52",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 2,
+            "expected": 2
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/late_invalid_record_rejects_whole_input/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/late_invalid_record_rejects_whole_input/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/late_invalid_record_rejects_whole_input/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/late_invalid_record_rejects_whole_input/cwd",
+      "duration_seconds": 0.045347,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 2,
+        "fills": "fills_late_invalid.jsonl",
+        "name": "late_invalid_record_rejects_whole_input",
+        "quotes": "quotes.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:42.034029+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "6dedcf28589bfa47e0dfcf034cc749cc1c07b90bc4d96ffd9423ced5a65b218f",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "6dedcf28589bfa47e0dfcf034cc749cc1c07b90bc4d96ffd9423ced5a65b218f",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "late_invalid_record_rejects_whole_input",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "error": "fill line 2: malformed JSON: Expecting value: line 1 column 64 (char 63)",
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 2,
+        "quote_authenticity_verified": false,
+        "results": [],
+        "status": "INPUT_ERROR",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1"
+      },
+      "returncode": 2,
+      "started_at_utc": "2026-12-21T05:06:41.988688+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"error\": \"fill line 2: malformed JSON: Expecting value: line 1 column 64 (char 63)\", \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 2, \"quote_authenticity_verified\": false, \"results\": [], \"status\": \"INPUT_ERROR\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\"}\n",
+      "stdout_bytes": 334,
+      "stdout_sha256": "490a195fd058c4399d9ed37b13164f252bacaa4e3b6cdda6a303ffaa82001c73",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 2,
+            "expected": 2
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/empty_fills_do_not_pass/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/empty_fills_do_not_pass/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/empty_fills_do_not_pass/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/empty_fills_do_not_pass/cwd",
+      "duration_seconds": 0.044683,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 2,
+        "fills": "fills_empty.jsonl",
+        "name": "empty_fills_do_not_pass",
+        "quotes": "quotes.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:42.079316+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "empty_fills_do_not_pass",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "error": "fill file has no records",
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 2,
+        "quote_authenticity_verified": false,
+        "results": [],
+        "status": "INPUT_ERROR",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1"
+      },
+      "returncode": 2,
+      "started_at_utc": "2026-12-21T05:06:42.034645+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"error\": \"fill file has no records\", \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 2, \"quote_authenticity_verified\": false, \"results\": [], \"status\": \"INPUT_ERROR\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\"}\n",
+      "stdout_bytes": 286,
+      "stdout_sha256": "e7fef44f8bc6dda4a8e1b97d7ff053e72b9174d001fc9a041ff32e9daa4bfa0d",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 2,
+            "expected": 2
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/blank_fills_do_not_pass/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/blank_fills_do_not_pass/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/blank_fills_do_not_pass/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/blank_fills_do_not_pass/cwd",
+      "duration_seconds": 0.041207,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 2,
+        "fills": "fills_blank.jsonl",
+        "name": "blank_fills_do_not_pass",
+        "quotes": "quotes.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:42.121196+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "499874d2d7401738884f105a329bd7f7a1919826deeff536eedfc90db95d3b35",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "499874d2d7401738884f105a329bd7f7a1919826deeff536eedfc90db95d3b35",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "blank_fills_do_not_pass",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "error": "blank JSONL record at line 1",
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 2,
+        "quote_authenticity_verified": false,
+        "results": [],
+        "status": "INPUT_ERROR",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1"
+      },
+      "returncode": 2,
+      "started_at_utc": "2026-12-21T05:06:42.079999+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"error\": \"blank JSONL record at line 1\", \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 2, \"quote_authenticity_verified\": false, \"results\": [], \"status\": \"INPUT_ERROR\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\"}\n",
+      "stdout_bytes": 290,
+      "stdout_sha256": "0790544bf8af5436e0c685f6cd13ab8af9ac59cf392d477f4feef92be7a47660",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 2,
+            "expected": 2
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/empty_quotes_do_not_pass/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/empty_quotes_do_not_pass/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/empty_quotes_do_not_pass/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/empty_quotes_do_not_pass/cwd",
+      "duration_seconds": 0.033266,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 2,
+        "fills": "fills_exact.jsonl",
+        "name": "empty_quotes_do_not_pass",
+        "quotes": "quotes_empty.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:42.154785+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "name": "empty_quotes_do_not_pass",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "error": "quote file is empty",
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 2,
+        "quote_authenticity_verified": false,
+        "results": [],
+        "status": "INPUT_ERROR",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1"
+      },
+      "returncode": 2,
+      "started_at_utc": "2026-12-21T05:06:42.121530+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"error\": \"quote file is empty\", \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 2, \"quote_authenticity_verified\": false, \"results\": [], \"status\": \"INPUT_ERROR\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\"}\n",
+      "stdout_bytes": 281,
+      "stdout_sha256": "db7ea2ec9baaab471bb49ec2d2c984530e05c4ee21a88f96398e759fe3ad234d",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {},
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 2,
+            "expected": 2
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/header_only_quotes_do_not_pass/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/header_only_quotes_do_not_pass/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/header_only_quotes_do_not_pass/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/header_only_quotes_do_not_pass/cwd",
+      "duration_seconds": 0.047544,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 2,
+        "fills": "fills_exact.jsonl",
+        "name": "header_only_quotes_do_not_pass",
+        "quotes": "quotes_header_only.csv"
+      },
+      "finished_at_utc": "2026-12-21T05:06:42.202674+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "1dc6fbe9887e62e780f8513153d1d73e3dd4d86d235327590454427291589682"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "1dc6fbe9887e62e780f8513153d1d73e3dd4d86d235327590454427291589682"
+      },
+      "name": "header_only_quotes_do_not_pass",
+      "output_truncated": false,
+      "report": {
+        "accepted": false,
+        "error": "quote file has no records",
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 2,
+        "quote_authenticity_verified": false,
+        "results": [],
+        "status": "INPUT_ERROR",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1"
+      },
+      "returncode": 2,
+      "started_at_utc": "2026-12-21T05:06:42.155146+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": false, \"error\": \"quote file has no records\", \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 2, \"quote_authenticity_verified\": false, \"results\": [], \"status\": \"INPUT_ERROR\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\"}\n",
+      "stdout_bytes": 287,
+      "stdout_sha256": "0139d5427a2367daeb72e559ce0464f9b87eaedda0db0ae051b70ad0ae2cafac",
+      "timed_out": false,
+      "timeout_seconds": 10
+    },
+    {
+      "auxiliary_fixture_sha256": {
+        "cwd/json.py": "3b109c47961dff99253dd65f68f43c6f15b538235e4ca240eb5979556fe9f317",
+        "json.py": "3b109c47961dff99253dd65f68f43c6f15b538235e4ca240eb5979556fe9f317"
+      },
+      "checks": [
+        {
+          "check": "source_and_input_files_unchanged",
+          "met": true
+        },
+        {
+          "check": "child_started",
+          "met": true
+        },
+        {
+          "check": "within_timeout",
+          "met": true
+        },
+        {
+          "check": "complete_output_captured",
+          "met": true
+        },
+        {
+          "check": "expected_process_exit",
+          "detail": {
+            "actual": 0,
+            "expected": 0
+          },
+          "met": true
+        },
+        {
+          "check": "structured_json_report",
+          "met": true
+        },
+        {
+          "check": "reported_exit_matches_actual_exit",
+          "met": true
+        },
+        {
+          "check": "status_is_explicit",
+          "met": true
+        },
+        {
+          "check": "acceptance_matches_expected_scope",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_real_execution",
+          "met": true
+        },
+        {
+          "check": "does_not_claim_complete_trace",
+          "met": true
+        },
+        {
+          "check": "results_are_explicit_list",
+          "met": true
+        },
+        {
+          "check": "all_expected_fills_reported_once",
+          "detail": {
+            "actual": [
+              "buy-at-ask",
+              "sell-at-bid",
+              "buy-worse",
+              "sell-worse"
+            ],
+            "expected": [
+              "buy-at-ask",
+              "sell-at-bid",
+              "buy-worse",
+              "sell-worse"
+            ]
+          },
+          "met": true
+        },
+        {
+          "check": "row_0_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_0_status_string",
+          "met": true
+        },
+        {
+          "check": "row_0_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_0_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_0_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_0",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_0",
+          "met": true
+        },
+        {
+          "check": "row_1_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_1_status_string",
+          "met": true
+        },
+        {
+          "check": "row_1_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_1_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_1_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_1",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_1",
+          "met": true
+        },
+        {
+          "check": "row_2_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_2_status_string",
+          "met": true
+        },
+        {
+          "check": "row_2_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_2_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_2_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_2",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_2",
+          "met": true
+        },
+        {
+          "check": "row_3_fill_id_string",
+          "met": true
+        },
+        {
+          "check": "row_3_status_string",
+          "met": true
+        },
+        {
+          "check": "row_3_exact_improvement_string",
+          "met": true
+        },
+        {
+          "check": "row_3_roundoff_bound_string",
+          "met": true
+        },
+        {
+          "check": "row_3_tolerance_string",
+          "met": true
+        },
+        {
+          "check": "exact_numeric_diagnostics_3",
+          "met": true
+        },
+        {
+          "check": "explicit_tolerance_preserved_3",
+          "met": true
+        },
+        {
+          "check": "shadow_import_marker_absent",
+          "met": true
+        }
+      ],
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-I",
+        "-B",
+        "/tmp/fill-gate-smoke-sv5ekmp6/isolated_startup_ignores_shadow_json/fill_gate.py",
+        "/tmp/fill-gate-smoke-sv5ekmp6/isolated_startup_ignores_shadow_json/quotes.csv",
+        "/tmp/fill-gate-smoke-sv5ekmp6/isolated_startup_ignores_shadow_json/fills.jsonl",
+        "--json"
+      ],
+      "cwd": "/tmp/fill-gate-smoke-sv5ekmp6/isolated_startup_ignores_shadow_json/cwd",
+      "duration_seconds": 0.037118,
+      "environment": {
+        "LANG": "C",
+        "LC_ALL": "C",
+        "PATH": "/bin:/usr/bin"
+      },
+      "expectations_met": true,
+      "expected": {
+        "exit": 0,
+        "fills": "fills_exact.jsonl",
+        "ids": [
+          "buy-at-ask",
+          "sell-at-bid",
+          "buy-worse",
+          "sell-worse"
+        ],
+        "name": "isolated_startup_ignores_shadow_json",
+        "quotes": "quotes.csv",
+        "shadow": true
+      },
+      "finished_at_utc": "2026-12-21T05:06:42.240555+00:00",
+      "input_sha256_after": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "input_sha256_before": {
+        "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+        "fills.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+        "quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+      },
+      "name": "isolated_startup_ignores_shadow_json",
+      "output_truncated": false,
+      "report": {
+        "accepted": true,
+        "ambiguous_count": 0,
+        "execution_acceptance": "NOT YET ACCEPTED",
+        "execution_verified": false,
+        "exit_code": 0,
+        "explicit_tolerance": "0",
+        "fill_count": 4,
+        "max_roundoff": "0.000000000001",
+        "numeric_policy": "classify",
+        "quote_authenticity_verified": false,
+        "quote_count": 2,
+        "results": [
+          {
+            "exact_improvement": "0",
+            "fill_id": "buy-at-ask",
+            "price": "2.4",
+            "quote_id": "q1",
+            "reference": "2.4",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "buy",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "0",
+            "fill_id": "sell-at-bid",
+            "price": "2.39",
+            "quote_id": "q1",
+            "reference": "2.39",
+            "roundoff_bound": "0.0000000000000017763568394002504646778106689453125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "sell",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "-0.01",
+            "fill_id": "buy-worse",
+            "price": "10.06",
+            "quote_id": "q2",
+            "reference": "10.05",
+            "roundoff_bound": "0.00000000000000710542735760100185871124267578125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "buy",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          },
+          {
+            "exact_improvement": "-0.01",
+            "fill_id": "sell-worse",
+            "price": "9.99",
+            "quote_id": "q2",
+            "reference": "10",
+            "roundoff_bound": "0.00000000000000710542735760100185871124267578125",
+            "roundoff_reason": "bounded_binary64_heuristic",
+            "side": "sell",
+            "status": "NO_IMPROVEMENT",
+            "tolerance": "0"
+          }
+        ],
+        "roundoff_ulps": 4,
+        "scope": "supplied-records/no-price-improvement",
+        "sources": {
+          "fills": {
+            "bytes": 271,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/isolated_startup_ignores_shadow_json/fills.jsonl",
+            "sha256": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c"
+          },
+          "quotes": {
+            "bytes": 45,
+            "path": "/tmp/fill-gate-smoke-sv5ekmp6/isolated_startup_ignores_shadow_json/quotes.csv",
+            "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+          }
+        },
+        "status": "CHECKED_SCOPED",
+        "trace_complete": false,
+        "version": "fill-gate-standalone-1",
+        "violation_count": 0
+      },
+      "returncode": 0,
+      "started_at_utc": "2026-12-21T05:06:42.203449+00:00",
+      "stderr": "",
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout": "{\"accepted\": true, \"ambiguous_count\": 0, \"execution_acceptance\": \"NOT YET ACCEPTED\", \"execution_verified\": false, \"exit_code\": 0, \"explicit_tolerance\": \"0\", \"fill_count\": 4, \"max_roundoff\": \"0.000000000001\", \"numeric_policy\": \"classify\", \"quote_authenticity_verified\": false, \"quote_count\": 2, \"results\": [{\"exact_improvement\": \"0\", \"fill_id\": \"buy-at-ask\", \"price\": \"2.4\", \"quote_id\": \"q1\", \"reference\": \"2.4\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"buy\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"0\", \"fill_id\": \"sell-at-bid\", \"price\": \"2.39\", \"quote_id\": \"q1\", \"reference\": \"2.39\", \"roundoff_bound\": \"0.0000000000000017763568394002504646778106689453125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"sell\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"-0.01\", \"fill_id\": \"buy-worse\", \"price\": \"10.06\", \"quote_id\": \"q2\", \"reference\": \"10.05\", \"roundoff_bound\": \"0.00000000000000710542735760100185871124267578125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"buy\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}, {\"exact_improvement\": \"-0.01\", \"fill_id\": \"sell-worse\", \"price\": \"9.99\", \"quote_id\": \"q2\", \"reference\": \"10\", \"roundoff_bound\": \"0.00000000000000710542735760100185871124267578125\", \"roundoff_reason\": \"bounded_binary64_heuristic\", \"side\": \"sell\", \"status\": \"NO_IMPROVEMENT\", \"tolerance\": \"0\"}], \"roundoff_ulps\": 4, \"scope\": \"supplied-records/no-price-improvement\", \"sources\": {\"fills\": {\"bytes\": 271, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/isolated_startup_ignores_shadow_json/fills.jsonl\", \"sha256\": \"ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c\"}, \"quotes\": {\"bytes\": 45, \"path\": \"/tmp/fill-gate-smoke-sv5ekmp6/isolated_startup_ignores_shadow_json/quotes.csv\", \"sha256\": \"11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560\"}}, \"status\": \"CHECKED_SCOPED\", \"trace_complete\": false, \"version\": \"fill-gate-standalone-1\", \"violation_count\": 0}\n",
+      "stdout_bytes": 2059,
+      "stdout_sha256": "13a28cabc1f1b899e259c6a263b2d4a4add871fd8dd1aaa864b9bdaadc95ab90",
+      "timed_out": false,
+      "timeout_seconds": 10
+    }
+  ],
+  "cases_total": 22,
+  "cases_verified": 22,
+  "execution_verified": false,
+  "failures": [],
+  "finished_at_utc": "2026-12-21T05:06:42.241814+00:00",
+  "fixture_sha256": {
+    "examples/fills_blank.jsonl": "499874d2d7401738884f105a329bd7f7a1919826deeff536eedfc90db95d3b35",
+    "examples/fills_duplicate_escaped.jsonl": "0199b88ceb6f33e7842327b6f516d580f8cc5f44b6471cff90d889d0bb906f63",
+    "examples/fills_duplicate_nested.jsonl": "2e802c5687d4adb15cd9227c7adeae2df72ce540d5bffec3525510138afc2ed1",
+    "examples/fills_duplicate_nested_escaped.jsonl": "48fd872a96f90db516e1a9413a8ab157b709016fa8a947602d7a5daaf43bccb2",
+    "examples/fills_duplicate_root.jsonl": "591284ede507f90bb1470afd04f08452a85cdaa2ce76814ff2e87e6586577a42",
+    "examples/fills_empty.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "examples/fills_exact.jsonl": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c",
+    "examples/fills_float_tail_buy.jsonl": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa",
+    "examples/fills_float_tail_sell.jsonl": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d",
+    "examples/fills_late_invalid.jsonl": "6dedcf28589bfa47e0dfcf034cc749cc1c07b90bc4d96ffd9423ced5a65b218f",
+    "examples/fills_real_improvement.jsonl": "7fbf779ca375545b704dc443ebebbea03e5e9df33266b839ce90ff8165339d12",
+    "examples/quotes.csv": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560",
+    "examples/quotes_bom.csv": "2eb8dc590f16739b88704c862a4e06371687565d14150c54dc1ac4dc04aedb8b",
+    "examples/quotes_duplicate_header.csv": "8a859e900a59868a2ea27478a98fc2c75a854b6e346d69ec66c09ee0d6c1ccdc",
+    "examples/quotes_empty.csv": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "examples/quotes_header_only.csv": "1dc6fbe9887e62e780f8513153d1d73e3dd4d86d235327590454427291589682",
+    "examples/quotes_reordered.csv": "e831dd6f72a05778586a5309fca0b6c6e28cdf1918b82a25395f082c92ccb339"
+  },
+  "limitations": [
+    "Live quote/fill identity, authentication, freshness, liquidity and execution are NOT YET ACCEPTED.",
+    "Compatibility with any unseen original fill-gate release is NOT YET ACCEPTED.",
+    "The policy models taker fills without price improvement; actual markets can have legitimate improvement.",
+    "Cross-platform/runtime behavior beyond this recorded environment is NOT YET ACCEPTED."
+  ],
+  "provenance": "New standalone implementation; no original fill-gate ZIP or source was available for comparison.",
+  "runtime": {
+    "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]"
+  },
+  "schema": "fill-gate/smoke-evidence/v1",
+  "scope": "Synthetic offline arithmetic, bounded roundoff classification, and input-parser CLI behavior.",
+  "source_sha256": {
+    "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+    "smoke.py": "04863883adb7945514688ec9a2ef1627a701e97938643f088f3d29768e2ddef0"
+  },
+  "source_unchanged": true,
+  "started_at_utc": "2026-12-21T05:06:41.351625+00:00",
+  "status": "LOCAL_SMOKE_VERIFIED",
+  "trace_complete": false
+}

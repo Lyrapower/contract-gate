@@ -1,0 +1,181 @@
+{
+  "all_checks_met": true,
+  "cases": [
+    {
+      "case": "root_stdlib_shadow",
+      "checks": {
+        "core_source_was_compiled": true,
+        "no_shadow_sentinel_executed": true,
+        "one_actual_test_executed": true,
+        "source_inputs_unchanged": true,
+        "subprocess_succeeded": true
+      },
+      "expectations_met": true,
+      "fixture_path": "fractions.py",
+      "fixture_sha256": "7bb9eb97033b6a8151c55c1b5dffb41452b96d30dccb8a1bdb7858377ac52d36",
+      "runtime": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/fill-runner-isolation-b4or8wlm/root_stdlib_shadow/source/test_runner.py",
+          "--output",
+          "/workspace/scratch/afe9ee0603ee/fill-gate-infrastructure-initial/runner_shadow_after_fix.logs/root_stdlib_shadow.tests.json"
+        ],
+        "cwd": "/tmp/fill-runner-isolation-b4or8wlm/root_stdlib_shadow/source",
+        "duration_seconds": 0.114602,
+        "finished_at_utc": "2026-12-21T04:59:44.307221+00:00",
+        "returncode": 0,
+        "started_at_utc": "2026-12-21T04:59:44.192620+00:00",
+        "stderr": "test_source_loaded (test_minimal.Minimal.test_source_loaded) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n",
+        "stderr_bytes": 165,
+        "stderr_file": "root_stdlib_shadow.stderr.txt",
+        "stderr_sha256": "32e430a27073cd487d837f02b20cabd0e20f9d0cf1e2f36f31076cf9e1e26bf5",
+        "stdout": "FILL_GATE_TEST_RESULT {\"assertion_failures\": 0, \"inputs_unchanged\": true, \"runtime_errors\": 0, \"skipped\": 0, \"status\": \"TESTS_VERIFIED\", \"tests_run\": 1}\n",
+        "stdout_bytes": 153,
+        "stdout_file": "root_stdlib_shadow.stdout.txt",
+        "stdout_sha256": "0d05bd85c4be1f2ed3625a73cb97a6f76b58016f4fd09d9cf0ff0e71923a2b14",
+        "timed_out": false,
+        "timeout_seconds": 20
+      },
+      "test_report_file": "root_stdlib_shadow.tests.json",
+      "test_report_sha256": "916c34bb7ab507e8fe2b46b2efbaf5bc77bb9e156bdd14675491f738ef5e49f3"
+    },
+    {
+      "case": "test_directory_stdlib_shadow",
+      "checks": {
+        "core_source_was_compiled": true,
+        "no_shadow_sentinel_executed": true,
+        "one_actual_test_executed": true,
+        "source_inputs_unchanged": true,
+        "subprocess_succeeded": true
+      },
+      "expectations_met": true,
+      "fixture_path": "tests/fractions.py",
+      "fixture_sha256": "8a97f2de150ed48301f9de04aad567beaa638fe85f44366adab17d455aae54c5",
+      "runtime": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/fill-runner-isolation-b4or8wlm/test_directory_stdlib_shadow/source/test_runner.py",
+          "--output",
+          "/workspace/scratch/afe9ee0603ee/fill-gate-infrastructure-initial/runner_shadow_after_fix.logs/test_directory_stdlib_shadow.tests.json"
+        ],
+        "cwd": "/tmp/fill-runner-isolation-b4or8wlm/test_directory_stdlib_shadow/source",
+        "duration_seconds": 0.114628,
+        "finished_at_utc": "2026-12-21T04:59:44.422716+00:00",
+        "returncode": 0,
+        "started_at_utc": "2026-12-21T04:59:44.308096+00:00",
+        "stderr": "test_source_loaded (test_minimal.Minimal.test_source_loaded) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n",
+        "stderr_bytes": 165,
+        "stderr_file": "test_directory_stdlib_shadow.stderr.txt",
+        "stderr_sha256": "32e430a27073cd487d837f02b20cabd0e20f9d0cf1e2f36f31076cf9e1e26bf5",
+        "stdout": "FILL_GATE_TEST_RESULT {\"assertion_failures\": 0, \"inputs_unchanged\": true, \"runtime_errors\": 0, \"skipped\": 0, \"status\": \"TESTS_VERIFIED\", \"tests_run\": 1}\n",
+        "stdout_bytes": 153,
+        "stdout_file": "test_directory_stdlib_shadow.stdout.txt",
+        "stdout_sha256": "0d05bd85c4be1f2ed3625a73cb97a6f76b58016f4fd09d9cf0ff0e71923a2b14",
+        "timed_out": false,
+        "timeout_seconds": 20
+      },
+      "test_report_file": "test_directory_stdlib_shadow.tests.json",
+      "test_report_sha256": "9f2823b872f0e8c4157d7860a49e79feb089f6dae79ef63880d74ffc0fbe9e03"
+    },
+    {
+      "case": "core_cached_bytecode",
+      "checks": {
+        "core_source_was_compiled": true,
+        "no_shadow_sentinel_executed": true,
+        "one_actual_test_executed": true,
+        "source_inputs_unchanged": true,
+        "subprocess_succeeded": true
+      },
+      "expectations_met": true,
+      "fixture_path": "__pycache__/fill_gate.cpython-312.pyc",
+      "fixture_sha256": "5e28e53675d77e900551f44b7967412b745f888ef7fa21ad5ee0158c52c22671",
+      "runtime": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/fill-runner-isolation-b4or8wlm/core_cached_bytecode/source/test_runner.py",
+          "--output",
+          "/workspace/scratch/afe9ee0603ee/fill-gate-infrastructure-initial/runner_shadow_after_fix.logs/core_cached_bytecode.tests.json"
+        ],
+        "cwd": "/tmp/fill-runner-isolation-b4or8wlm/core_cached_bytecode/source",
+        "duration_seconds": 0.114432,
+        "finished_at_utc": "2026-12-21T04:59:44.538289+00:00",
+        "returncode": 0,
+        "started_at_utc": "2026-12-21T04:59:44.423865+00:00",
+        "stderr": "test_source_loaded (test_minimal.Minimal.test_source_loaded) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n",
+        "stderr_bytes": 165,
+        "stderr_file": "core_cached_bytecode.stderr.txt",
+        "stderr_sha256": "32e430a27073cd487d837f02b20cabd0e20f9d0cf1e2f36f31076cf9e1e26bf5",
+        "stdout": "FILL_GATE_TEST_RESULT {\"assertion_failures\": 0, \"inputs_unchanged\": true, \"runtime_errors\": 0, \"skipped\": 0, \"status\": \"TESTS_VERIFIED\", \"tests_run\": 1}\n",
+        "stdout_bytes": 153,
+        "stdout_file": "core_cached_bytecode.stdout.txt",
+        "stdout_sha256": "0d05bd85c4be1f2ed3625a73cb97a6f76b58016f4fd09d9cf0ff0e71923a2b14",
+        "timed_out": false,
+        "timeout_seconds": 20
+      },
+      "test_report_file": "core_cached_bytecode.tests.json",
+      "test_report_sha256": "6b4fbf553230e2821a79d4471f07d1d03b77e0a69409bfc0fa57414796ed283a"
+    },
+    {
+      "case": "helper_cached_bytecode",
+      "checks": {
+        "core_source_was_compiled": true,
+        "helper_source_was_compiled": true,
+        "no_shadow_sentinel_executed": true,
+        "one_actual_test_executed": true,
+        "source_inputs_unchanged": true,
+        "subprocess_succeeded": true
+      },
+      "expectations_met": true,
+      "fixture_path": "tests/__pycache__/probe_helper.cpython-312.pyc",
+      "fixture_sha256": "2553f222553dc7a1ab92f94a6b34c6ecf1fd991a9f44e68a2fec451239f2f18a",
+      "runtime": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/fill-runner-isolation-b4or8wlm/helper_cached_bytecode/source/test_runner.py",
+          "--output",
+          "/workspace/scratch/afe9ee0603ee/fill-gate-infrastructure-initial/runner_shadow_after_fix.logs/helper_cached_bytecode.tests.json"
+        ],
+        "cwd": "/tmp/fill-runner-isolation-b4or8wlm/helper_cached_bytecode/source",
+        "duration_seconds": 0.114676,
+        "finished_at_utc": "2026-12-21T04:59:44.654372+00:00",
+        "returncode": 0,
+        "started_at_utc": "2026-12-21T04:59:44.539715+00:00",
+        "stderr": "test_helper_source_loaded (test_minimal.Minimal.test_helper_source_loaded) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n",
+        "stderr_bytes": 179,
+        "stderr_file": "helper_cached_bytecode.stderr.txt",
+        "stderr_sha256": "2e53d955edc1332290dbea2c23efcf28d99fa2c9a5e98bb7edf203a735b0c1d2",
+        "stdout": "FILL_GATE_TEST_RESULT {\"assertion_failures\": 0, \"inputs_unchanged\": true, \"runtime_errors\": 0, \"skipped\": 0, \"status\": \"TESTS_VERIFIED\", \"tests_run\": 1}\n",
+        "stdout_bytes": 153,
+        "stdout_file": "helper_cached_bytecode.stdout.txt",
+        "stdout_sha256": "0d05bd85c4be1f2ed3625a73cb97a6f76b58016f4fd09d9cf0ff0e71923a2b14",
+        "timed_out": false,
+        "timeout_seconds": 20
+      },
+      "test_report_file": "helper_cached_bytecode.tests.json",
+      "test_report_sha256": "e113c2608a438f4e5bd751b28b431a92f703644acc9913f16582690693603db8"
+    }
+  ],
+  "cases_total": 4,
+  "cases_verified": 4,
+  "core_sha256": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+  "execution_verified": false,
+  "finished_at_utc": "2026-12-21T04:59:44.658258+00:00",
+  "inputs_unchanged": true,
+  "log_directory": "runner_shadow_after_fix.logs",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "runner_sha256": "39c119111fe4548a60c7a4ee57e35d4ddb2bd31e6453ab268d983b7d5bc9f7b1",
+  "schema": "fill-gate/runner-isolation-evidence/v1",
+  "scope": "Current source-compiled test runner against explicit benign local fixtures.",
+  "started_at_utc": "2026-12-21T04:59:44.190374+00:00",
+  "status": "RUNNER_ISOLATION_VERIFIED",
+  "trace_complete": false
+}

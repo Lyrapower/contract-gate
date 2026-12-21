@@ -1,0 +1,324 @@
+{
+  "scope": "Independent isolated temporary-copy shadow/bytecode and mutation-accounting audit",
+  "production_files_modified": false,
+  "source_hashes": {
+    "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+    "test_runner.py": "39c119111fe4548a60c7a4ee57e35d4ddb2bd31e6453ab268d983b7d5bc9f7b1",
+    "mutation.py": "8098758edf67fa06e4f780d134e803d72b9a59ea24c9cd354cf654bc530e5616"
+  },
+  "input_inventory": [
+    {
+      "path": "baseline_probe.py",
+      "bytes": 5595,
+      "sha256": "4c5c36667d17b8cf44482d5a8b324f23c2418168a4edec1ca6fc9ccad15582d2"
+    },
+    {
+      "path": "examples/fills_blank.jsonl",
+      "bytes": 4,
+      "sha256": "499874d2d7401738884f105a329bd7f7a1919826deeff536eedfc90db95d3b35"
+    },
+    {
+      "path": "examples/fills_duplicate_escaped.jsonl",
+      "bytes": 92,
+      "sha256": "0199b88ceb6f33e7842327b6f516d580f8cc5f44b6471cff90d889d0bb906f63"
+    },
+    {
+      "path": "examples/fills_duplicate_nested.jsonl",
+      "bytes": 116,
+      "sha256": "2e802c5687d4adb15cd9227c7adeae2df72ce540d5bffec3525510138afc2ed1"
+    },
+    {
+      "path": "examples/fills_duplicate_nested_escaped.jsonl",
+      "bytes": 129,
+      "sha256": "48fd872a96f90db516e1a9413a8ab157b709016fa8a947602d7a5daaf43bccb2"
+    },
+    {
+      "path": "examples/fills_duplicate_root.jsonl",
+      "bytes": 84,
+      "sha256": "591284ede507f90bb1470afd04f08452a85cdaa2ce76814ff2e87e6586577a42"
+    },
+    {
+      "path": "examples/fills_empty.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "examples/fills_exact.jsonl",
+      "bytes": 271,
+      "sha256": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c"
+    },
+    {
+      "path": "examples/fills_float_tail_buy.jsonl",
+      "bytes": 79,
+      "sha256": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa"
+    },
+    {
+      "path": "examples/fills_float_tail_sell.jsonl",
+      "bytes": 81,
+      "sha256": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d"
+    },
+    {
+      "path": "examples/fills_late_invalid.jsonl",
+      "bytes": 133,
+      "sha256": "6dedcf28589bfa47e0dfcf034cc749cc1c07b90bc4d96ffd9423ced5a65b218f"
+    },
+    {
+      "path": "examples/fills_real_improvement.jsonl",
+      "bytes": 156,
+      "sha256": "7fbf779ca375545b704dc443ebebbea03e5e9df33266b839ce90ff8165339d12"
+    },
+    {
+      "path": "examples/quotes.csv",
+      "bytes": 45,
+      "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+    },
+    {
+      "path": "examples/quotes_bom.csv",
+      "bytes": 48,
+      "sha256": "2eb8dc590f16739b88704c862a4e06371687565d14150c54dc1ac4dc04aedb8b"
+    },
+    {
+      "path": "examples/quotes_duplicate_header.csv",
+      "bytes": 32,
+      "sha256": "8a859e900a59868a2ea27478a98fc2c75a854b6e346d69ec66c09ee0d6c1ccdc"
+    },
+    {
+      "path": "examples/quotes_empty.csv",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "examples/quotes_header_only.csv",
+      "bytes": 17,
+      "sha256": "1dc6fbe9887e62e780f8513153d1d73e3dd4d86d235327590454427291589682"
+    },
+    {
+      "path": "examples/quotes_reordered.csv",
+      "bytes": 49,
+      "sha256": "e831dd6f72a05778586a5309fca0b6c6e28cdf1918b82a25395f082c92ccb339"
+    },
+    {
+      "path": "fill_gate.py",
+      "bytes": 18340,
+      "sha256": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d"
+    },
+    {
+      "path": "mutation.py",
+      "bytes": 18365,
+      "sha256": "8098758edf67fa06e4f780d134e803d72b9a59ea24c9cd354cf654bc530e5616"
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 14874,
+      "sha256": "1ac01bbde47a2325db8e0661494d4ee565dc351b10fc55291c4110b4fdd136ec"
+    },
+    {
+      "path": "runner_probe.py",
+      "bytes": 7436,
+      "sha256": "ecafaeb816ce47028cfb51745756eede664c563ce65ddb780711fa9dcd8c7cd4"
+    },
+    {
+      "path": "smoke.py",
+      "bytes": 16993,
+      "sha256": "04863883adb7945514688ec9a2ef1627a701e97938643f088f3d29768e2ddef0"
+    },
+    {
+      "path": "test_runner.py",
+      "bytes": 15808,
+      "sha256": "39c119111fe4548a60c7a4ee57e35d4ddb2bd31e6453ab268d983b7d5bc9f7b1"
+    },
+    {
+      "path": "tests/test_core.py",
+      "bytes": 20012,
+      "sha256": "cde65dfd22bc269054ffa35a2475f5ea1dc44f55c2989e7068f5aa7676e90e93"
+    },
+    {
+      "path": "tests/test_evidence_guards.py",
+      "bytes": 2956,
+      "sha256": "925dc9f4cc8bdb00a37d16982c290a323c8453c4484d69858c1070b2b742bb2d"
+    },
+    {
+      "path": "tests/test_independent.py",
+      "bytes": 26795,
+      "sha256": "dd7d159280fada28bacf6b2b3135a6d66a191f1930f035d7cf62d380b5fe4e41"
+    }
+  ],
+  "shadow_probe": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "/tmp/fill-runner-audit-lgv8qbi2/shadow/test_runner.py",
+      "--output",
+      "/tmp/fill-runner-audit-lgv8qbi2/shadow-tests.json"
+    ],
+    "returncode": 0,
+    "status": "TESTS_VERIFIED",
+    "tests_run": 147,
+    "suite_sha256": "c194f9862ad9c07e991e3da6780b4c928aeb2a8bd3ca96231474fc6d12dc1d8d",
+    "inputs_unchanged": true,
+    "runtime_errors": 0,
+    "marker_executed": false,
+    "source_import_mode": "explicit source compilation; source/test directories are absent from sys.path",
+    "stdout": "FILL_GATE_TEST_RESULT {\"assertion_failures\": 0, \"inputs_unchanged\": true, \"runtime_errors\": 0, \"skipped\": 0, \"status\": \"TESTS_VERIFIED\", \"tests_run\": 147}\n",
+    "stderr_tail": " ... ok\ntest_62_oversized_decimal_token_rejected (test_independent.IndependentParserTests.test_62_oversized_decimal_token_rejected) ... ok\ntest_63_oversized_raw_json_numeric_token_rejected (test_independent.IndependentParserTests.test_63_oversized_raw_json_numeric_token_rejected) ... ok\ntest_64_excessive_nesting_rejected_before_runtime_recursion_failure (test_independent.IndependentParserTests.test_64_excessive_nesting_rejected_before_runtime_recursion_failure) ... ok\ntest_65_oversized_jsonl_line_rejected (test_independent.IndependentParserTests.test_65_oversized_jsonl_line_rejected) ... ok\ntest_66_line_limit_counts_utf8_bytes_not_just_python_characters (test_independent.IndependentParserTests.test_66_line_limit_counts_utf8_bytes_not_just_python_characters) ... ok\ntest_67_total_input_limit_is_enforced (test_independent.IndependentParserTests.test_67_total_input_limit_is_enforced) ... ok\n\n----------------------------------------------------------------------\nRan 147 tests in 0.763s\n\nOK\n",
+    "successful": true
+  },
+  "accounting_probe": {
+    "baseline_tests": 147,
+    "baseline_status": "TESTS_VERIFIED",
+    "mutants": [
+      {
+        "id": "AUDIT_KILL",
+        "outcome": "KILLED",
+        "expected": "KILLED",
+        "matches": true,
+        "compiled": true,
+        "executed": true,
+        "test_summary": {
+          "status": "ASSERTION_FAILURE",
+          "tests_run": 147,
+          "suite_sha256": "c194f9862ad9c07e991e3da6780b4c928aeb2a8bd3ca96231474fc6d12dc1d8d",
+          "inputs_unchanged": true
+        },
+        "assertion_failure_count": 32,
+        "runtime_error_count": 0,
+        "returncode": 1,
+        "timed_out": false
+      },
+      {
+        "id": "AUDIT_SYNTAX",
+        "outcome": "INVALID",
+        "expected": "INVALID",
+        "matches": true,
+        "compiled": false,
+        "executed": false,
+        "test_summary": null,
+        "assertion_failure_count": 0,
+        "runtime_error_count": 0,
+        "returncode": null,
+        "timed_out": false
+      },
+      {
+        "id": "AUDIT_IMPORT",
+        "outcome": "INVALID",
+        "expected": "INVALID",
+        "matches": true,
+        "compiled": true,
+        "executed": true,
+        "test_summary": {
+          "status": "IMPORT_OR_HARNESS_ERROR",
+          "tests_run": 0,
+          "suite_sha256": null,
+          "inputs_unchanged": true
+        },
+        "assertion_failure_count": 0,
+        "runtime_error_count": 0,
+        "returncode": 2,
+        "timed_out": false
+      },
+      {
+        "id": "AUDIT_EXIT0",
+        "outcome": "INVALID",
+        "expected": "INVALID",
+        "matches": true,
+        "compiled": true,
+        "executed": true,
+        "test_summary": {
+          "status": "IMPORT_OR_HARNESS_ERROR",
+          "tests_run": 0,
+          "suite_sha256": null,
+          "inputs_unchanged": true
+        },
+        "assertion_failure_count": 0,
+        "runtime_error_count": 0,
+        "returncode": 2,
+        "timed_out": false
+      },
+      {
+        "id": "AUDIT_RUNTIME",
+        "outcome": "INVALID",
+        "expected": "INVALID",
+        "matches": true,
+        "compiled": true,
+        "executed": true,
+        "test_summary": {
+          "status": "TEST_ERROR",
+          "tests_run": 147,
+          "suite_sha256": "c194f9862ad9c07e991e3da6780b4c928aeb2a8bd3ca96231474fc6d12dc1d8d",
+          "inputs_unchanged": true
+        },
+        "assertion_failure_count": 11,
+        "runtime_error_count": 130,
+        "returncode": 2,
+        "timed_out": false
+      },
+      {
+        "id": "AUDIT_MISSING_TESTS",
+        "outcome": "INVALID",
+        "expected": "INVALID",
+        "matches": true,
+        "compiled": true,
+        "executed": true,
+        "test_summary": {
+          "status": "ASSERTION_FAILURE",
+          "tests_run": 67,
+          "suite_sha256": "a851f7143a7996185219aa74d0e27ab95b9515cb37875cdb98218c40d6f676a2",
+          "inputs_unchanged": true
+        },
+        "assertion_failure_count": 11,
+        "runtime_error_count": 0,
+        "returncode": 1,
+        "timed_out": false
+      },
+      {
+        "id": "AUDIT_CHANGED_TESTS",
+        "outcome": "INVALID",
+        "expected": "INVALID",
+        "matches": true,
+        "compiled": true,
+        "executed": true,
+        "test_summary": {
+          "status": "INPUTS_CHANGED",
+          "tests_run": 147,
+          "suite_sha256": "c194f9862ad9c07e991e3da6780b4c928aeb2a8bd3ca96231474fc6d12dc1d8d",
+          "inputs_unchanged": false
+        },
+        "assertion_failure_count": 32,
+        "runtime_error_count": 0,
+        "returncode": 2,
+        "timed_out": false
+      },
+      {
+        "id": "AUDIT_TIMEOUT",
+        "outcome": "TIMEOUT",
+        "expected": "TIMEOUT",
+        "matches": true,
+        "compiled": true,
+        "executed": true,
+        "test_summary": {
+          "status": null,
+          "tests_run": null,
+          "suite_sha256": null,
+          "inputs_unchanged": null
+        },
+        "assertion_failure_count": 0,
+        "runtime_error_count": 0,
+        "returncode": -9,
+        "timed_out": true
+      }
+    ],
+    "counts": {
+      "total": 8,
+      "killed": 1,
+      "invalid": 6,
+      "timeouts": 1,
+      "survived": 0,
+      "all_mutants_killed": false,
+      "inputs_unchanged": true
+    },
+    "successful": true
+  },
+  "reviewed_infrastructure_still_matches": true,
+  "audit_successful": true
+}

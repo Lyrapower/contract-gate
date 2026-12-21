@@ -1,0 +1,37 @@
+{
+  "portable_command": "python3 -I -B runner_probe.py --output OUTPUT/runner_isolation.json",
+  "report_file": "runner_isolation.json",
+  "report_sha256": "754a4bf8798040f439b64f2225f79fb31eec8d9c39cf2c985ad96ae52d61eb62",
+  "runtime": {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "-I",
+      "-B",
+      "/tmp/fill-gate-reproduce-u7zdk2ev/source/runner_probe.py",
+      "--output",
+      "/workspace/scratch/afe9ee0603ee/fill-gate-reproduction-capability-final/runner_isolation.json"
+    ],
+    "cwd": "/tmp/fill-gate-reproduce-u7zdk2ev/source",
+    "duration_seconds": 0.615854,
+    "finished_at_utc": "2026-12-21T05:06:41.317331+00:00",
+    "returncode": 0,
+    "started_at_utc": "2026-12-21T05:06:40.701480+00:00",
+    "stderr": "",
+    "stderr_bytes": 0,
+    "stderr_file": "runner_isolation.stderr.txt",
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout": "{\"status\": \"RUNNER_ISOLATION_VERIFIED\", \"cases_total\": 5, \"cases_verified\": 5, \"all_checks_met\": true, \"inputs_unchanged\": true}\n",
+    "stdout_bytes": 129,
+    "stdout_file": "runner_isolation.stdout.txt",
+    "stdout_sha256": "acf2ce08253a5afca04e0a15cfed51cef4188765587ab549d7486a0b6f2e7cd1",
+    "timed_out": false,
+    "timeout_seconds": 180
+  },
+  "stage": "runner_isolation",
+  "validated": true,
+  "validated_result": {
+    "cases_total": 5,
+    "cases_verified": 5,
+    "scope": "runner"
+  }
+}

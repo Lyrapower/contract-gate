@@ -1,0 +1,10 @@
+{
+  "all_expectations_met": true,
+  "cases_total": 22,
+  "cases_verified": 22,
+  "evidence_file": "/workspace/scratch/afe9ee0603ee/fill-gate-reproduction-initial/smoke.json",
+  "evidence_sha256": "de1738bb8eab0ca391fa445f14798f7345cecaba59d8248af87b9f904d81edd2",
+  "execution_verified": false,
+  "status": "LOCAL_SMOKE_VERIFIED",
+  "trace_complete": false
+}

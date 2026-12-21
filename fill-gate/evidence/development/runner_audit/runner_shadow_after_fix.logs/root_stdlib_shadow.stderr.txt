@@ -1,0 +1,6 @@
+test_source_loaded (test_minimal.Minimal.test_source_loaded) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

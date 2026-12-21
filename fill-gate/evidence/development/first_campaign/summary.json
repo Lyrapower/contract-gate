@@ -1,0 +1,1385 @@
+{
+  "duration_seconds": 42.579834,
+  "evidence_inventory": [
+    {
+      "bytes": 1661,
+      "path": "cli_smoke.runtime.json",
+      "sha256": "1d2dd7d37f51dd4c58a167d241157c0065306045f9a061825135d3345137d60d"
+    },
+    {
+      "bytes": 0,
+      "path": "cli_smoke.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 359,
+      "path": "cli_smoke.stdout.txt",
+      "sha256": "0cc1b9eade25993d57c881d48bf1ed69e7f1df4b2cbc15fc54c14fabb57d0c97"
+    },
+    {
+      "bytes": 1694682,
+      "path": "mutations.json",
+      "sha256": "ffebc8578b63b301f7694124998debe7ba372df9eedcc5d6f5505486f8d70552"
+    },
+    {
+      "bytes": 24399,
+      "path": "mutations.logs/C01.stderr.txt",
+      "sha256": "c82a3d97aa7624682bee1db658c9b6434c41624b7d4f5591b1ccb1267add4a6c"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/C01.stdout.txt",
+      "sha256": "e2d24162f619ea3a87e15faa982d2710d59d408d5cb453dce3a35cb30c983166"
+    },
+    {
+      "bytes": 51470,
+      "path": "mutations.logs/C01.tests.json",
+      "sha256": "85c4f48e216594b213fc6d0f9226be21667b1fcd6eea19135cbf011f85a6e496"
+    },
+    {
+      "bytes": 21130,
+      "path": "mutations.logs/C02.stderr.txt",
+      "sha256": "4eea42015653c0fb248c61e43935eca09fe837ee2a36a50f92b7fac3dfef0a5f"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/C02.stdout.txt",
+      "sha256": "6d052dcfb98685f683e113a76075ff56b8aef95cc0a2a2a1eb6a258d023fdff9"
+    },
+    {
+      "bytes": 44956,
+      "path": "mutations.logs/C02.tests.json",
+      "sha256": "a34ab66aad8cd83a1c88036be94eb33993696dc4ec24b609396bd879ab47b796"
+    },
+    {
+      "bytes": 25629,
+      "path": "mutations.logs/C03.stderr.txt",
+      "sha256": "a98d97e16851debba922ee0a17ed2b0c222ba56c9d773f17e2a44fda6051f9a8"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/C03.stdout.txt",
+      "sha256": "0ec5b3b935ab0556e097abe460dd447d79a1608293cee9e93af183454241e2b1"
+    },
+    {
+      "bytes": 52854,
+      "path": "mutations.logs/C03.tests.json",
+      "sha256": "55e5f8036c3fe8c70ee968fe17526a10721e274e51b1386a4cc497e321b4f563"
+    },
+    {
+      "bytes": 22229,
+      "path": "mutations.logs/C04.stderr.txt",
+      "sha256": "1ce27ae139ab060f7712229aca587dbe6eaf5cff566a53cb5fca680ea17abfed"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/C04.stdout.txt",
+      "sha256": "df884747995f17980c4eb208e825e3fe049ba377d4fe559f0af4f2ea5fd26aa1"
+    },
+    {
+      "bytes": 46592,
+      "path": "mutations.logs/C04.tests.json",
+      "sha256": "7860525e0682b11f3e451a474d38b4de5a16a67a2ba0dca03a8b5dc1be5100e5"
+    },
+    {
+      "bytes": 20999,
+      "path": "mutations.logs/C05.stderr.txt",
+      "sha256": "434b8ce930d9e319ded2dc39b6d731fa5a51bb237440895f6dd8380986954b29"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/C05.stdout.txt",
+      "sha256": "6d052dcfb98685f683e113a76075ff56b8aef95cc0a2a2a1eb6a258d023fdff9"
+    },
+    {
+      "bytes": 44731,
+      "path": "mutations.logs/C05.tests.json",
+      "sha256": "535210dfbc67d538800ffe04c49c93a2c0a061a48def3b9484c58bd99ce8b6f1"
+    },
+    {
+      "bytes": 21427,
+      "path": "mutations.logs/C06.stderr.txt",
+      "sha256": "2dfb82b0fc837b157547ef267e67e496a8398195383aabd6734b9c33c9509be6"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/C06.stdout.txt",
+      "sha256": "6d052dcfb98685f683e113a76075ff56b8aef95cc0a2a2a1eb6a258d023fdff9"
+    },
+    {
+      "bytes": 45283,
+      "path": "mutations.logs/C06.tests.json",
+      "sha256": "9b7e917f51a3a57860cb72ff7816ab62d62433ecab7787d3849545ddf043ca53"
+    },
+    {
+      "bytes": 20472,
+      "path": "mutations.logs/F01.stderr.txt",
+      "sha256": "3219a5bdd4b93047900aeceac3be676fddcc3b9d8fe3433c9793e4b117ff7f2c"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/F01.stdout.txt",
+      "sha256": "d9b9ab3af98cc0ffb8581ca5e4cd1fd38343322813cd5fd2671bd436cb473ae6"
+    },
+    {
+      "bytes": 43789,
+      "path": "mutations.logs/F01.tests.json",
+      "sha256": "f611e67f32b67c0c625ad43a4df2aebb6de9d370d4dc4a683c1ca558ebe75676"
+    },
+    {
+      "bytes": 20986,
+      "path": "mutations.logs/F02.stderr.txt",
+      "sha256": "99a7a1e0f4291612a58429cdc487dc32738edaa66bc08dc9b21bce53022b8812"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/F02.stdout.txt",
+      "sha256": "6d052dcfb98685f683e113a76075ff56b8aef95cc0a2a2a1eb6a258d023fdff9"
+    },
+    {
+      "bytes": 44704,
+      "path": "mutations.logs/F02.tests.json",
+      "sha256": "1ee2a846f06c67bea8da553f885c5705beb1c24fa51b31ec6406d549683b4272"
+    },
+    {
+      "bytes": 20705,
+      "path": "mutations.logs/F03.stderr.txt",
+      "sha256": "497f3b3f616a9b95bb5d131e8a8cc7bfc84281187333c74a5b7b761a590884fa"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/F03.stdout.txt",
+      "sha256": "d9b9ab3af98cc0ffb8581ca5e4cd1fd38343322813cd5fd2671bd436cb473ae6"
+    },
+    {
+      "bytes": 44263,
+      "path": "mutations.logs/F03.tests.json",
+      "sha256": "0c61f66f860b336c0204d46377cc214ae9574153aaccf5472b5219d26a644166"
+    },
+    {
+      "bytes": 27397,
+      "path": "mutations.logs/J01.stderr.txt",
+      "sha256": "93d3dcd3a7e63a6a2b71f0319de42f2fbd2a351ef39de2c76fce492fb8fadf8f"
+    },
+    {
+      "bytes": 159,
+      "path": "mutations.logs/J01.stdout.txt",
+      "sha256": "b548deaaeef2bba239062c61bccf8bb93494ea89cd69fd1cc7f1d46c1ce9d328"
+    },
+    {
+      "bytes": 56545,
+      "path": "mutations.logs/J01.tests.json",
+      "sha256": "4a68c96c1c42b87e4f42b37d2cf14467a791bcb94a346d1b55b2f1ddb6cf4405"
+    },
+    {
+      "bytes": 27397,
+      "path": "mutations.logs/J02.stderr.txt",
+      "sha256": "9209002b9ea389dc5399b996d3335628d0385fec9161392305c8403d06a5ee33"
+    },
+    {
+      "bytes": 159,
+      "path": "mutations.logs/J02.stdout.txt",
+      "sha256": "b548deaaeef2bba239062c61bccf8bb93494ea89cd69fd1cc7f1d46c1ce9d328"
+    },
+    {
+      "bytes": 56545,
+      "path": "mutations.logs/J02.tests.json",
+      "sha256": "9bec0d91a2d04a24301ae3ae28122dc7b1d212a70537479108a0d0c4763bc467"
+    },
+    {
+      "bytes": 24570,
+      "path": "mutations.logs/J03.stderr.txt",
+      "sha256": "f4193047a922730907d8e8e6b23bcb9feccb24a827ee394eadcefb0c61278c14"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/J03.stdout.txt",
+      "sha256": "0ec5b3b935ab0556e097abe460dd447d79a1608293cee9e93af183454241e2b1"
+    },
+    {
+      "bytes": 50390,
+      "path": "mutations.logs/J03.tests.json",
+      "sha256": "9e986b251acb91ea3e18141983790772456b09e4cd6f5699cd238cc4aa535563"
+    },
+    {
+      "bytes": 21041,
+      "path": "mutations.logs/J04.stderr.txt",
+      "sha256": "58c998e0304359bb381dd456ec64f2b4dd8c5c8506ea3ab11c49af3f9ee76ff3"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/J04.stdout.txt",
+      "sha256": "6d052dcfb98685f683e113a76075ff56b8aef95cc0a2a2a1eb6a258d023fdff9"
+    },
+    {
+      "bytes": 44801,
+      "path": "mutations.logs/J04.tests.json",
+      "sha256": "3221113a49b8f92903428f3ab698b8890f61a1258b52f754376e3239c974f86a"
+    },
+    {
+      "bytes": 20535,
+      "path": "mutations.logs/J05.stderr.txt",
+      "sha256": "bd99fa9821d23b5ee2faf25077c7d0291099c9e3074b5453415ea70274e581c1"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/J05.stdout.txt",
+      "sha256": "d9b9ab3af98cc0ffb8581ca5e4cd1fd38343322813cd5fd2671bd436cb473ae6"
+    },
+    {
+      "bytes": 43900,
+      "path": "mutations.logs/J05.tests.json",
+      "sha256": "d99bfce2b726a8f9c2b84c64269a8efe9619db00f30cf6f37c0325dd9bce56ca"
+    },
+    {
+      "bytes": 21576,
+      "path": "mutations.logs/J06.stderr.txt",
+      "sha256": "6a91802aa205f0e4822a467818813c01e7d97ddd8e0c91e75b416f122d0cb3fc"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/J06.stdout.txt",
+      "sha256": "df884747995f17980c4eb208e825e3fe049ba377d4fe559f0af4f2ea5fd26aa1"
+    },
+    {
+      "bytes": 45757,
+      "path": "mutations.logs/J06.tests.json",
+      "sha256": "0847b8ca71d494195359de15a2a4316dadf0c83c0342b26ed81b4608e6f5a0ae"
+    },
+    {
+      "bytes": 20437,
+      "path": "mutations.logs/J07.stderr.txt",
+      "sha256": "e37cdf52fd227adeeb5f28aeb645e5744f6a895da25cf5268451f002831c5f22"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/J07.stdout.txt",
+      "sha256": "d9b9ab3af98cc0ffb8581ca5e4cd1fd38343322813cd5fd2671bd436cb473ae6"
+    },
+    {
+      "bytes": 43730,
+      "path": "mutations.logs/J07.tests.json",
+      "sha256": "b8847e31deddecfa1f28b246a5e7c2ac74f500cfb6ef9c38f62f01cea1b97c90"
+    },
+    {
+      "bytes": 65059,
+      "path": "mutations.logs/L01.stderr.txt",
+      "sha256": "3f648ea66007565cd4424e157260b206a43f4a99bacbb62efe6c192cb82bd2d2"
+    },
+    {
+      "bytes": 159,
+      "path": "mutations.logs/L01.stdout.txt",
+      "sha256": "c1add9b29af5b7733ab73b00273829849ced0df4734cf11df013b3378f4240e7"
+    },
+    {
+      "bytes": 128735,
+      "path": "mutations.logs/L01.tests.json",
+      "sha256": "c59b0f97368e12eba80050ef41489858fe910bb95cc5b2b90865472afc824c9a"
+    },
+    {
+      "bytes": 31455,
+      "path": "mutations.logs/L02.stderr.txt",
+      "sha256": "8c3033943bfa106b3cb8cd245889a9a8f01330c00d79ebe71e667c89f8ec7b9a"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/L02.stdout.txt",
+      "sha256": "de7fcab36507d43c3e8f15516c0d548bc733c62acb66a61d31d20bf06f56a8e4"
+    },
+    {
+      "bytes": 65093,
+      "path": "mutations.logs/L02.tests.json",
+      "sha256": "30b9c2150474c6504935927a97a33868b749fd4272b7ae3411c695c3d942321e"
+    },
+    {
+      "bytes": 27305,
+      "path": "mutations.logs/L03.stderr.txt",
+      "sha256": "ebc4093586339d8c57131b99659dfca1913869a093d5bdef60a529634a572e18"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/L03.stdout.txt",
+      "sha256": "de7fcab36507d43c3e8f15516c0d548bc733c62acb66a61d31d20bf06f56a8e4"
+    },
+    {
+      "bytes": 56573,
+      "path": "mutations.logs/L03.tests.json",
+      "sha256": "da1c7cbdaefc0c9fcafd6c1a47ba17d2157f8fee455a27fa239c537465c3a55d"
+    },
+    {
+      "bytes": 32358,
+      "path": "mutations.logs/L04.stderr.txt",
+      "sha256": "f007b5c6626690f54fcfb0c7fdb01279c5df338f5e48c0c7b9b4a5bed086fade"
+    },
+    {
+      "bytes": 159,
+      "path": "mutations.logs/L04.stdout.txt",
+      "sha256": "b548deaaeef2bba239062c61bccf8bb93494ea89cd69fd1cc7f1d46c1ce9d328"
+    },
+    {
+      "bytes": 66946,
+      "path": "mutations.logs/L04.tests.json",
+      "sha256": "f13993d97811115392281f214a6c1e0e2c0f53f8a6c8d1c1ef1a7714e9cda183"
+    },
+    {
+      "bytes": 86160,
+      "path": "mutations.logs/L05.stderr.txt",
+      "sha256": "45cadc63d23de4612d2812445e374aadd6fa5a6a968c4a7220787928036c35ee"
+    },
+    {
+      "bytes": 159,
+      "path": "mutations.logs/L05.stdout.txt",
+      "sha256": "e31eb7ad04c8e5c6d95626dfb3b39da3ff23798e141e1c1cd42163d61dc49fc4"
+    },
+    {
+      "bytes": 169183,
+      "path": "mutations.logs/L05.tests.json",
+      "sha256": "0811b72c54aaa78a6ff138a5b9576aea8b669bfaf0681412c0353747a4fe0800"
+    },
+    {
+      "bytes": 85480,
+      "path": "mutations.logs/L06.stderr.txt",
+      "sha256": "323e03266b4d1f00b1fc4f09c800425b619ecc4bd02d95454ba4a498a27ccad9"
+    },
+    {
+      "bytes": 159,
+      "path": "mutations.logs/L06.stdout.txt",
+      "sha256": "657b26d0de77424aa8b9c584f9746036364d740288919629da5abad9c3bf1808"
+    },
+    {
+      "bytes": 167957,
+      "path": "mutations.logs/L06.tests.json",
+      "sha256": "b7a5b6371cee6590f6d45115087dd92161086658f499991f88d509f4a61ec451"
+    },
+    {
+      "bytes": 84851,
+      "path": "mutations.logs/N01.stderr.txt",
+      "sha256": "924ef8948efd8f5a3ad74d960b95920bbea73915d420e35cb02a09f37697dead"
+    },
+    {
+      "bytes": 159,
+      "path": "mutations.logs/N01.stdout.txt",
+      "sha256": "3a5a65d1df5162c3aff0f0488480fcb19350de799f1a17ecf306cc8966432139"
+    },
+    {
+      "bytes": 165837,
+      "path": "mutations.logs/N01.tests.json",
+      "sha256": "0bf6b3f0c27ba6c13ace4ec7d4d42f9ed84f3e205215745c08f6e7c920e9de3b"
+    },
+    {
+      "bytes": 27185,
+      "path": "mutations.logs/N02.stderr.txt",
+      "sha256": "bd59180f01bb1a2a6e636fa6ca08eccd38cbc0afe83f2fd898d83daf77907182"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N02.stdout.txt",
+      "sha256": "0ec5b3b935ab0556e097abe460dd447d79a1608293cee9e93af183454241e2b1"
+    },
+    {
+      "bytes": 56526,
+      "path": "mutations.logs/N02.tests.json",
+      "sha256": "0ea0f724a42df7a7976c22e055ba3dcf9f2f4dc03230dda169b80ee719485e68"
+    },
+    {
+      "bytes": 32606,
+      "path": "mutations.logs/N03.stderr.txt",
+      "sha256": "e80a919970304ff97cade0ff1f418a6cc6c132ba703afbeffe7be673a7c122a2"
+    },
+    {
+      "bytes": 159,
+      "path": "mutations.logs/N03.stdout.txt",
+      "sha256": "1e8c049a7375ffb711d8b641ebc05149f4b744d3901f080bdee7c8eb677d5f6c"
+    },
+    {
+      "bytes": 67141,
+      "path": "mutations.logs/N03.tests.json",
+      "sha256": "478d81bd04ae0d1d8475a79ab356a855a12e7a6ba8de1774fac2203659ca5da8"
+    },
+    {
+      "bytes": 26334,
+      "path": "mutations.logs/N04.stderr.txt",
+      "sha256": "6bd2367fcbb4f1a9a0f4db198e8f737ac4d03d52384f1b39beb086d948d1ea15"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N04.stdout.txt",
+      "sha256": "0ec5b3b935ab0556e097abe460dd447d79a1608293cee9e93af183454241e2b1"
+    },
+    {
+      "bytes": 55075,
+      "path": "mutations.logs/N04.tests.json",
+      "sha256": "193770361865ffd126b10e3dd60ebfd82177aad80a6d19982a5ab58b7982dabd"
+    },
+    {
+      "bytes": 24099,
+      "path": "mutations.logs/N05.stderr.txt",
+      "sha256": "417ed83126b337b872ed55bf2738daf7e24763ab1cf827ce02770da024427f31"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N05.stdout.txt",
+      "sha256": "e2d24162f619ea3a87e15faa982d2710d59d408d5cb453dce3a35cb30c983166"
+    },
+    {
+      "bytes": 50904,
+      "path": "mutations.logs/N05.tests.json",
+      "sha256": "b798af5331e6979954b6e0ade580adb19a1812920ef111d64150453a410830c4"
+    },
+    {
+      "bytes": 23577,
+      "path": "mutations.logs/N06.stderr.txt",
+      "sha256": "bacc490b933fc9e534faa9223a65f42b4a3634b1b108b02dc4b235662520babc"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N06.stdout.txt",
+      "sha256": "df884747995f17980c4eb208e825e3fe049ba377d4fe559f0af4f2ea5fd26aa1"
+    },
+    {
+      "bytes": 49753,
+      "path": "mutations.logs/N06.tests.json",
+      "sha256": "466ffd1616b5a366d560059286542b1b23db08ee1375a2ea18045d046d08f4c3"
+    },
+    {
+      "bytes": 21429,
+      "path": "mutations.logs/N07.stderr.txt",
+      "sha256": "54c8ab40d2181f2cffb77a22299602be319778c8e82c444f73a1b01a06990381"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N07.stdout.txt",
+      "sha256": "d9b9ab3af98cc0ffb8581ca5e4cd1fd38343322813cd5fd2671bd436cb473ae6"
+    },
+    {
+      "bytes": 45710,
+      "path": "mutations.logs/N07.tests.json",
+      "sha256": "ca8cfe79bec957d99726ce63077f2489f6a510b0983ea6e529f74c629dcedcc3"
+    },
+    {
+      "bytes": 27602,
+      "path": "mutations.logs/N08.stderr.txt",
+      "sha256": "5e060303eec0fd314c29a96b83f4be49aefd035a47d0bfb85d2de4beb72b9430"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N08.stdout.txt",
+      "sha256": "d8079629460a15bb003ded8b41eadea1ea849ee4f4b301629d33ef87fddc7e69"
+    },
+    {
+      "bytes": 57295,
+      "path": "mutations.logs/N08.tests.json",
+      "sha256": "fd6dc556faceecc31f6147235965e007ba354e2d7dab6b9ccd3c4309c02bb023"
+    },
+    {
+      "bytes": 21991,
+      "path": "mutations.logs/N09.stderr.txt",
+      "sha256": "fa3fe2e04b5cfc2b235fe0408515f9f0f59a5be25501de3e97981051205ec407"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N09.stdout.txt",
+      "sha256": "6d052dcfb98685f683e113a76075ff56b8aef95cc0a2a2a1eb6a258d023fdff9"
+    },
+    {
+      "bytes": 46722,
+      "path": "mutations.logs/N09.tests.json",
+      "sha256": "196689d83f8ff40814fa7ffcb88be2a7469ea69e36032c454382f3c44a16c1d1"
+    },
+    {
+      "bytes": 29627,
+      "path": "mutations.logs/N10.stderr.txt",
+      "sha256": "307ff170759f35bb937aa71269b64611faa837952e84528d8f7310c29fe7222b"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N10.stdout.txt",
+      "sha256": "e2d24162f619ea3a87e15faa982d2710d59d408d5cb453dce3a35cb30c983166"
+    },
+    {
+      "bytes": 61691,
+      "path": "mutations.logs/N10.tests.json",
+      "sha256": "24cb2f7c2286ef5fca75cf3916cbca254b123d4071be00bdf8368484d75d1528"
+    },
+    {
+      "bytes": 21521,
+      "path": "mutations.logs/N11.stderr.txt",
+      "sha256": "3f3a642b19c15e2077ac943282a973444b878fd0a85232d912c3286246d99860"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N11.stdout.txt",
+      "sha256": "d9b9ab3af98cc0ffb8581ca5e4cd1fd38343322813cd5fd2671bd436cb473ae6"
+    },
+    {
+      "bytes": 45886,
+      "path": "mutations.logs/N11.tests.json",
+      "sha256": "44543fa413f742761a6d27d746349503a9ea7c4f68695524b51b3c0425b61087"
+    },
+    {
+      "bytes": 21539,
+      "path": "mutations.logs/N12.stderr.txt",
+      "sha256": "02bd96e5535fdb3ae7448896660fac6366242ba7c04940ae77b92872b8319995"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N12.stdout.txt",
+      "sha256": "d9b9ab3af98cc0ffb8581ca5e4cd1fd38343322813cd5fd2671bd436cb473ae6"
+    },
+    {
+      "bytes": 45928,
+      "path": "mutations.logs/N12.tests.json",
+      "sha256": "e7699a577e6f1022d3742ea10857faf4e3009ac1378bbbbffd6164a9fa626d8c"
+    },
+    {
+      "bytes": 23015,
+      "path": "mutations.logs/N13.stderr.txt",
+      "sha256": "9026d2c194cec865a691ed435d505bc3514d11077999e0e0385156cc1f1ec3c6"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N13.stdout.txt",
+      "sha256": "e2d24162f619ea3a87e15faa982d2710d59d408d5cb453dce3a35cb30c983166"
+    },
+    {
+      "bytes": 48274,
+      "path": "mutations.logs/N13.tests.json",
+      "sha256": "bbeba0f4dd5c51e3b46a4236e1a89292cdcb49d8741e8c9f01feb22d6096a6b8"
+    },
+    {
+      "bytes": 74769,
+      "path": "mutations.logs/N14.stderr.txt",
+      "sha256": "964a996a027b582df30705428c5a2227922465ee3fa5cf3748ec110dc6800a78"
+    },
+    {
+      "bytes": 159,
+      "path": "mutations.logs/N14.stdout.txt",
+      "sha256": "cc6c9681aa332373743c0217eed45b62337aacacc42e5bd2bc70a270c2a4cdff"
+    },
+    {
+      "bytes": 147282,
+      "path": "mutations.logs/N14.tests.json",
+      "sha256": "a3381d3582349baafb24ba14ffe23d6299658c33181a6cd4b81bf6c946f885c4"
+    },
+    {
+      "bytes": 21473,
+      "path": "mutations.logs/N15.stderr.txt",
+      "sha256": "91305085685d01b38f7b7ca3b9c740ccccb894bef02f2c19000b046ce5b754ed"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N15.stdout.txt",
+      "sha256": "d9b9ab3af98cc0ffb8581ca5e4cd1fd38343322813cd5fd2671bd436cb473ae6"
+    },
+    {
+      "bytes": 45786,
+      "path": "mutations.logs/N15.tests.json",
+      "sha256": "7669a59de1e391025d12a7b04190de330e55820758ed59e1da339436c29a9a15"
+    },
+    {
+      "bytes": 21958,
+      "path": "mutations.logs/N16.stderr.txt",
+      "sha256": "094e0f9a73039cfc9e417d99d1cd0adf79339b4c1e32adc85e18fef52f3e1f01"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N16.stdout.txt",
+      "sha256": "6d052dcfb98685f683e113a76075ff56b8aef95cc0a2a2a1eb6a258d023fdff9"
+    },
+    {
+      "bytes": 46648,
+      "path": "mutations.logs/N16.tests.json",
+      "sha256": "7f2f7c30d62182f2f5947c9ab82929a885bdc0d928590bdcaa4136e4d7a07e36"
+    },
+    {
+      "bytes": 19884,
+      "path": "mutations.logs/N17.stderr.txt",
+      "sha256": "e53bca4fecc86e03f0dda4439c142dc315d3d9afb6250d481d383cd7ee644428"
+    },
+    {
+      "bytes": 155,
+      "path": "mutations.logs/N17.stdout.txt",
+      "sha256": "d792fb57417a334e1968853c97797d89522986ff426c87c04fb3ac7302b45cf4"
+    },
+    {
+      "bytes": 42757,
+      "path": "mutations.logs/N17.tests.json",
+      "sha256": "85a63d15b399960652d2154e60f95875cbe15bf3a7750fd5c5049e412ad18bf4"
+    },
+    {
+      "bytes": 31943,
+      "path": "mutations.logs/N18.stderr.txt",
+      "sha256": "635f980c4777f561182c06441c7883001c5e9c2b31c0a11bb20f41a3f28ec3e7"
+    },
+    {
+      "bytes": 159,
+      "path": "mutations.logs/N18.stdout.txt",
+      "sha256": "f36a40df2770e1268761fee1a1121ce5c45761190c1d4694bebb0e01f6dd2e60"
+    },
+    {
+      "bytes": 62402,
+      "path": "mutations.logs/N18.tests.json",
+      "sha256": "c5661c041584c055fb0cc806c50ca60c1e81bb560198d157df20f8502c904dbe"
+    },
+    {
+      "bytes": 26399,
+      "path": "mutations.logs/N19.stderr.txt",
+      "sha256": "0e55baae7e75693fae18ebfeb6264e6d8794a4d548a3385444f835ea8e69e0b4"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N19.stdout.txt",
+      "sha256": "de7fcab36507d43c3e8f15516c0d548bc733c62acb66a61d31d20bf06f56a8e4"
+    },
+    {
+      "bytes": 53445,
+      "path": "mutations.logs/N19.tests.json",
+      "sha256": "db052302387abd5e2d8333a0d891f20098b19351df41b2b7238a0b7d5bba4267"
+    },
+    {
+      "bytes": 21896,
+      "path": "mutations.logs/N20.stderr.txt",
+      "sha256": "3e02d8f02beaf44aaaf19d9228a62fef87cdd19d6a025612848681a53ef0fbec"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/N20.stdout.txt",
+      "sha256": "df884747995f17980c4eb208e825e3fe049ba377d4fe559f0af4f2ea5fd26aa1"
+    },
+    {
+      "bytes": 46194,
+      "path": "mutations.logs/N20.tests.json",
+      "sha256": "7de3de0aa3e06cebe5f2e6a3bd6ffc1aad5cf9722428acfc1e7899a0bdab070b"
+    },
+    {
+      "bytes": 22717,
+      "path": "mutations.logs/P01.stderr.txt",
+      "sha256": "0c7314eb67bc541f9dd05b5b1faa2c8d95d7f9cfb1cec505c744c7c3d0a6a421"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/P01.stdout.txt",
+      "sha256": "e2d24162f619ea3a87e15faa982d2710d59d408d5cb453dce3a35cb30c983166"
+    },
+    {
+      "bytes": 47446,
+      "path": "mutations.logs/P01.tests.json",
+      "sha256": "869d769d5ad00f33c00c5a010d00aa3856491a9b1f2063f4a750fb80537f61e4"
+    },
+    {
+      "bytes": 21523,
+      "path": "mutations.logs/P02.stderr.txt",
+      "sha256": "c2e080f4c96fa5a10325eb2b5e9d2cf874e9db1daaaa9b9c6acb84b9b4573e03"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/P02.stdout.txt",
+      "sha256": "df884747995f17980c4eb208e825e3fe049ba377d4fe559f0af4f2ea5fd26aa1"
+    },
+    {
+      "bytes": 45662,
+      "path": "mutations.logs/P02.tests.json",
+      "sha256": "8824db12ee4d5c84ddebecdf27e2379064c4c46c1edfaa801f33cc222c1df5fd"
+    },
+    {
+      "bytes": 21044,
+      "path": "mutations.logs/P03.stderr.txt",
+      "sha256": "026c6675bb224ff359c340ab8fc0de11d57c436a16ce9cc7a72977492221c14b"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/P03.stdout.txt",
+      "sha256": "6d052dcfb98685f683e113a76075ff56b8aef95cc0a2a2a1eb6a258d023fdff9"
+    },
+    {
+      "bytes": 44806,
+      "path": "mutations.logs/P03.tests.json",
+      "sha256": "c438d6df6620bfacbaf4fdb633f30f7c00626fb6250c9f051162fbdca29f1668"
+    },
+    {
+      "bytes": 23880,
+      "path": "mutations.logs/P04.stderr.txt",
+      "sha256": "c5ecea9757abece935c6dd275a9fb1d487889ec3a2257a4bcb3214b3b8e31b9a"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/P04.stdout.txt",
+      "sha256": "0416ddcd5d1ea7f21b30132ce6d572c4a7fcb033cd2f49082d7351b83a2fb51e"
+    },
+    {
+      "bytes": 49367,
+      "path": "mutations.logs/P04.tests.json",
+      "sha256": "8a082244512f78255d51c54533d765cdd63d3c7c95574d38500ed7564141bf9b"
+    },
+    {
+      "bytes": 21461,
+      "path": "mutations.logs/P05.stderr.txt",
+      "sha256": "9f80b4e23170a677a48720f8cd21eb1fbfe5049c49dc5939b904d22cdf3c4b44"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/P05.stdout.txt",
+      "sha256": "6d052dcfb98685f683e113a76075ff56b8aef95cc0a2a2a1eb6a258d023fdff9"
+    },
+    {
+      "bytes": 45330,
+      "path": "mutations.logs/P05.tests.json",
+      "sha256": "f17122fce34d9923f35b7794ec84fefe2f1266bc9c7839548aa14bea2a26b86e"
+    },
+    {
+      "bytes": 24397,
+      "path": "mutations.logs/P06.stderr.txt",
+      "sha256": "9ae0ebcf00819b6ab9f5372e892d851b1c54f3fb5a7b16179160e9553bac8e12"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/P06.stdout.txt",
+      "sha256": "0ec5b3b935ab0556e097abe460dd447d79a1608293cee9e93af183454241e2b1"
+    },
+    {
+      "bytes": 50247,
+      "path": "mutations.logs/P06.tests.json",
+      "sha256": "74143a8bb45d91fac31b5f4516c3c153b5723b107bc539da8f6d5d6ed93a0188"
+    },
+    {
+      "bytes": 23970,
+      "path": "mutations.logs/P07.stderr.txt",
+      "sha256": "ea2d55a5e1bf456e264c7bec73387800fcb5fdd75509b6722eef05d989fcf123"
+    },
+    {
+      "bytes": 158,
+      "path": "mutations.logs/P07.stdout.txt",
+      "sha256": "0416ddcd5d1ea7f21b30132ce6d572c4a7fcb033cd2f49082d7351b83a2fb51e"
+    },
+    {
+      "bytes": 49299,
+      "path": "mutations.logs/P07.tests.json",
+      "sha256": "198d244fa6a31eb073fb1b29aa90004e37cb5ea2e8355f26a72a5e64e5850ea7"
+    },
+    {
+      "bytes": 19884,
+      "path": "mutations.logs/baseline.stderr.txt",
+      "sha256": "f75dc684da671a666cc34eb8aa5fec7861afaab4279d03cc8659d74636e39d4d"
+    },
+    {
+      "bytes": 155,
+      "path": "mutations.logs/baseline.stdout.txt",
+      "sha256": "d792fb57417a334e1968853c97797d89522986ff426c87c04fb3ac7302b45cf4"
+    },
+    {
+      "bytes": 42777,
+      "path": "mutations.logs/baseline.tests.json",
+      "sha256": "eab10d0630a43cfa8a1f2c65fb0d413d4495e7d13e7f712fe9835e9e5c9a54f8"
+    },
+    {
+      "bytes": 4248,
+      "path": "mutations.runtime.json",
+      "sha256": "20a74a92d3ca47625e2284bf9d30ba2d81a228686cd6e6c8beaca667f51c1f0a"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3023,
+      "path": "mutations.stdout.txt",
+      "sha256": "7e6ecb63560fd75f9cb56eb05d46f90f40aaf329445da9b67799dc0721851c75"
+    },
+    {
+      "bytes": 9374,
+      "path": "runner_isolation.json",
+      "sha256": "2665b5d3cf52142dda578dbc9ec3a0f1fa0a0545a754e3ebb0909f5f411fef9f"
+    },
+    {
+      "bytes": 165,
+      "path": "runner_isolation.logs/core_cached_bytecode.stderr.txt",
+      "sha256": "32e430a27073cd487d837f02b20cabd0e20f9d0cf1e2f36f31076cf9e1e26bf5"
+    },
+    {
+      "bytes": 153,
+      "path": "runner_isolation.logs/core_cached_bytecode.stdout.txt",
+      "sha256": "0d05bd85c4be1f2ed3625a73cb97a6f76b58016f4fd09d9cf0ff0e71923a2b14"
+    },
+    {
+      "bytes": 2676,
+      "path": "runner_isolation.logs/core_cached_bytecode.tests.json",
+      "sha256": "5b5fba2b99baee6537fada8437cf62f7f15573053f84768eaa25b3b2cdca0f86"
+    },
+    {
+      "bytes": 179,
+      "path": "runner_isolation.logs/helper_cached_bytecode.stderr.txt",
+      "sha256": "2e53d955edc1332290dbea2c23efcf28d99fa2c9a5e98bb7edf203a735b0c1d2"
+    },
+    {
+      "bytes": 153,
+      "path": "runner_isolation.logs/helper_cached_bytecode.stdout.txt",
+      "sha256": "0d05bd85c4be1f2ed3625a73cb97a6f76b58016f4fd09d9cf0ff0e71923a2b14"
+    },
+    {
+      "bytes": 3265,
+      "path": "runner_isolation.logs/helper_cached_bytecode.tests.json",
+      "sha256": "70ea538b209cbfaf1218ba277515b519dc1f2b5dc7e27704a6ff20f68eade8a4"
+    },
+    {
+      "bytes": 165,
+      "path": "runner_isolation.logs/root_stdlib_shadow.stderr.txt",
+      "sha256": "32e430a27073cd487d837f02b20cabd0e20f9d0cf1e2f36f31076cf9e1e26bf5"
+    },
+    {
+      "bytes": 153,
+      "path": "runner_isolation.logs/root_stdlib_shadow.stdout.txt",
+      "sha256": "0d05bd85c4be1f2ed3625a73cb97a6f76b58016f4fd09d9cf0ff0e71923a2b14"
+    },
+    {
+      "bytes": 2964,
+      "path": "runner_isolation.logs/root_stdlib_shadow.tests.json",
+      "sha256": "344ff87fd014c3bf3aab4a7102f7c97f59e5610c6c5b6e23d4257a93523d6c41"
+    },
+    {
+      "bytes": 165,
+      "path": "runner_isolation.logs/test_directory_stdlib_shadow.stderr.txt",
+      "sha256": "32e430a27073cd487d837f02b20cabd0e20f9d0cf1e2f36f31076cf9e1e26bf5"
+    },
+    {
+      "bytes": 153,
+      "path": "runner_isolation.logs/test_directory_stdlib_shadow.stdout.txt",
+      "sha256": "0d05bd85c4be1f2ed3625a73cb97a6f76b58016f4fd09d9cf0ff0e71923a2b14"
+    },
+    {
+      "bytes": 3006,
+      "path": "runner_isolation.logs/test_directory_stdlib_shadow.tests.json",
+      "sha256": "cbd8391f27330549866fdf4a3f9b36ef91af1624ea6d85cb11762b856a0c81d0"
+    },
+    {
+      "bytes": 1485,
+      "path": "runner_isolation.runtime.json",
+      "sha256": "8482e5087bb01f8f51520f4f9447e1b73d91c51cdd59339f4beb17a2ee8e99f6"
+    },
+    {
+      "bytes": 0,
+      "path": "runner_isolation.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 129,
+      "path": "runner_isolation.stdout.txt",
+      "sha256": "a5ae89392af0655d0d214853eef8be03f26523ddf5d7283ee572cd4e6ec0e363"
+    },
+    {
+      "bytes": 153726,
+      "path": "smoke.json",
+      "sha256": "de1738bb8eab0ca391fa445f14798f7345cecaba59d8248af87b9f904d81edd2"
+    },
+    {
+      "bytes": 4132,
+      "path": "synthetic_patterns.json",
+      "sha256": "7ae5080efa38ae0656326cdd82f4b25f51ace1297308ec186b8d7f540de3c219"
+    },
+    {
+      "bytes": 1483,
+      "path": "synthetic_patterns.runtime.json",
+      "sha256": "00518d169cdbdd11b0b4add0f55171b11b72c9957b18b9c6e8c3dc5dbef81e52"
+    },
+    {
+      "bytes": 0,
+      "path": "synthetic_patterns.stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 111,
+      "path": "synthetic_patterns.stdout.txt",
+      "sha256": "bc62a66459880c3be82b7bf0e079587538d393585fc9af880a9662688156d849"
+    },
+    {
+      "bytes": 42768,
+      "path": "tests.json",
+      "sha256": "9c36d7d5488aea45360aac489f6d0ca207ac992b0a2143df355442fe61d8f34d"
+    },
+    {
+      "bytes": 21591,
+      "path": "tests.runtime.json",
+      "sha256": "a1e51b9b97797bf9575b8b6fcf3c8895bf0886d461d6f0512fbf5c652396527e"
+    },
+    {
+      "bytes": 19884,
+      "path": "tests.stderr.txt",
+      "sha256": "78bbbd6eb201b261c606493cfb928bfbde6194fc68ca8c97777f6f09a4a56842"
+    },
+    {
+      "bytes": 155,
+      "path": "tests.stdout.txt",
+      "sha256": "d792fb57417a334e1968853c97797d89522986ff426c87c04fb3ac7302b45cf4"
+    }
+  ],
+  "execution_acceptance": "NOT YET ACCEPTED",
+  "execution_verified": false,
+  "failure": "one or more required reproduction stages did not validate",
+  "finished_at_utc": "2026-12-21T05:02:30.620836+00:00",
+  "input_inventory_after": [
+    {
+      "bytes": 5595,
+      "path": "baseline_probe.py",
+      "sha256": "4c5c36667d17b8cf44482d5a8b324f23c2418168a4edec1ca6fc9ccad15582d2"
+    },
+    {
+      "bytes": 4,
+      "path": "examples/fills_blank.jsonl",
+      "sha256": "499874d2d7401738884f105a329bd7f7a1919826deeff536eedfc90db95d3b35"
+    },
+    {
+      "bytes": 92,
+      "path": "examples/fills_duplicate_escaped.jsonl",
+      "sha256": "0199b88ceb6f33e7842327b6f516d580f8cc5f44b6471cff90d889d0bb906f63"
+    },
+    {
+      "bytes": 116,
+      "path": "examples/fills_duplicate_nested.jsonl",
+      "sha256": "2e802c5687d4adb15cd9227c7adeae2df72ce540d5bffec3525510138afc2ed1"
+    },
+    {
+      "bytes": 129,
+      "path": "examples/fills_duplicate_nested_escaped.jsonl",
+      "sha256": "48fd872a96f90db516e1a9413a8ab157b709016fa8a947602d7a5daaf43bccb2"
+    },
+    {
+      "bytes": 84,
+      "path": "examples/fills_duplicate_root.jsonl",
+      "sha256": "591284ede507f90bb1470afd04f08452a85cdaa2ce76814ff2e87e6586577a42"
+    },
+    {
+      "bytes": 0,
+      "path": "examples/fills_empty.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 271,
+      "path": "examples/fills_exact.jsonl",
+      "sha256": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c"
+    },
+    {
+      "bytes": 79,
+      "path": "examples/fills_float_tail_buy.jsonl",
+      "sha256": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa"
+    },
+    {
+      "bytes": 81,
+      "path": "examples/fills_float_tail_sell.jsonl",
+      "sha256": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d"
+    },
+    {
+      "bytes": 133,
+      "path": "examples/fills_late_invalid.jsonl",
+      "sha256": "6dedcf28589bfa47e0dfcf034cc749cc1c07b90bc4d96ffd9423ced5a65b218f"
+    },
+    {
+      "bytes": 156,
+      "path": "examples/fills_real_improvement.jsonl",
+      "sha256": "7fbf779ca375545b704dc443ebebbea03e5e9df33266b839ce90ff8165339d12"
+    },
+    {
+      "bytes": 45,
+      "path": "examples/quotes.csv",
+      "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+    },
+    {
+      "bytes": 48,
+      "path": "examples/quotes_bom.csv",
+      "sha256": "2eb8dc590f16739b88704c862a4e06371687565d14150c54dc1ac4dc04aedb8b"
+    },
+    {
+      "bytes": 32,
+      "path": "examples/quotes_duplicate_header.csv",
+      "sha256": "8a859e900a59868a2ea27478a98fc2c75a854b6e346d69ec66c09ee0d6c1ccdc"
+    },
+    {
+      "bytes": 0,
+      "path": "examples/quotes_empty.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 17,
+      "path": "examples/quotes_header_only.csv",
+      "sha256": "1dc6fbe9887e62e780f8513153d1d73e3dd4d86d235327590454427291589682"
+    },
+    {
+      "bytes": 49,
+      "path": "examples/quotes_reordered.csv",
+      "sha256": "e831dd6f72a05778586a5309fca0b6c6e28cdf1918b82a25395f082c92ccb339"
+    },
+    {
+      "bytes": 18340,
+      "path": "fill_gate.py",
+      "sha256": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d"
+    },
+    {
+      "bytes": 18365,
+      "path": "mutation.py",
+      "sha256": "8098758edf67fa06e4f780d134e803d72b9a59ea24c9cd354cf654bc530e5616"
+    },
+    {
+      "bytes": 14874,
+      "path": "reproduce.py",
+      "sha256": "1ac01bbde47a2325db8e0661494d4ee565dc351b10fc55291c4110b4fdd136ec"
+    },
+    {
+      "bytes": 7436,
+      "path": "runner_probe.py",
+      "sha256": "ecafaeb816ce47028cfb51745756eede664c563ce65ddb780711fa9dcd8c7cd4"
+    },
+    {
+      "bytes": 16993,
+      "path": "smoke.py",
+      "sha256": "04863883adb7945514688ec9a2ef1627a701e97938643f088f3d29768e2ddef0"
+    },
+    {
+      "bytes": 15808,
+      "path": "test_runner.py",
+      "sha256": "39c119111fe4548a60c7a4ee57e35d4ddb2bd31e6453ab268d983b7d5bc9f7b1"
+    },
+    {
+      "bytes": 20012,
+      "path": "tests/test_core.py",
+      "sha256": "cde65dfd22bc269054ffa35a2475f5ea1dc44f55c2989e7068f5aa7676e90e93"
+    },
+    {
+      "bytes": 26795,
+      "path": "tests/test_independent.py",
+      "sha256": "dd7d159280fada28bacf6b2b3135a6d66a191f1930f035d7cf62d380b5fe4e41"
+    }
+  ],
+  "input_inventory_before": [
+    {
+      "bytes": 5595,
+      "path": "baseline_probe.py",
+      "sha256": "4c5c36667d17b8cf44482d5a8b324f23c2418168a4edec1ca6fc9ccad15582d2"
+    },
+    {
+      "bytes": 4,
+      "path": "examples/fills_blank.jsonl",
+      "sha256": "499874d2d7401738884f105a329bd7f7a1919826deeff536eedfc90db95d3b35"
+    },
+    {
+      "bytes": 92,
+      "path": "examples/fills_duplicate_escaped.jsonl",
+      "sha256": "0199b88ceb6f33e7842327b6f516d580f8cc5f44b6471cff90d889d0bb906f63"
+    },
+    {
+      "bytes": 116,
+      "path": "examples/fills_duplicate_nested.jsonl",
+      "sha256": "2e802c5687d4adb15cd9227c7adeae2df72ce540d5bffec3525510138afc2ed1"
+    },
+    {
+      "bytes": 129,
+      "path": "examples/fills_duplicate_nested_escaped.jsonl",
+      "sha256": "48fd872a96f90db516e1a9413a8ab157b709016fa8a947602d7a5daaf43bccb2"
+    },
+    {
+      "bytes": 84,
+      "path": "examples/fills_duplicate_root.jsonl",
+      "sha256": "591284ede507f90bb1470afd04f08452a85cdaa2ce76814ff2e87e6586577a42"
+    },
+    {
+      "bytes": 0,
+      "path": "examples/fills_empty.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 271,
+      "path": "examples/fills_exact.jsonl",
+      "sha256": "ce73519fde7820352996ca9612b9f273478a64902a3c4482d9dea3d6e538ec4c"
+    },
+    {
+      "bytes": 79,
+      "path": "examples/fills_float_tail_buy.jsonl",
+      "sha256": "14b89b43299f97e7f7f177534c1ab006102b24abf480301f3ce0006e60c852aa"
+    },
+    {
+      "bytes": 81,
+      "path": "examples/fills_float_tail_sell.jsonl",
+      "sha256": "ece168144063a5e2782639d3dd8646ec3326f7e862e9387bf574e44c114a994d"
+    },
+    {
+      "bytes": 133,
+      "path": "examples/fills_late_invalid.jsonl",
+      "sha256": "6dedcf28589bfa47e0dfcf034cc749cc1c07b90bc4d96ffd9423ced5a65b218f"
+    },
+    {
+      "bytes": 156,
+      "path": "examples/fills_real_improvement.jsonl",
+      "sha256": "7fbf779ca375545b704dc443ebebbea03e5e9df33266b839ce90ff8165339d12"
+    },
+    {
+      "bytes": 45,
+      "path": "examples/quotes.csv",
+      "sha256": "11794086a2ed09a097adb17c5527f25e6ab7e90400ee8d342913198c03872560"
+    },
+    {
+      "bytes": 48,
+      "path": "examples/quotes_bom.csv",
+      "sha256": "2eb8dc590f16739b88704c862a4e06371687565d14150c54dc1ac4dc04aedb8b"
+    },
+    {
+      "bytes": 32,
+      "path": "examples/quotes_duplicate_header.csv",
+      "sha256": "8a859e900a59868a2ea27478a98fc2c75a854b6e346d69ec66c09ee0d6c1ccdc"
+    },
+    {
+      "bytes": 0,
+      "path": "examples/quotes_empty.csv",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 17,
+      "path": "examples/quotes_header_only.csv",
+      "sha256": "1dc6fbe9887e62e780f8513153d1d73e3dd4d86d235327590454427291589682"
+    },
+    {
+      "bytes": 49,
+      "path": "examples/quotes_reordered.csv",
+      "sha256": "e831dd6f72a05778586a5309fca0b6c6e28cdf1918b82a25395f082c92ccb339"
+    },
+    {
+      "bytes": 18340,
+      "path": "fill_gate.py",
+      "sha256": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d"
+    },
+    {
+      "bytes": 18365,
+      "path": "mutation.py",
+      "sha256": "8098758edf67fa06e4f780d134e803d72b9a59ea24c9cd354cf654bc530e5616"
+    },
+    {
+      "bytes": 14874,
+      "path": "reproduce.py",
+      "sha256": "1ac01bbde47a2325db8e0661494d4ee565dc351b10fc55291c4110b4fdd136ec"
+    },
+    {
+      "bytes": 7436,
+      "path": "runner_probe.py",
+      "sha256": "ecafaeb816ce47028cfb51745756eede664c563ce65ddb780711fa9dcd8c7cd4"
+    },
+    {
+      "bytes": 16993,
+      "path": "smoke.py",
+      "sha256": "04863883adb7945514688ec9a2ef1627a701e97938643f088f3d29768e2ddef0"
+    },
+    {
+      "bytes": 15808,
+      "path": "test_runner.py",
+      "sha256": "39c119111fe4548a60c7a4ee57e35d4ddb2bd31e6453ab268d983b7d5bc9f7b1"
+    },
+    {
+      "bytes": 20012,
+      "path": "tests/test_core.py",
+      "sha256": "cde65dfd22bc269054ffa35a2475f5ea1dc44f55c2989e7068f5aa7676e90e93"
+    },
+    {
+      "bytes": 26795,
+      "path": "tests/test_independent.py",
+      "sha256": "dd7d159280fada28bacf6b2b3135a6d66a191f1930f035d7cf62d380b5fe4e41"
+    }
+  ],
+  "inputs_unchanged": true,
+  "limitations": [
+    "New standalone implementation. No candidate ZIP or historical v1.x source was supplied; backward compatibility with such an implementation is NOT YET ACCEPTED.",
+    "Local price-policy consistency does not authenticate quotes, establish real execution, or prove trace completeness.",
+    "A bounded float64 allowance is a declared numerical policy, not proof that a decimal difference originated in floating-point rounding.",
+    "Source-only runner isolation and input snapshots were checked locally. This is not a general OS sandbox or a guarantee about future pathname contents.",
+    "Mutation evidence covers the enumerated changes only; syntax/import errors, runtime errors and timeouts are never counted as killed mutants."
+  ],
+  "offline": true,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "schema": "fill-gate/reproduction-evidence/v1",
+  "stage_count": 5,
+  "staged_inputs_unchanged": true,
+  "stages": [
+    {
+      "portable_command": "python3 -I -B test_runner.py --output OUTPUT/tests.json",
+      "report_file": "tests.json",
+      "report_sha256": "9c36d7d5488aea45360aac489f6d0ca207ac992b0a2143df355442fe61d8f34d",
+      "runtime": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/fill-gate-reproduce-2a0yo5m7/source/test_runner.py",
+          "--output",
+          "/workspace/scratch/afe9ee0603ee/fill-gate-reproduction-initial/tests.json"
+        ],
+        "cwd": "/tmp/fill-gate-reproduce-2a0yo5m7/source",
+        "duration_seconds": 1.02229,
+        "finished_at_utc": "2026-12-21T05:01:49.077996+00:00",
+        "returncode": 0,
+        "started_at_utc": "2026-12-21T05:01:48.055703+00:00",
+        "stderr": "test_directory_is_not_input (test_core.LocalSnapshotTests.test_directory_is_not_input) ... ok\ntest_fifo_is_rejected_without_waiting_for_writer (test_core.LocalSnapshotTests.test_fifo_is_rejected_without_waiting_for_writer) ... ok\ntest_file_changed_during_read_rejected (test_core.LocalSnapshotTests.test_file_changed_during_read_rejected) ... ok\ntest_file_replaced_during_read_rejected (test_core.LocalSnapshotTests.test_file_replaced_during_read_rejected) ... ok\ntest_final_symlink_input_is_rejected (test_core.LocalSnapshotTests.test_final_symlink_input_is_rejected) ... ok\ntest_invalid_utf8_is_error (test_core.LocalSnapshotTests.test_invalid_utf8_is_error) ... ok\ntest_missing_input_is_error (test_core.LocalSnapshotTests.test_missing_input_is_error) ... ok\ntest_oversized_file_rejected (test_core.LocalSnapshotTests.test_oversized_file_rejected) ... ok\ntest_report_hash_is_of_exact_bytes_including_bom (test_core.LocalSnapshotTests.test_report_hash_is_of_exact_bytes_including_bom) ... ok\ntest_ambient_decimal_context_cannot_round_away_difference (test_core.NumericPolicyTests.test_ambient_decimal_context_cannot_round_away_difference) ... ok\ntest_entire_ulp_band_must_fit_cap (test_core.NumericPolicyTests.test_entire_ulp_band_must_fit_cap) ... ok\ntest_evaluate_does_not_modify_supplied_records (test_core.NumericPolicyTests.test_evaluate_does_not_modify_supplied_records) ... ok\ntest_exact_buy (test_core.NumericPolicyTests.test_exact_buy) ... ok\ntest_exact_cap_boundary_is_inclusive (test_core.NumericPolicyTests.test_exact_cap_boundary_is_inclusive) ... ok\ntest_exact_sell (test_core.NumericPolicyTests.test_exact_sell) ... ok\ntest_explicit_float64_noise_policy (test_core.NumericPolicyTests.test_explicit_float64_noise_policy) ... ok\ntest_large_integer_ulp_cannot_hide_unit_improvement (test_core.NumericPolicyTests.test_large_integer_ulp_cannot_hide_unit_improvement) ... ok\ntest_noise_default_is_unresolved_not_violation (test_core.NumericPolicyTests.test_noise_default_is_unresolved_not_violation) ... ok\ntest_nonzero_tolerance_is_reported (test_core.NumericPolicyTests.test_nonzero_tolerance_is_reported) ... ok\ntest_overflow_cannot_produce_infinite_tolerance (test_core.NumericPolicyTests.test_overflow_cannot_produce_infinite_tolerance) ... ok\ntest_policy_arguments_are_validated (test_core.NumericPolicyTests.test_policy_arguments_are_validated) ... ok\ntest_real_violation_takes_precedence_over_ambiguity (test_core.NumericPolicyTests.test_real_violation_takes_precedence_over_ambiguity) ... ok\ntest_report_never_certifies_execution_or_completeness (test_core.NumericPolicyTests.test_report_never_certifies_execution_or_completeness) ... ok\ntest_strict_policy_preserves_exact_difference (test_core.NumericPolicyTests.test_strict_policy_preserves_exact_difference) ... ok\ntest_subnormal_cannot_hide_relative_improvement (test_core.NumericPolicyTests.test_subnormal_cannot_hide_relative_improvement) ... ok\ntest_tolerance_has_exact_upper_boundary (test_core.NumericPolicyTests.test_tolerance_has_exact_upper_boundary) ... ok\ntest_tolerance_is_inclusive_both_sides (test_core.NumericPolicyTests.test_tolerance_is_inclusive_both_sides) ... ok\ntest_underflow_cannot_hide_relative_improvement (test_core.NumericPolicyTests.test_underflow_cannot_hide_relative_improvement) ... ok\ntest_worse_prices_are_consistent_with_declared_model (test_core.NumericPolicyTests.test_worse_prices_are_consistent_with_declared_model) ... ok\ntest_zero_roundoff_cap_disables_heuristic (test_core.NumericPolicyTests.test_zero_roundoff_cap_disables_heuristic) ... ok\ntest_blank_unknown_or_missing_headers (test_core.StrictInputTests.test_blank_unknown_or_missing_headers) ... ok\ntest_boolean_or_zero_fill_price_rejected (test_core.StrictInputTests.test_boolean_or_zero_fill_price_rejected) ... ok\ntest_decimal_limits (test_core.StrictInputTests.test_decimal_limits) ... ok\ntest_direct_api_duplicate_fill_ids_rejected (test_core.StrictInputTests.test_direct_api_duplicate_fill_ids_rejected) ... ok\ntest_direct_api_empty_datasets_rejected (test_core.StrictInputTests.test_direct_api_empty_datasets_rejected) ... ok\ntest_direct_api_revalidates_ids_and_types (test_core.StrictInputTests.test_direct_api_revalidates_ids_and_types) ... ok\ntest_duplicate_fill_id_rejected (test_core.StrictInputTests.test_duplicate_fill_id_rejected) ... ok\ntest_duplicate_normalized_header_rejected_before_dict (test_core.StrictInputTests.test_duplicate_normalized_header_rejected_before_dict) ... ok\ntest_duplicate_quote_id_rejected (test_core.StrictInputTests.test_duplicate_quote_id_rejected) ... ok\ntest_duplicated_price_rejected_instead_of_last_wins (test_core.StrictInputTests.test_duplicated_price_rejected_instead_of_last_wins) ... ok\ntest_empty_fill_file_never_checked (test_core.StrictInputTests.test_empty_fill_file_never_checked) ... ok\ntest_empty_quote_file_never_checked (test_core.StrictInputTests.test_empty_quote_file_never_checked) ... ok\ntest_initial_csv_bom_is_consumed (test_core.StrictInputTests.test_initial_csv_bom_is_consumed) ... ok\ntest_invalid_identifier_is_not_normalized_into_another (test_core.StrictInputTests.test_invalid_identifier_is_not_normalized_into_another) ... ok\ntest_json_brackets_inside_strings_do_not_count_as_depth (test_core.StrictInputTests.test_json_brackets_inside_strings_do_not_count_as_depth) ... ok\ntest_json_depth_bounded (test_core.StrictInputTests.test_json_depth_bounded) ... ok\ntest_json_line_limit (test_core.StrictInputTests.test_json_line_limit) ... ok\ntest_json_nonfinite_numbers_rejected (test_core.StrictInputTests.test_json_nonfinite_numbers_rejected) ... ok\ntest_json_trailing_document_rejected (test_core.StrictInputTests.test_json_trailing_document_rejected) ... ok\ntest_json_unpaired_surrogate_rejected (test_core.StrictInputTests.test_json_unpaired_surrogate_rejected) ... ok\ntest_malformed_csv_quote_rejected (test_core.StrictInputTests.test_malformed_csv_quote_rejected) ... ok\ntest_metadata_cannot_set_policy_or_assert_execution (test_core.StrictInputTests.test_metadata_cannot_set_policy_or_assert_execution) ... ok\ntest_metadata_must_be_object (test_core.StrictInputTests.test_metadata_must_be_object) ... ok\ntest_nested_duplicate_in_array_rejected (test_core.StrictInputTests.test_nested_duplicate_in_array_rejected) ... ok\ntest_numbers_remain_exact_lexemes (test_core.StrictInputTests.test_numbers_remain_exact_lexemes) ... ok\ntest_reordered_normalized_headers (test_core.StrictInputTests.test_reordered_normalized_headers) ... ok\ntest_row_width_mismatch_is_not_silent (test_core.StrictInputTests.test_row_width_mismatch_is_not_silent) ... ok\ntest_same_field_in_distinct_objects_is_normal (test_core.StrictInputTests.test_same_field_in_distinct_objects_is_normal) ... ok\ntest_unicode_escape_alias_is_duplicate (test_core.StrictInputTests.test_unicode_escape_alias_is_duplicate) ... ok\ntest_unknown_quote_is_not_skipped (test_core.StrictInputTests.test_unknown_quote_is_not_skipped) ... ok\ntest_untrusted_fill_cannot_set_policy (test_core.StrictInputTests.test_untrusted_fill_cannot_set_policy) ... ok\ntest_zero_bid_allowed_but_ask_must_be_positive (test_core.StrictInputTests.test_zero_bid_allowed_but_ask_must_be_positive) ... ok\ntest_68_actual_cli_accepts_initial_bom_and_exact_price (test_independent.IndependentCLITests.test_68_actual_cli_accepts_initial_bom_and_exact_price) ... ok\ntest_69_actual_cli_default_noise_is_unaccepted_not_success (test_independent.IndependentCLITests.test_69_actual_cli_default_noise_is_unaccepted_not_success) ... ok\ntest_70_actual_cli_strict_noise_is_reported_as_improvement (test_independent.IndependentCLITests.test_70_actual_cli_strict_noise_is_reported_as_improvement) ... ok\ntest_71_actual_cli_explicit_float64_roundoff_allowance (test_independent.IndependentCLITests.test_71_actual_cli_explicit_float64_roundoff_allowance) ... ok\ntest_72_actual_cli_genuine_subtick_improvement_is_rejected (test_independent.IndependentCLITests.test_72_actual_cli_genuine_subtick_improvement_is_rejected) ... ok\ntest_73_actual_cli_duplicate_json_field_does_not_survive (test_independent.IndependentCLITests.test_73_actual_cli_duplicate_json_field_does_not_survive) ... ok\ntest_74_actual_cli_duplicate_header_does_not_survive (test_independent.IndependentCLITests.test_74_actual_cli_duplicate_header_does_not_survive) ... ok\ntest_75_actual_cli_late_bad_record_cannot_print_accepted_result (test_independent.IndependentCLITests.test_75_actual_cli_late_bad_record_cannot_print_accepted_result) ... ok\ntest_76_actual_cli_late_short_csv_row_is_an_input_error (test_independent.IndependentCLITests.test_76_actual_cli_late_short_csv_row_is_an_input_error) ... ok\ntest_77_actual_cli_invalid_utf8_fails_without_traceback (test_independent.IndependentCLITests.test_77_actual_cli_invalid_utf8_fails_without_traceback) ... ok\ntest_78_actual_cli_unknown_quote_reference_fails (test_independent.IndependentCLITests.test_78_actual_cli_unknown_quote_reference_fails) ... ok\ntest_79_actual_cli_empty_datasets_do_not_succeed (test_independent.IndependentCLITests.test_79_actual_cli_empty_datasets_do_not_succeed) ... ok\ntest_80_isolated_cli_ignores_shadow_modules_in_input_directory (test_independent.IndependentCLITests.test_80_isolated_cli_ignores_shadow_modules_in_input_directory) ... ok\ntest_01_decimal_quote_equality_is_exact (test_independent.IndependentNumericTests.test_01_decimal_quote_equality_is_exact) ... ok\ntest_02_unquoted_json_decimal_does_not_become_binary_float (test_independent.IndependentNumericTests.test_02_unquoted_json_decimal_does_not_become_binary_float) ... ok\ntest_03_float_tail_is_ambiguous_by_default_not_verified_equal (test_independent.IndependentNumericTests.test_03_float_tail_is_ambiguous_by_default_not_verified_equal) ... ok\ntest_04_float_tail_explicit_strict_policy_is_a_real_decimal_delta (test_independent.IndependentNumericTests.test_04_float_tail_explicit_strict_policy_is_a_real_decimal_delta) ... ok\ntest_05_float_tail_allowance_requires_explicit_float64_policy (test_independent.IndependentNumericTests.test_05_float_tail_allowance_requires_explicit_float64_policy) ... ok\ntest_06_sell_float_tail_has_correct_direction (test_independent.IndependentNumericTests.test_06_sell_float_tail_has_correct_direction) ... ok\ntest_07_real_buy_subtick_improvement_is_never_rounded_to_quote_tick (test_independent.IndependentNumericTests.test_07_real_buy_subtick_improvement_is_never_rounded_to_quote_tick) ... ok\ntest_08_real_sell_subtick_improvement_is_not_erased (test_independent.IndependentNumericTests.test_08_real_sell_subtick_improvement_is_not_erased) ... ok\ntest_09_price_movement_in_opposite_direction_is_not_improvement (test_independent.IndependentNumericTests.test_09_price_movement_in_opposite_direction_is_not_improvement) ... ok\ntest_10_max_roundoff_is_not_an_economic_absolute_epsilon (test_independent.IndependentNumericTests.test_10_max_roundoff_is_not_an_economic_absolute_epsilon) ... ok\ntest_11_zero_max_roundoff_disables_numeric_forgiveness (test_independent.IndependentNumericTests.test_11_zero_max_roundoff_disables_numeric_forgiveness) ... ok\ntest_12_full_ulp_bound_must_fit_cap_without_clamping (test_independent.IndependentNumericTests.test_12_full_ulp_bound_must_fit_cap_without_clamping) ... ok\ntest_13_four_ulp_boundary_is_inclusive_when_cap_allows_it (test_independent.IndependentNumericTests.test_13_four_ulp_boundary_is_inclusive_when_cap_allows_it) ... ok\ntest_14_delta_just_outside_four_ulps_is_not_rounded_back_inside (test_independent.IndependentNumericTests.test_14_delta_just_outside_four_ulps_is_not_rounded_back_inside) ... ok\ntest_15_binary_exponent_boundary_uses_both_operand_ulps (test_independent.IndependentNumericTests.test_15_binary_exponent_boundary_uses_both_operand_ulps) ... ok\ntest_16_large_price_ulp_cannot_hide_a_whole_unit_improvement (test_independent.IndependentNumericTests.test_16_large_price_ulp_cannot_hide_a_whole_unit_improvement) ... ok\ntest_17_decimal_subtraction_cannot_lose_small_delta_at_huge_magnitude (test_independent.IndependentNumericTests.test_17_decimal_subtraction_cannot_lose_small_delta_at_huge_magnitude) ... ok\ntest_18_exact_arithmetic_does_not_depend_on_callers_decimal_context (test_independent.IndependentNumericTests.test_18_exact_arithmetic_does_not_depend_on_callers_decimal_context) ... ok\ntest_19_float_overflow_cannot_create_infinite_allowance (test_independent.IndependentNumericTests.test_19_float_overflow_cannot_create_infinite_allowance) ... ok\ntest_20_float_underflow_cannot_forgive_half_the_price (test_independent.IndependentNumericTests.test_20_float_underflow_cannot_forgive_half_the_price) ... ok\ntest_21_positive_subnormal_operands_cannot_forgive_half_the_price (test_independent.IndependentNumericTests.test_21_positive_subnormal_operands_cannot_forgive_half_the_price) ... ok\ntest_22_real_tiny_scale_improvement_exceeds_machine_noise (test_independent.IndependentNumericTests.test_22_real_tiny_scale_improvement_exceeds_machine_noise) ... ok\ntest_23_explicit_tolerance_boundary_is_exact (test_independent.IndependentNumericTests.test_23_explicit_tolerance_boundary_is_exact) ... ok\ntest_24_delta_just_beyond_tolerance_is_not_hidden_by_decimal_context (test_independent.IndependentNumericTests.test_24_delta_just_beyond_tolerance_is_not_hidden_by_decimal_context) ... ok\ntest_25_numeric_uncertainty_is_applied_to_residual_above_tolerance (test_independent.IndependentNumericTests.test_25_numeric_uncertainty_is_applied_to_residual_above_tolerance) ... ok\ntest_26_real_violation_has_precedence_over_ambiguity (test_independent.IndependentNumericTests.test_26_real_violation_has_precedence_over_ambiguity) ... ok\ntest_27_metadata_cannot_override_numeric_policy_or_tolerance (test_independent.IndependentNumericTests.test_27_metadata_cannot_override_numeric_policy_or_tolerance) ... ok\ntest_28_metadata_cannot_promote_an_ambiguous_default (test_independent.IndependentNumericTests.test_28_metadata_cannot_promote_an_ambiguous_default) ... ok\ntest_29_bad_tolerance_and_roundoff_policy_values_fail_closed (test_independent.IndependentNumericTests.test_29_bad_tolerance_and_roundoff_policy_values_fail_closed) ... ok\ntest_30_initial_utf8_bom_csv_is_accepted (test_independent.IndependentParserTests.test_30_initial_utf8_bom_csv_is_accepted) ... ok\ntest_31_reordered_quoted_headers_and_crlf_are_supported (test_independent.IndependentParserTests.test_31_reordered_quoted_headers_and_crlf_are_supported) ... ok\ntest_32_exact_duplicate_header_is_not_last_wins (test_independent.IndependentParserTests.test_32_exact_duplicate_header_is_not_last_wins) ... ok\ntest_33_duplicate_header_after_whitespace_normalization_rejected (test_independent.IndependentParserTests.test_33_duplicate_header_after_whitespace_normalization_rejected) ... ok\ntest_34_blank_unknown_and_missing_headers_rejected (test_independent.IndependentParserTests.test_34_blank_unknown_and_missing_headers_rejected) ... ok\ntest_35_noninitial_bom_is_not_silently_removed_from_header (test_independent.IndependentParserTests.test_35_noninitial_bom_is_not_silently_removed_from_header) ... ok\ntest_36_second_bom_is_not_accepted_as_another_signature (test_independent.IndependentParserTests.test_36_second_bom_is_not_accepted_as_another_signature) ... ok\ntest_37_empty_and_bom_only_quote_data_rejected (test_independent.IndependentParserTests.test_37_empty_and_bom_only_quote_data_rejected) ... ok\ntest_38_every_csv_row_has_exact_header_width (test_independent.IndependentParserTests.test_38_every_csv_row_has_exact_header_width) ... ok\ntest_39_late_malformed_csv_row_invalidates_entire_dataset (test_independent.IndependentParserTests.test_39_late_malformed_csv_row_invalidates_entire_dataset) ... ok\ntest_40_unclosed_csv_quotation_rejected (test_independent.IndependentParserTests.test_40_unclosed_csv_quotation_rejected) ... ok\ntest_41_duplicate_quote_identifiers_rejected (test_independent.IndependentParserTests.test_41_duplicate_quote_identifiers_rejected) ... ok\ntest_42_crossed_and_invalid_quotes_rejected (test_independent.IndependentParserTests.test_42_crossed_and_invalid_quotes_rejected) ... ok\ntest_43_zero_bid_is_allowed_but_price_and_ask_must_be_positive (test_independent.IndependentParserTests.test_43_zero_bid_is_allowed_but_price_and_ask_must_be_positive) ... ok\ntest_44_top_level_duplicate_json_key_rejected (test_independent.IndependentParserTests.test_44_top_level_duplicate_json_key_rejected) ... ok\ntest_45_nested_duplicate_json_key_rejected (test_independent.IndependentParserTests.test_45_nested_duplicate_json_key_rejected) ... ok\ntest_46_duplicate_keys_inside_array_objects_rejected (test_independent.IndependentParserTests.test_46_duplicate_keys_inside_array_objects_rejected) ... ok\ntest_47_escaped_json_key_alias_counts_as_duplicate (test_independent.IndependentParserTests.test_47_escaped_json_key_alias_counts_as_duplicate) ... ok\ntest_48_same_key_in_different_objects_is_valid (test_independent.IndependentParserTests.test_48_same_key_in_different_objects_is_valid) ... ok\ntest_49_fill_entry_uses_strict_duplicate_decoder (test_independent.IndependentParserTests.test_49_fill_entry_uses_strict_duplicate_decoder) ... ok\ntest_50_unused_metadata_cannot_hide_duplicate_fields (test_independent.IndependentParserTests.test_50_unused_metadata_cannot_hide_duplicate_fields) ... ok\ntest_51_metadata_nested_array_and_escaped_duplicate_rejected (test_independent.IndependentParserTests.test_51_metadata_nested_array_and_escaped_duplicate_rejected) ... ok\ntest_52_nonfinite_json_constants_rejected_even_in_metadata (test_independent.IndependentParserTests.test_52_nonfinite_json_constants_rejected_even_in_metadata) ... ok\ntest_53_invalid_price_types_and_nonfinite_strings_rejected (test_independent.IndependentParserTests.test_53_invalid_price_types_and_nonfinite_strings_rejected) ... ok\ntest_54_duplicate_fill_ids_rejected (test_independent.IndependentParserTests.test_54_duplicate_fill_ids_rejected) ... ok\ntest_55_unknown_quote_reference_rejected (test_independent.IndependentParserTests.test_55_unknown_quote_reference_rejected) ... ok\ntest_56_exact_side_enum_is_enforced (test_independent.IndependentParserTests.test_56_exact_side_enum_is_enforced) ... ok\ntest_57_unknown_fields_and_nonobject_metadata_rejected (test_independent.IndependentParserTests.test_57_unknown_fields_and_nonobject_metadata_rejected) ... ok\ntest_58_required_fill_fields_cannot_be_absent (test_independent.IndependentParserTests.test_58_required_fill_fields_cannot_be_absent) ... ok\ntest_59_empty_fill_dataset_rejected (test_independent.IndependentParserTests.test_59_empty_fill_dataset_rejected) ... ok\ntest_60_late_malformed_jsonl_record_invalidates_all_records (test_independent.IndependentParserTests.test_60_late_malformed_jsonl_record_invalidates_all_records) ... ok\ntest_61_jsonl_objects_cannot_be_replaced_with_arrays_or_scalars (test_independent.IndependentParserTests.test_61_jsonl_objects_cannot_be_replaced_with_arrays_or_scalars) ... ok\ntest_62_oversized_decimal_token_rejected (test_independent.IndependentParserTests.test_62_oversized_decimal_token_rejected) ... ok\ntest_63_oversized_raw_json_numeric_token_rejected (test_independent.IndependentParserTests.test_63_oversized_raw_json_numeric_token_rejected) ... ok\ntest_64_excessive_nesting_rejected_before_runtime_recursion_failure (test_independent.IndependentParserTests.test_64_excessive_nesting_rejected_before_runtime_recursion_failure) ... ok\ntest_65_oversized_jsonl_line_rejected (test_independent.IndependentParserTests.test_65_oversized_jsonl_line_rejected) ... ok\ntest_66_line_limit_counts_utf8_bytes_not_just_python_characters (test_independent.IndependentParserTests.test_66_line_limit_counts_utf8_bytes_not_just_python_characters) ... ok\ntest_67_total_input_limit_is_enforced (test_independent.IndependentParserTests.test_67_total_input_limit_is_enforced) ... ok\n\n----------------------------------------------------------------------\nRan 142 tests in 0.821s\n\nOK\n",
+        "stderr_bytes": 19884,
+        "stderr_file": "tests.stderr.txt",
+        "stderr_sha256": "78bbbd6eb201b261c606493cfb928bfbde6194fc68ca8c97777f6f09a4a56842",
+        "stdout": "FILL_GATE_TEST_RESULT {\"assertion_failures\": 0, \"inputs_unchanged\": true, \"runtime_errors\": 0, \"skipped\": 0, \"status\": \"TESTS_VERIFIED\", \"tests_run\": 142}\n",
+        "stdout_bytes": 155,
+        "stdout_file": "tests.stdout.txt",
+        "stdout_sha256": "d792fb57417a334e1968853c97797d89522986ff426c87c04fb3ac7302b45cf4",
+        "timed_out": false,
+        "timeout_seconds": 180
+      },
+      "stage": "tests",
+      "validated": true,
+      "validated_result": {
+        "assertion_failures": 0,
+        "runtime_errors": 0,
+        "skipped": 0,
+        "suite_sha256": "4787aa3b11d4efe57ce2851e61464ece8a89be7394c9433ed5469495290eac58",
+        "tests_run": 142
+      }
+    },
+    {
+      "portable_command": "python3 -I -B runner_probe.py --output OUTPUT/runner_isolation.json",
+      "report_file": "runner_isolation.json",
+      "report_sha256": "2665b5d3cf52142dda578dbc9ec3a0f1fa0a0545a754e3ebb0909f5f411fef9f",
+      "runtime": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/fill-gate-reproduce-2a0yo5m7/source/runner_probe.py",
+          "--output",
+          "/workspace/scratch/afe9ee0603ee/fill-gate-reproduction-initial/runner_isolation.json"
+        ],
+        "cwd": "/tmp/fill-gate-reproduce-2a0yo5m7/source",
+        "duration_seconds": 0.566725,
+        "finished_at_utc": "2026-12-21T05:01:49.646742+00:00",
+        "returncode": 0,
+        "started_at_utc": "2026-12-21T05:01:49.080021+00:00",
+        "stderr": "",
+        "stderr_bytes": 0,
+        "stderr_file": "runner_isolation.stderr.txt",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "{\"status\": \"RUNNER_ISOLATION_VERIFIED\", \"cases_total\": 4, \"cases_verified\": 4, \"all_checks_met\": true, \"inputs_unchanged\": true}\n",
+        "stdout_bytes": 129,
+        "stdout_file": "runner_isolation.stdout.txt",
+        "stdout_sha256": "a5ae89392af0655d0d214853eef8be03f26523ddf5d7283ee572cd4e6ec0e363",
+        "timed_out": false,
+        "timeout_seconds": 180
+      },
+      "stage": "runner_isolation",
+      "validated": true,
+      "validated_result": {
+        "cases_total": 4,
+        "cases_verified": 4,
+        "scope": "runner"
+      }
+    },
+    {
+      "portable_command": "python3 -I -B smoke.py --out OUTPUT/smoke.json",
+      "report_file": "smoke.json",
+      "report_sha256": "de1738bb8eab0ca391fa445f14798f7345cecaba59d8248af87b9f904d81edd2",
+      "runtime": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/fill-gate-reproduce-2a0yo5m7/source/smoke.py",
+          "--out",
+          "/workspace/scratch/afe9ee0603ee/fill-gate-reproduction-initial/smoke.json"
+        ],
+        "cwd": "/tmp/fill-gate-reproduce-2a0yo5m7/source",
+        "duration_seconds": 0.966756,
+        "finished_at_utc": "2026-12-21T05:01:50.614721+00:00",
+        "returncode": 0,
+        "started_at_utc": "2026-12-21T05:01:49.647975+00:00",
+        "stderr": "",
+        "stderr_bytes": 0,
+        "stderr_file": "cli_smoke.stderr.txt",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "{\n  \"all_expectations_met\": true,\n  \"cases_total\": 22,\n  \"cases_verified\": 22,\n  \"evidence_file\": \"/workspace/scratch/afe9ee0603ee/fill-gate-reproduction-initial/smoke.json\",\n  \"evidence_sha256\": \"de1738bb8eab0ca391fa445f14798f7345cecaba59d8248af87b9f904d81edd2\",\n  \"execution_verified\": false,\n  \"status\": \"LOCAL_SMOKE_VERIFIED\",\n  \"trace_complete\": false\n}\n",
+        "stdout_bytes": 359,
+        "stdout_file": "cli_smoke.stdout.txt",
+        "stdout_sha256": "0cc1b9eade25993d57c881d48bf1ed69e7f1df4b2cbc15fc54c14fabb57d0c97",
+        "timed_out": false,
+        "timeout_seconds": 180
+      },
+      "stage": "cli_smoke",
+      "validated": true,
+      "validated_result": {
+        "cases_total": 22,
+        "cases_verified": 22,
+        "scope": "smoke"
+      }
+    },
+    {
+      "portable_command": "python3 -I -B baseline_probe.py --output OUTPUT/synthetic_patterns.json",
+      "report_file": "synthetic_patterns.json",
+      "report_sha256": "7ae5080efa38ae0656326cdd82f4b25f51ace1297308ec186b8d7f540de3c219",
+      "runtime": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/fill-gate-reproduce-2a0yo5m7/source/baseline_probe.py",
+          "--output",
+          "/workspace/scratch/afe9ee0603ee/fill-gate-reproduction-initial/synthetic_patterns.json"
+        ],
+        "cwd": "/tmp/fill-gate-reproduce-2a0yo5m7/source",
+        "duration_seconds": 0.164419,
+        "finished_at_utc": "2026-12-21T05:01:50.782001+00:00",
+        "returncode": 0,
+        "started_at_utc": "2026-12-21T05:01:50.617592+00:00",
+        "stderr": "",
+        "stderr_bytes": 0,
+        "stderr_file": "synthetic_patterns.stderr.txt",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "{\"status\": \"SYNTHETIC_PATTERNS_OBSERVED\", \"cases_total\": 4, \"cases_verified\": 4, \"all_expectations_met\": true}\n",
+        "stdout_bytes": 111,
+        "stdout_file": "synthetic_patterns.stdout.txt",
+        "stdout_sha256": "bc62a66459880c3be82b7bf0e079587538d393585fc9af880a9662688156d849",
+        "timed_out": false,
+        "timeout_seconds": 180
+      },
+      "stage": "synthetic_patterns",
+      "validated": true,
+      "validated_result": {
+        "cases_total": 4,
+        "cases_verified": 4,
+        "scope": "patterns"
+      }
+    },
+    {
+      "portable_command": "python3 -I -B mutation.py --output OUTPUT/mutations.json",
+      "runtime": {
+        "command": [
+          "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+          "-I",
+          "-B",
+          "/tmp/fill-gate-reproduce-2a0yo5m7/source/mutation.py",
+          "--output",
+          "/workspace/scratch/afe9ee0603ee/fill-gate-reproduction-initial/mutations.json"
+        ],
+        "cwd": "/tmp/fill-gate-reproduce-2a0yo5m7/source",
+        "duration_seconds": 39.832146,
+        "finished_at_utc": "2026-12-21T05:02:30.615256+00:00",
+        "returncode": 1,
+        "started_at_utc": "2026-12-21T05:01:50.783123+00:00",
+        "stderr": "",
+        "stderr_bytes": 0,
+        "stderr_file": "mutations.stderr.txt",
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout": "N01 KILLED reverse buy/sell improvement directions\nN02 KILLED round decimal tokens through the ambient Decimal context\nN03 KILLED silently accept default numerical ambiguity\nN04 KILLED allow roundoff in strict policy\nN05 KILLED ignore the explicitly selected float64 allowance\nN06 KILLED double the declared four-ULP allowance\nN07 KILLED use the smaller operand ULP at a binary exponent boundary\nN08 KILLED remove the entire-ULP-band cap\nN09 KILLED clamp an excessive ULP band to the cap instead of refusing it\nN10 KILLED permit zero/subnormal operands to receive a rounding allowance\nN11 KILLED accept a delta beyond the four-ULP boundary\nN12 KILLED make the supported four-ULP boundary exclusive\nN13 KILLED make the explicit economic tolerance boundary exclusive\nN14 KILLED add an undeclared whole price unit to economic tolerance\nN15 KILLED compare the full delta instead of its residual above explicit tolerance\nN16 KILLED reject an entire ULP band exactly equal to its permitted cap\nN17 SURVIVED accept implicit binary floats in the exact-decimal API\nN18 KILLED remove nonnegative/positive input bounds\nN19 KILLED allow the first out-of-range decimal exponent\nN20 KILLED remove the decimal token-length bound\nJ01 KILLED replace the duplicate-aware JSON hook with last-wins dict\nJ02 KILLED disable duplicate decoded-key rejection at every depth\nJ03 KILLED turn nonfinite JSON constants into null without rejecting them\nJ04 KILLED remove the pre-decoder nesting-depth bound\nJ05 KILLED count Unicode characters instead of encoded UTF-8 bytes\nJ06 KILLED disable bounded input-size checks\nJ07 KILLED omit validation of decoded Unicode surrogates\nC01 KILLED remove support for one initial CSV BOM\nC02 KILLED silently strip noninitial and repeated CSV BOM characters\nC03 KILLED allow duplicate CSV columns after normalization\nC04 KILLED allow excess CSV values to be dropped by zip\nC05 KILLED overwrite earlier quotes with the same identifier\nC06 KILLED accept a header-only quote dataset\nP01 KILLED silently skip blank JSONL records\nP02 KILLED allow duplicate fill identifiers in parser and direct evaluator\nP03 KILLED ignore unknown fill fields\nP04 KILLED allow nonobject metadata\nP05 KILLED allow crossed quotes\nP06 KILLED allow an unsupported side enum\nP07 KILLED accept blank/noncanonical string identifiers\nL01 KILLED return success for real price-improvement violations\nL02 KILLED return success for unresolved numerical ambiguity\nL03 KILLED return success for malformed input\nL04 KILLED discard the report exit status at the CLI boundary\nL05 KILLED claim unobserved execution was verified\nL06 KILLED claim completeness of an unobserved trace\nF01 KILLED allow FIFO and other nonregular input descriptors\nF02 KILLED ignore observed in-place or pathname changes during input reading\nF03 KILLED hash bytes other than the exact input that was read\n{\"all_mutants_killed\": false, \"attempted\": 49, \"inputs_unchanged\": true, \"invalid\": 0, \"killed\": 48, \"status\": \"NOT YET ACCEPTED\", \"survived\": 1, \"timeouts\": 0, \"total\": 49}\n",
+        "stdout_bytes": 3023,
+        "stdout_file": "mutations.stdout.txt",
+        "stdout_sha256": "7e6ecb63560fd75f9cb56eb05d46f90f40aaf329445da9b67799dc0721851c75",
+        "timed_out": false,
+        "timeout_seconds": 180
+      },
+      "stage": "mutations",
+      "validated": false,
+      "validation_error": "subprocess failed, timed out or output capture failed"
+    }
+  ],
+  "started_at_utc": "2026-12-21T05:01:48.041012+00:00",
+  "status": "NOT YET ACCEPTED",
+  "trace_complete": false,
+  "validated_stages": 4
+}

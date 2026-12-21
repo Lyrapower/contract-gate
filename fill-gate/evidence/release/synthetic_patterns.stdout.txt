@@ -1,0 +1,1 @@
+{"status": "SYNTHETIC_PATTERNS_OBSERVED", "cases_total": 4, "cases_verified": 4, "all_expectations_met": true}

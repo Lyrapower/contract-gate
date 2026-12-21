@@ -1,0 +1,212 @@
+test_directory_is_not_input (test_core.LocalSnapshotTests.test_directory_is_not_input) ... ok
+test_fifo_is_rejected_without_waiting_for_writer (test_core.LocalSnapshotTests.test_fifo_is_rejected_without_waiting_for_writer) ... ok
+test_file_changed_during_read_rejected (test_core.LocalSnapshotTests.test_file_changed_during_read_rejected) ... ok
+test_file_replaced_during_read_rejected (test_core.LocalSnapshotTests.test_file_replaced_during_read_rejected) ... ok
+test_final_symlink_input_is_rejected (test_core.LocalSnapshotTests.test_final_symlink_input_is_rejected) ... ok
+test_invalid_utf8_is_error (test_core.LocalSnapshotTests.test_invalid_utf8_is_error) ... ok
+test_missing_input_is_error (test_core.LocalSnapshotTests.test_missing_input_is_error) ... ok
+test_oversized_file_rejected (test_core.LocalSnapshotTests.test_oversized_file_rejected) ... ok
+test_report_hash_is_of_exact_bytes_including_bom (test_core.LocalSnapshotTests.test_report_hash_is_of_exact_bytes_including_bom) ... ok
+test_ambient_decimal_context_cannot_round_away_difference (test_core.NumericPolicyTests.test_ambient_decimal_context_cannot_round_away_difference) ... ok
+test_entire_ulp_band_must_fit_cap (test_core.NumericPolicyTests.test_entire_ulp_band_must_fit_cap) ... ok
+test_evaluate_does_not_modify_supplied_records (test_core.NumericPolicyTests.test_evaluate_does_not_modify_supplied_records) ... ok
+test_exact_buy (test_core.NumericPolicyTests.test_exact_buy) ... ok
+test_exact_cap_boundary_is_inclusive (test_core.NumericPolicyTests.test_exact_cap_boundary_is_inclusive) ... ok
+test_exact_sell (test_core.NumericPolicyTests.test_exact_sell) ... ok
+test_explicit_float64_noise_policy (test_core.NumericPolicyTests.test_explicit_float64_noise_policy) ... ok
+test_large_integer_ulp_cannot_hide_unit_improvement (test_core.NumericPolicyTests.test_large_integer_ulp_cannot_hide_unit_improvement) ... ok
+test_noise_default_is_unresolved_not_violation (test_core.NumericPolicyTests.test_noise_default_is_unresolved_not_violation) ... ok
+test_nonzero_tolerance_is_reported (test_core.NumericPolicyTests.test_nonzero_tolerance_is_reported) ... ok
+test_overflow_cannot_produce_infinite_tolerance (test_core.NumericPolicyTests.test_overflow_cannot_produce_infinite_tolerance) ... ok
+test_policy_arguments_are_validated (test_core.NumericPolicyTests.test_policy_arguments_are_validated) ... ok
+test_real_violation_takes_precedence_over_ambiguity (test_core.NumericPolicyTests.test_real_violation_takes_precedence_over_ambiguity) ... ok
+test_report_never_certifies_execution_or_completeness (test_core.NumericPolicyTests.test_report_never_certifies_execution_or_completeness) ... ok
+test_strict_policy_preserves_exact_difference (test_core.NumericPolicyTests.test_strict_policy_preserves_exact_difference) ... ok
+test_subnormal_cannot_hide_relative_improvement (test_core.NumericPolicyTests.test_subnormal_cannot_hide_relative_improvement) ... ok
+test_tolerance_has_exact_upper_boundary (test_core.NumericPolicyTests.test_tolerance_has_exact_upper_boundary) ... ok
+test_tolerance_is_inclusive_both_sides (test_core.NumericPolicyTests.test_tolerance_is_inclusive_both_sides) ... ok
+test_underflow_cannot_hide_relative_improvement (test_core.NumericPolicyTests.test_underflow_cannot_hide_relative_improvement) ... ok
+test_worse_prices_are_consistent_with_declared_model (test_core.NumericPolicyTests.test_worse_prices_are_consistent_with_declared_model) ... ok
+test_zero_roundoff_cap_disables_heuristic (test_core.NumericPolicyTests.test_zero_roundoff_cap_disables_heuristic) ... ok
+test_blank_unknown_or_missing_headers (test_core.StrictInputTests.test_blank_unknown_or_missing_headers) ... ok
+test_boolean_or_zero_fill_price_rejected (test_core.StrictInputTests.test_boolean_or_zero_fill_price_rejected) ... ok
+test_decimal_limits (test_core.StrictInputTests.test_decimal_limits) ... ok
+test_direct_api_duplicate_fill_ids_rejected (test_core.StrictInputTests.test_direct_api_duplicate_fill_ids_rejected) ... ok
+test_direct_api_empty_datasets_rejected (test_core.StrictInputTests.test_direct_api_empty_datasets_rejected) ... ok
+test_direct_api_revalidates_ids_and_types (test_core.StrictInputTests.test_direct_api_revalidates_ids_and_types) ... ok
+test_duplicate_fill_id_rejected (test_core.StrictInputTests.test_duplicate_fill_id_rejected) ... ok
+test_duplicate_normalized_header_rejected_before_dict (test_core.StrictInputTests.test_duplicate_normalized_header_rejected_before_dict) ... ok
+test_duplicate_quote_id_rejected (test_core.StrictInputTests.test_duplicate_quote_id_rejected) ... ok
+test_duplicated_price_rejected_instead_of_last_wins (test_core.StrictInputTests.test_duplicated_price_rejected_instead_of_last_wins) ... ok
+test_empty_fill_file_never_checked (test_core.StrictInputTests.test_empty_fill_file_never_checked) ... ok
+test_empty_quote_file_never_checked (test_core.StrictInputTests.test_empty_quote_file_never_checked) ... ok
+test_initial_csv_bom_is_consumed (test_core.StrictInputTests.test_initial_csv_bom_is_consumed) ... ok
+test_invalid_identifier_is_not_normalized_into_another (test_core.StrictInputTests.test_invalid_identifier_is_not_normalized_into_another) ... ok
+test_json_brackets_inside_strings_do_not_count_as_depth (test_core.StrictInputTests.test_json_brackets_inside_strings_do_not_count_as_depth) ... ok
+test_json_depth_bounded (test_core.StrictInputTests.test_json_depth_bounded) ... ok
+test_json_line_limit (test_core.StrictInputTests.test_json_line_limit) ... ok
+test_json_nonfinite_numbers_rejected (test_core.StrictInputTests.test_json_nonfinite_numbers_rejected) ... 
+  test_json_nonfinite_numbers_rejected (test_core.StrictInputTests.test_json_nonfinite_numbers_rejected) (token='NaN') ... FAIL
+  test_json_nonfinite_numbers_rejected (test_core.StrictInputTests.test_json_nonfinite_numbers_rejected) (token='Infinity') ... FAIL
+  test_json_nonfinite_numbers_rejected (test_core.StrictInputTests.test_json_nonfinite_numbers_rejected) (token='-Infinity') ... FAIL
+test_json_trailing_document_rejected (test_core.StrictInputTests.test_json_trailing_document_rejected) ... ok
+test_json_unpaired_surrogate_rejected (test_core.StrictInputTests.test_json_unpaired_surrogate_rejected) ... ok
+test_malformed_csv_quote_rejected (test_core.StrictInputTests.test_malformed_csv_quote_rejected) ... ok
+test_metadata_cannot_set_policy_or_assert_execution (test_core.StrictInputTests.test_metadata_cannot_set_policy_or_assert_execution) ... ok
+test_metadata_must_be_object (test_core.StrictInputTests.test_metadata_must_be_object) ... ok
+test_nested_duplicate_in_array_rejected (test_core.StrictInputTests.test_nested_duplicate_in_array_rejected) ... ok
+test_numbers_remain_exact_lexemes (test_core.StrictInputTests.test_numbers_remain_exact_lexemes) ... ok
+test_reordered_normalized_headers (test_core.StrictInputTests.test_reordered_normalized_headers) ... ok
+test_row_width_mismatch_is_not_silent (test_core.StrictInputTests.test_row_width_mismatch_is_not_silent) ... ok
+test_same_field_in_distinct_objects_is_normal (test_core.StrictInputTests.test_same_field_in_distinct_objects_is_normal) ... ok
+test_unicode_escape_alias_is_duplicate (test_core.StrictInputTests.test_unicode_escape_alias_is_duplicate) ... ok
+test_unknown_quote_is_not_skipped (test_core.StrictInputTests.test_unknown_quote_is_not_skipped) ... ok
+test_untrusted_fill_cannot_set_policy (test_core.StrictInputTests.test_untrusted_fill_cannot_set_policy) ... ok
+test_zero_bid_allowed_but_ask_must_be_positive (test_core.StrictInputTests.test_zero_bid_allowed_but_ask_must_be_positive) ... ok
+test_native_binary_float_fill_value_is_rejected (test_evidence_guards.ExplicitNumericInputTests.test_native_binary_float_fill_value_is_rejected) ... ok
+test_native_binary_float_quote_values_are_rejected (test_evidence_guards.ExplicitNumericInputTests.test_native_binary_float_quote_values_are_rejected) ... ok
+test_native_binary_float_roundoff_cap_is_rejected (test_evidence_guards.ExplicitNumericInputTests.test_native_binary_float_roundoff_cap_is_rejected) ... ok
+test_native_binary_float_tolerance_is_rejected (test_evidence_guards.ExplicitNumericInputTests.test_native_binary_float_tolerance_is_rejected) ... ok
+test_strings_integers_and_decimals_remain_supported (test_evidence_guards.ExplicitNumericInputTests.test_strings_integers_and_decimals_remain_supported) ... ok
+test_68_actual_cli_accepts_initial_bom_and_exact_price (test_independent.IndependentCLITests.test_68_actual_cli_accepts_initial_bom_and_exact_price) ... ok
+test_69_actual_cli_default_noise_is_unaccepted_not_success (test_independent.IndependentCLITests.test_69_actual_cli_default_noise_is_unaccepted_not_success) ... ok
+test_70_actual_cli_strict_noise_is_reported_as_improvement (test_independent.IndependentCLITests.test_70_actual_cli_strict_noise_is_reported_as_improvement) ... ok
+test_71_actual_cli_explicit_float64_roundoff_allowance (test_independent.IndependentCLITests.test_71_actual_cli_explicit_float64_roundoff_allowance) ... ok
+test_72_actual_cli_genuine_subtick_improvement_is_rejected (test_independent.IndependentCLITests.test_72_actual_cli_genuine_subtick_improvement_is_rejected) ... ok
+test_73_actual_cli_duplicate_json_field_does_not_survive (test_independent.IndependentCLITests.test_73_actual_cli_duplicate_json_field_does_not_survive) ... ok
+test_74_actual_cli_duplicate_header_does_not_survive (test_independent.IndependentCLITests.test_74_actual_cli_duplicate_header_does_not_survive) ... ok
+test_75_actual_cli_late_bad_record_cannot_print_accepted_result (test_independent.IndependentCLITests.test_75_actual_cli_late_bad_record_cannot_print_accepted_result) ... ok
+test_76_actual_cli_late_short_csv_row_is_an_input_error (test_independent.IndependentCLITests.test_76_actual_cli_late_short_csv_row_is_an_input_error) ... ok
+test_77_actual_cli_invalid_utf8_fails_without_traceback (test_independent.IndependentCLITests.test_77_actual_cli_invalid_utf8_fails_without_traceback) ... ok
+test_78_actual_cli_unknown_quote_reference_fails (test_independent.IndependentCLITests.test_78_actual_cli_unknown_quote_reference_fails) ... ok
+test_79_actual_cli_empty_datasets_do_not_succeed (test_independent.IndependentCLITests.test_79_actual_cli_empty_datasets_do_not_succeed) ... ok
+test_80_isolated_cli_ignores_shadow_modules_in_input_directory (test_independent.IndependentCLITests.test_80_isolated_cli_ignores_shadow_modules_in_input_directory) ... ok
+test_01_decimal_quote_equality_is_exact (test_independent.IndependentNumericTests.test_01_decimal_quote_equality_is_exact) ... ok
+test_02_unquoted_json_decimal_does_not_become_binary_float (test_independent.IndependentNumericTests.test_02_unquoted_json_decimal_does_not_become_binary_float) ... ok
+test_03_float_tail_is_ambiguous_by_default_not_verified_equal (test_independent.IndependentNumericTests.test_03_float_tail_is_ambiguous_by_default_not_verified_equal) ... ok
+test_04_float_tail_explicit_strict_policy_is_a_real_decimal_delta (test_independent.IndependentNumericTests.test_04_float_tail_explicit_strict_policy_is_a_real_decimal_delta) ... ok
+test_05_float_tail_allowance_requires_explicit_float64_policy (test_independent.IndependentNumericTests.test_05_float_tail_allowance_requires_explicit_float64_policy) ... ok
+test_06_sell_float_tail_has_correct_direction (test_independent.IndependentNumericTests.test_06_sell_float_tail_has_correct_direction) ... ok
+test_07_real_buy_subtick_improvement_is_never_rounded_to_quote_tick (test_independent.IndependentNumericTests.test_07_real_buy_subtick_improvement_is_never_rounded_to_quote_tick) ... ok
+test_08_real_sell_subtick_improvement_is_not_erased (test_independent.IndependentNumericTests.test_08_real_sell_subtick_improvement_is_not_erased) ... ok
+test_09_price_movement_in_opposite_direction_is_not_improvement (test_independent.IndependentNumericTests.test_09_price_movement_in_opposite_direction_is_not_improvement) ... ok
+test_10_max_roundoff_is_not_an_economic_absolute_epsilon (test_independent.IndependentNumericTests.test_10_max_roundoff_is_not_an_economic_absolute_epsilon) ... ok
+test_11_zero_max_roundoff_disables_numeric_forgiveness (test_independent.IndependentNumericTests.test_11_zero_max_roundoff_disables_numeric_forgiveness) ... ok
+test_12_full_ulp_bound_must_fit_cap_without_clamping (test_independent.IndependentNumericTests.test_12_full_ulp_bound_must_fit_cap_without_clamping) ... ok
+test_13_four_ulp_boundary_is_inclusive_when_cap_allows_it (test_independent.IndependentNumericTests.test_13_four_ulp_boundary_is_inclusive_when_cap_allows_it) ... ok
+test_14_delta_just_outside_four_ulps_is_not_rounded_back_inside (test_independent.IndependentNumericTests.test_14_delta_just_outside_four_ulps_is_not_rounded_back_inside) ... ok
+test_15_binary_exponent_boundary_uses_both_operand_ulps (test_independent.IndependentNumericTests.test_15_binary_exponent_boundary_uses_both_operand_ulps) ... ok
+test_16_large_price_ulp_cannot_hide_a_whole_unit_improvement (test_independent.IndependentNumericTests.test_16_large_price_ulp_cannot_hide_a_whole_unit_improvement) ... ok
+test_17_decimal_subtraction_cannot_lose_small_delta_at_huge_magnitude (test_independent.IndependentNumericTests.test_17_decimal_subtraction_cannot_lose_small_delta_at_huge_magnitude) ... ok
+test_18_exact_arithmetic_does_not_depend_on_callers_decimal_context (test_independent.IndependentNumericTests.test_18_exact_arithmetic_does_not_depend_on_callers_decimal_context) ... ok
+test_19_float_overflow_cannot_create_infinite_allowance (test_independent.IndependentNumericTests.test_19_float_overflow_cannot_create_infinite_allowance) ... ok
+test_20_float_underflow_cannot_forgive_half_the_price (test_independent.IndependentNumericTests.test_20_float_underflow_cannot_forgive_half_the_price) ... ok
+test_21_positive_subnormal_operands_cannot_forgive_half_the_price (test_independent.IndependentNumericTests.test_21_positive_subnormal_operands_cannot_forgive_half_the_price) ... ok
+test_22_real_tiny_scale_improvement_exceeds_machine_noise (test_independent.IndependentNumericTests.test_22_real_tiny_scale_improvement_exceeds_machine_noise) ... ok
+test_23_explicit_tolerance_boundary_is_exact (test_independent.IndependentNumericTests.test_23_explicit_tolerance_boundary_is_exact) ... ok
+test_24_delta_just_beyond_tolerance_is_not_hidden_by_decimal_context (test_independent.IndependentNumericTests.test_24_delta_just_beyond_tolerance_is_not_hidden_by_decimal_context) ... ok
+test_25_numeric_uncertainty_is_applied_to_residual_above_tolerance (test_independent.IndependentNumericTests.test_25_numeric_uncertainty_is_applied_to_residual_above_tolerance) ... ok
+test_26_real_violation_has_precedence_over_ambiguity (test_independent.IndependentNumericTests.test_26_real_violation_has_precedence_over_ambiguity) ... ok
+test_27_metadata_cannot_override_numeric_policy_or_tolerance (test_independent.IndependentNumericTests.test_27_metadata_cannot_override_numeric_policy_or_tolerance) ... ok
+test_28_metadata_cannot_promote_an_ambiguous_default (test_independent.IndependentNumericTests.test_28_metadata_cannot_promote_an_ambiguous_default) ... ok
+test_29_bad_tolerance_and_roundoff_policy_values_fail_closed (test_independent.IndependentNumericTests.test_29_bad_tolerance_and_roundoff_policy_values_fail_closed) ... ok
+test_30_initial_utf8_bom_csv_is_accepted (test_independent.IndependentParserTests.test_30_initial_utf8_bom_csv_is_accepted) ... ok
+test_31_reordered_quoted_headers_and_crlf_are_supported (test_independent.IndependentParserTests.test_31_reordered_quoted_headers_and_crlf_are_supported) ... ok
+test_32_exact_duplicate_header_is_not_last_wins (test_independent.IndependentParserTests.test_32_exact_duplicate_header_is_not_last_wins) ... ok
+test_33_duplicate_header_after_whitespace_normalization_rejected (test_independent.IndependentParserTests.test_33_duplicate_header_after_whitespace_normalization_rejected) ... ok
+test_34_blank_unknown_and_missing_headers_rejected (test_independent.IndependentParserTests.test_34_blank_unknown_and_missing_headers_rejected) ... ok
+test_35_noninitial_bom_is_not_silently_removed_from_header (test_independent.IndependentParserTests.test_35_noninitial_bom_is_not_silently_removed_from_header) ... ok
+test_36_second_bom_is_not_accepted_as_another_signature (test_independent.IndependentParserTests.test_36_second_bom_is_not_accepted_as_another_signature) ... ok
+test_37_empty_and_bom_only_quote_data_rejected (test_independent.IndependentParserTests.test_37_empty_and_bom_only_quote_data_rejected) ... ok
+test_38_every_csv_row_has_exact_header_width (test_independent.IndependentParserTests.test_38_every_csv_row_has_exact_header_width) ... ok
+test_39_late_malformed_csv_row_invalidates_entire_dataset (test_independent.IndependentParserTests.test_39_late_malformed_csv_row_invalidates_entire_dataset) ... ok
+test_40_unclosed_csv_quotation_rejected (test_independent.IndependentParserTests.test_40_unclosed_csv_quotation_rejected) ... ok
+test_41_duplicate_quote_identifiers_rejected (test_independent.IndependentParserTests.test_41_duplicate_quote_identifiers_rejected) ... ok
+test_42_crossed_and_invalid_quotes_rejected (test_independent.IndependentParserTests.test_42_crossed_and_invalid_quotes_rejected) ... ok
+test_43_zero_bid_is_allowed_but_price_and_ask_must_be_positive (test_independent.IndependentParserTests.test_43_zero_bid_is_allowed_but_price_and_ask_must_be_positive) ... ok
+test_44_top_level_duplicate_json_key_rejected (test_independent.IndependentParserTests.test_44_top_level_duplicate_json_key_rejected) ... ok
+test_45_nested_duplicate_json_key_rejected (test_independent.IndependentParserTests.test_45_nested_duplicate_json_key_rejected) ... ok
+test_46_duplicate_keys_inside_array_objects_rejected (test_independent.IndependentParserTests.test_46_duplicate_keys_inside_array_objects_rejected) ... ok
+test_47_escaped_json_key_alias_counts_as_duplicate (test_independent.IndependentParserTests.test_47_escaped_json_key_alias_counts_as_duplicate) ... ok
+test_48_same_key_in_different_objects_is_valid (test_independent.IndependentParserTests.test_48_same_key_in_different_objects_is_valid) ... ok
+test_49_fill_entry_uses_strict_duplicate_decoder (test_independent.IndependentParserTests.test_49_fill_entry_uses_strict_duplicate_decoder) ... ok
+test_50_unused_metadata_cannot_hide_duplicate_fields (test_independent.IndependentParserTests.test_50_unused_metadata_cannot_hide_duplicate_fields) ... ok
+test_51_metadata_nested_array_and_escaped_duplicate_rejected (test_independent.IndependentParserTests.test_51_metadata_nested_array_and_escaped_duplicate_rejected) ... ok
+test_52_nonfinite_json_constants_rejected_even_in_metadata (test_independent.IndependentParserTests.test_52_nonfinite_json_constants_rejected_even_in_metadata) ... 
+  test_52_nonfinite_json_constants_rejected_even_in_metadata (test_independent.IndependentParserTests.test_52_nonfinite_json_constants_rejected_even_in_metadata) (value='NaN') ... FAIL
+  test_52_nonfinite_json_constants_rejected_even_in_metadata (test_independent.IndependentParserTests.test_52_nonfinite_json_constants_rejected_even_in_metadata) (value='Infinity') ... FAIL
+  test_52_nonfinite_json_constants_rejected_even_in_metadata (test_independent.IndependentParserTests.test_52_nonfinite_json_constants_rejected_even_in_metadata) (value='-Infinity') ... FAIL
+test_53_invalid_price_types_and_nonfinite_strings_rejected (test_independent.IndependentParserTests.test_53_invalid_price_types_and_nonfinite_strings_rejected) ... ok
+test_54_duplicate_fill_ids_rejected (test_independent.IndependentParserTests.test_54_duplicate_fill_ids_rejected) ... ok
+test_55_unknown_quote_reference_rejected (test_independent.IndependentParserTests.test_55_unknown_quote_reference_rejected) ... ok
+test_56_exact_side_enum_is_enforced (test_independent.IndependentParserTests.test_56_exact_side_enum_is_enforced) ... ok
+test_57_unknown_fields_and_nonobject_metadata_rejected (test_independent.IndependentParserTests.test_57_unknown_fields_and_nonobject_metadata_rejected) ... ok
+test_58_required_fill_fields_cannot_be_absent (test_independent.IndependentParserTests.test_58_required_fill_fields_cannot_be_absent) ... ok
+test_59_empty_fill_dataset_rejected (test_independent.IndependentParserTests.test_59_empty_fill_dataset_rejected) ... ok
+test_60_late_malformed_jsonl_record_invalidates_all_records (test_independent.IndependentParserTests.test_60_late_malformed_jsonl_record_invalidates_all_records) ... ok
+test_61_jsonl_objects_cannot_be_replaced_with_arrays_or_scalars (test_independent.IndependentParserTests.test_61_jsonl_objects_cannot_be_replaced_with_arrays_or_scalars) ... ok
+test_62_oversized_decimal_token_rejected (test_independent.IndependentParserTests.test_62_oversized_decimal_token_rejected) ... ok
+test_63_oversized_raw_json_numeric_token_rejected (test_independent.IndependentParserTests.test_63_oversized_raw_json_numeric_token_rejected) ... ok
+test_64_excessive_nesting_rejected_before_runtime_recursion_failure (test_independent.IndependentParserTests.test_64_excessive_nesting_rejected_before_runtime_recursion_failure) ... ok
+test_65_oversized_jsonl_line_rejected (test_independent.IndependentParserTests.test_65_oversized_jsonl_line_rejected) ... ok
+test_66_line_limit_counts_utf8_bytes_not_just_python_characters (test_independent.IndependentParserTests.test_66_line_limit_counts_utf8_bytes_not_just_python_characters) ... ok
+test_67_total_input_limit_is_enforced (test_independent.IndependentParserTests.test_67_total_input_limit_is_enforced) ... ok
+
+======================================================================
+FAIL: test_json_nonfinite_numbers_rejected (test_core.StrictInputTests.test_json_nonfinite_numbers_rejected) (token='NaN')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/fill-gate-mutations-d69c14gw/J03/tests/test_core.py", line 235, in test_json_nonfinite_numbers_rejected
+    with self.assertRaises(gate.InputError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: InputError not raised
+
+======================================================================
+FAIL: test_json_nonfinite_numbers_rejected (test_core.StrictInputTests.test_json_nonfinite_numbers_rejected) (token='Infinity')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/fill-gate-mutations-d69c14gw/J03/tests/test_core.py", line 235, in test_json_nonfinite_numbers_rejected
+    with self.assertRaises(gate.InputError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: InputError not raised
+
+======================================================================
+FAIL: test_json_nonfinite_numbers_rejected (test_core.StrictInputTests.test_json_nonfinite_numbers_rejected) (token='-Infinity')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/fill-gate-mutations-d69c14gw/J03/tests/test_core.py", line 235, in test_json_nonfinite_numbers_rejected
+    with self.assertRaises(gate.InputError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: InputError not raised
+
+======================================================================
+FAIL: test_52_nonfinite_json_constants_rejected_even_in_metadata (test_independent.IndependentParserTests.test_52_nonfinite_json_constants_rejected_even_in_metadata) (value='NaN')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/fill-gate-mutations-d69c14gw/J03/tests/test_independent.py", line 343, in test_52_nonfinite_json_constants_rejected_even_in_metadata
+    with self.subTest(value=value), self.assertRaises(gate.InputError):
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: InputError not raised
+
+======================================================================
+FAIL: test_52_nonfinite_json_constants_rejected_even_in_metadata (test_independent.IndependentParserTests.test_52_nonfinite_json_constants_rejected_even_in_metadata) (value='Infinity')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/fill-gate-mutations-d69c14gw/J03/tests/test_independent.py", line 343, in test_52_nonfinite_json_constants_rejected_even_in_metadata
+    with self.subTest(value=value), self.assertRaises(gate.InputError):
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: InputError not raised
+
+======================================================================
+FAIL: test_52_nonfinite_json_constants_rejected_even_in_metadata (test_independent.IndependentParserTests.test_52_nonfinite_json_constants_rejected_even_in_metadata) (value='-Infinity')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/fill-gate-mutations-d69c14gw/J03/tests/test_independent.py", line 343, in test_52_nonfinite_json_constants_rejected_even_in_metadata
+    with self.subTest(value=value), self.assertRaises(gate.InputError):
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: InputError not raised
+
+----------------------------------------------------------------------
+Ran 147 tests in 0.626s
+
+FAILED (failures=6)

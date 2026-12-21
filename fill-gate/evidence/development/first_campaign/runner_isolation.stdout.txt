@@ -1,0 +1,1 @@
+{"status": "RUNNER_ISOLATION_VERIFIED", "cases_total": 4, "cases_verified": 4, "all_checks_met": true, "inputs_unchanged": true}

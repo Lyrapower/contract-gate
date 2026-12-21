@@ -1,0 +1,109 @@
+{
+  "schema": "fill-gate/independent-capability-fix-recheck/v1",
+  "scope": "Focused rerun of the previously demonstrated absent-stdlib-registry shadow route",
+  "actual_python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "actual_platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "simulation": "sys.stdlib_module_names removed in a fresh isolated subprocess; not an actual Python3.9 run",
+  "started_at_utc": "2026-12-21T05:06:50.477052+00:00",
+  "finished_at_utc": "2026-12-21T05:06:50.553103+00:00",
+  "source_sha256": {
+    "fill_gate.py": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+    "test_runner.py": "847c240daba691c2cafa5150cc6d44bd8368d96708a7f1d928ef4f43ffd30721"
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "-c",
+    "import pathlib,sys,types\nr=pathlib.Path(sys.argv[1]);m=types.ModuleType(\"_focused_capability_recheck\");m.__file__=str(r/\"test_runner.py\");sys.modules[m.__name__]=m\nexec(compile((r/\"test_runner.py\").read_bytes(),m.__file__,\"exec\"),m.__dict__)\ndelattr(sys,\"stdlib_module_names\")\nsys.modules.pop(\"fractions\",None)\nraise SystemExit(m.main([\"--output\",sys.argv[2]]))\n",
+    "/tmp/fill-registry-fix-recheck-vggsabfs/repo",
+    "/tmp/fill-registry-fix-recheck-vggsabfs/blocked-tests.json"
+  ],
+  "returncode": 2,
+  "stdout": "FILL_GATE_TEST_RESULT {\"assertion_failures\": 0, \"inputs_unchanged\": true, \"runtime_errors\": 0, \"skipped\": 0, \"status\": \"CAPABILITY_BLOCKED\", \"tests_run\": 0}\n",
+  "stderr": "",
+  "marker_executed": false,
+  "test_report": {
+    "assertion_failures": [],
+    "capability_code": "STDLIB_REGISTRY_UNAVAILABLE",
+    "capability_error": "STDLIB_REGISTRY_UNAVAILABLE: test harness requires Python 3.10+ with sys.stdlib_module_names",
+    "compiled_sources": [],
+    "duration_seconds": 0.0011,
+    "execution_verified": false,
+    "expected_failures": [],
+    "finished_at_utc": "2026-12-21T05:06:50.541975+00:00",
+    "ignored_environment_names": [],
+    "input_inventory_after": [
+      {
+        "bytes": 18340,
+        "path": "fill_gate.py",
+        "sha256": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d"
+      },
+      {
+        "bytes": 132,
+        "path": "fractions.py",
+        "sha256": "478f195d231ffce6fb50a8b39ae897bab4b0886f2558b311c861d270976295ef"
+      },
+      {
+        "bytes": 16866,
+        "path": "test_runner.py",
+        "sha256": "847c240daba691c2cafa5150cc6d44bd8368d96708a7f1d928ef4f43ffd30721"
+      },
+      {
+        "bytes": 97,
+        "path": "tests/test_control.py",
+        "sha256": "4c26cede7aa256118c9d8c2729122a885855bcfc378b61595c79162737357544"
+      }
+    ],
+    "input_inventory_before": [
+      {
+        "bytes": 18340,
+        "path": "fill_gate.py",
+        "sha256": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d"
+      },
+      {
+        "bytes": 132,
+        "path": "fractions.py",
+        "sha256": "478f195d231ffce6fb50a8b39ae897bab4b0886f2558b311c861d270976295ef"
+      },
+      {
+        "bytes": 16866,
+        "path": "test_runner.py",
+        "sha256": "847c240daba691c2cafa5150cc6d44bd8368d96708a7f1d928ef4f43ffd30721"
+      },
+      {
+        "bytes": 97,
+        "path": "tests/test_control.py",
+        "sha256": "4c26cede7aa256118c9d8c2729122a885855bcfc378b61595c79162737357544"
+      }
+    ],
+    "inputs_unchanged": true,
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "root": "/tmp/fill-registry-fix-recheck-vggsabfs/repo",
+    "runner_capability": {
+      "stdlib_registry_available": false
+    },
+    "runtime_errors": [],
+    "schema": "fill-gate/test-evidence/v1",
+    "skipped": [],
+    "started_at_utc": "2026-12-21T05:06:50.540889+00:00",
+    "status": "CAPABILITY_BLOCKED",
+    "tests_run": 0,
+    "trace_complete": false,
+    "unexpected_successes": []
+  },
+  "checks": {
+    "exit_2": true,
+    "capability_blocked": true,
+    "registry_unavailable_code": true,
+    "zero_tests": true,
+    "zero_compiled_sources": true,
+    "no_shadow_execution": true,
+    "inputs_unchanged": true
+  },
+  "all_checks_observed": true,
+  "production_files_modified": false,
+  "execution_verified": false,
+  "trace_complete": false
+}

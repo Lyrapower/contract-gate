@@ -1,0 +1,2758 @@
+{
+  "sha": "e0020a659ad0cfd8da12fdfe1c15e36d4cf898af",
+  "tree": [
+    {
+      "mode": "100644",
+      "path": ".gitignore",
+      "sha": "7a60b85e148f80966a550e5ab6a762a907c69ca6",
+      "size": 19,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/7a60b85e148f80966a550e5ab6a762a907c69ca6"
+    },
+    {
+      "mode": "100644",
+      "path": "LICENSE",
+      "sha": "79b86fe9803b4347d73f8063bf9339a89aa30095",
+      "size": 1083,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/79b86fe9803b4347d73f8063bf9339a89aa30095"
+    },
+    {
+      "mode": "100644",
+      "path": "README.md",
+      "sha": "23a809818db297b59e89649b7555a835de659111",
+      "size": 6976,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/23a809818db297b59e89649b7555a835de659111"
+    },
+    {
+      "mode": "100644",
+      "path": "README_TRUSTED_EVIDENCE.md",
+      "sha": "fc262f76ede50447c205799763a00660f608b8fb",
+      "size": 9937,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/fc262f76ede50447c205799763a00660f608b8fb"
+    },
+    {
+      "mode": "100644",
+      "path": "RELEASE_MANIFEST.json",
+      "sha": "72d537dac88efb302083986cd175303080b80bb3",
+      "size": 63090,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/72d537dac88efb302083986cd175303080b80bb3"
+    },
+    {
+      "mode": "040000",
+      "path": "claim-gate",
+      "sha": "e695474d4a13a5b141e57960c423020926ed594d",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/e695474d4a13a5b141e57960c423020926ed594d"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/.gitignore",
+      "sha": "fe3919a71158cc28a799f481bf03bb4cae3db3f2",
+      "size": 32,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/fe3919a71158cc28a799f481bf03bb4cae3db3f2"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/LICENSE",
+      "sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ec1dbe6097db36b3ef063646cd0fc72742e3804d"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/README.md",
+      "sha": "b3798f9b9ad2556298cf2b166c64057fb6361672",
+      "size": 5953,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/b3798f9b9ad2556298cf2b166c64057fb6361672"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/claim_gate.py",
+      "sha": "ee4b72d485919f09a7831dbb565db149749dc6ff",
+      "size": 14927,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ee4b72d485919f09a7831dbb565db149749dc6ff"
+    },
+    {
+      "mode": "040000",
+      "path": "claim-gate/examples",
+      "sha": "81c11b23154bccead6f892fc59ce53436e6d9264",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/81c11b23154bccead6f892fc59ce53436e6d9264"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/examples/bad.json",
+      "sha": "0ee658754e8204c0d3a237e26b681351a212c203",
+      "size": 1067,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/0ee658754e8204c0d3a237e26b681351a212c203"
+    },
+    {
+      "mode": "040000",
+      "path": "claim-gate/examples/demo",
+      "sha": "985bd7ae33080af3573414555a1e086abd0126ba",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/985bd7ae33080af3573414555a1e086abd0126ba"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/examples/demo/calc.py",
+      "sha": "3fd6cec89f3282d5e3729bfe92dd414068a3c486",
+      "size": 108,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/3fd6cec89f3282d5e3729bfe92dd414068a3c486"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/examples/demo/flaky.py",
+      "sha": "ee2ee4c4dc043ec1f1a3dac511ecc841b714cf5c",
+      "size": 282,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ee2ee4c4dc043ec1f1a3dac511ecc841b714cf5c"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/examples/demo/leftover.tmp",
+      "sha": "0aad2b338831a7dda3da0a8b7292e64f1f3e9c02",
+      "size": 12,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/0aad2b338831a7dda3da0a8b7292e64f1f3e9c02"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/examples/demo/out.txt",
+      "sha": "0617e8438b6caf72f5deef9ab3aae5d2111c3b2f",
+      "size": 35,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/0617e8438b6caf72f5deef9ab3aae5d2111c3b2f"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/examples/demo/test_calc.py",
+      "sha": "4a959506688e47aab116cfb8a4a52b3dbd1b1b0c",
+      "size": 386,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/4a959506688e47aab116cfb8a4a52b3dbd1b1b0c"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/examples/good.json",
+      "sha": "473821037e662520cf97ca0cf73b0cd270429af7",
+      "size": 874,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/473821037e662520cf97ca0cf73b0cd270429af7"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/examples/policy.json",
+      "sha": "ca38d529528b4aff1ea6135919a7420a3bf38f76",
+      "size": 190,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ca38d529528b4aff1ea6135919a7420a3bf38f76"
+    },
+    {
+      "mode": "040000",
+      "path": "claim-gate/tests",
+      "sha": "981f26b71ae5f6dfb5cd923a6f5539ff896bc636",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/981f26b71ae5f6dfb5cd923a6f5539ff896bc636"
+    },
+    {
+      "mode": "100644",
+      "path": "claim-gate/tests/test_claim_gate.py",
+      "sha": "8b50320b7ebeb05c728e1cab4f3e59b1647cfd02",
+      "size": 25816,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/8b50320b7ebeb05c728e1cab4f3e59b1647cfd02"
+    },
+    {
+      "mode": "100644",
+      "path": "contract_gate.py",
+      "sha": "4a29d4fc8dc668ffaaf2b157e21ebd87bd8d01ba",
+      "size": 11649,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/4a29d4fc8dc668ffaaf2b157e21ebd87bd8d01ba"
+    },
+    {
+      "mode": "100644",
+      "path": "contract_gate_adapters.py",
+      "sha": "7ab6450f5534df7bbc5e14eadb258f7ddba8d001",
+      "size": 21856,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/7ab6450f5534df7bbc5e14eadb258f7ddba8d001"
+    },
+    {
+      "mode": "040000",
+      "path": "effect-gate",
+      "sha": "0938fff77f89ee1e02ae260d238416d6a770feb7",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/0938fff77f89ee1e02ae260d238416d6a770feb7"
+    },
+    {
+      "mode": "100644",
+      "path": "effect-gate/LICENSE",
+      "sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ec1dbe6097db36b3ef063646cd0fc72742e3804d"
+    },
+    {
+      "mode": "100644",
+      "path": "effect-gate/README.md",
+      "sha": "398db0dec52afdfbea6735917486dd1cc37da52b",
+      "size": 3901,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/398db0dec52afdfbea6735917486dd1cc37da52b"
+    },
+    {
+      "mode": "100644",
+      "path": "effect-gate/effect_gate.py",
+      "sha": "2eaba0c727a6aa9444d2a3ffeb9c3b4983faa364",
+      "size": 8238,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/2eaba0c727a6aa9444d2a3ffeb9c3b4983faa364"
+    },
+    {
+      "mode": "040000",
+      "path": "effect-gate/examples",
+      "sha": "5c7c03dabb1731a767758874981ff599bfcb5980",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/5c7c03dabb1731a767758874981ff599bfcb5980"
+    },
+    {
+      "mode": "100644",
+      "path": "effect-gate/examples/fake_ack.py",
+      "sha": "8c49fd5076d1e30658d057b904873d368a96c165",
+      "size": 221,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/8c49fd5076d1e30658d057b904873d368a96c165"
+    },
+    {
+      "mode": "100644",
+      "path": "effect-gate/examples/full.py",
+      "sha": "6ff90f8cab5a5f8861ff418e26f4bd0ec1c35713",
+      "size": 255,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/6ff90f8cab5a5f8861ff418e26f4bd0ec1c35713"
+    },
+    {
+      "mode": "100644",
+      "path": "effect-gate/examples/idem_only.py",
+      "sha": "33edf1d2363d9f6afa805c38fb6f211507b43928",
+      "size": 162,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/33edf1d2363d9f6afa805c38fb6f211507b43928"
+    },
+    {
+      "mode": "100644",
+      "path": "effect-gate/examples/liar.py",
+      "sha": "e29e405099de62642f4bdb65cd2510fd6ea02346",
+      "size": 200,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e29e405099de62642f4bdb65cd2510fd6ea02346"
+    },
+    {
+      "mode": "100644",
+      "path": "effect-gate/examples/naive.py",
+      "sha": "138230741d14ff4070825b4094095a8181220ab5",
+      "size": 135,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/138230741d14ff4070825b4094095a8181220ab5"
+    },
+    {
+      "mode": "100644",
+      "path": "effect-gate/mutate.py",
+      "sha": "3ce58efd384b7d96f087d595446050a990cfcd88",
+      "size": 3520,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/3ce58efd384b7d96f087d595446050a990cfcd88"
+    },
+    {
+      "mode": "100644",
+      "path": "effect-gate/test_effect_gate.py",
+      "sha": "009723c9182a19e4cacaff72cb923994b99a1d2e",
+      "size": 7310,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/009723c9182a19e4cacaff72cb923994b99a1d2e"
+    },
+    {
+      "mode": "040000",
+      "path": "evidence",
+      "sha": "75756a9f1d288be4f8a59f342df8c36a1e15a96e",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/75756a9f1d288be4f8a59f342df8c36a1e15a96e"
+    },
+    {
+      "mode": "040000",
+      "path": "evidence/gap_attribution",
+      "sha": "39a18e15a888cc193e532d1c5e120f3465e4b761",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/39a18e15a888cc193e532d1c5e120f3465e4b761"
+    },
+    {
+      "mode": "100644",
+      "path": "evidence/gap_attribution/README.md",
+      "sha": "b1c5653b04cdaa4c8a4e629d39de021afe95c384",
+      "size": 3106,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/b1c5653b04cdaa4c8a4e629d39de021afe95c384"
+    },
+    {
+      "mode": "100644",
+      "path": "evidence/gap_attribution/attribution_2d0b8bb.json",
+      "sha": "41bf164a820c092d12e175b8299df26b5ba7d81e",
+      "size": 2461,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/41bf164a820c092d12e175b8299df26b5ba7d81e"
+    },
+    {
+      "mode": "100644",
+      "path": "evidence/gap_attribution/attribution_2d0b8bb.txt",
+      "sha": "5aa9a2aa683904445d0f62d368ba2775424a89cb",
+      "size": 1162,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/5aa9a2aa683904445d0f62d368ba2775424a89cb"
+    },
+    {
+      "mode": "100644",
+      "path": "evidence/gap_attribution/gap_attribution.py",
+      "sha": "93ae2f5af8bca6fae8d32e8a78c7a4da34637329",
+      "size": 7019,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/93ae2f5af8bca6fae8d32e8a78c7a4da34637329"
+    },
+    {
+      "mode": "100644",
+      "path": "evidence/gap_attribution/test_gap_attribution.py",
+      "sha": "73e2b9fcd27086b8aa307d84214629e0c26f906c",
+      "size": 7407,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/73e2b9fcd27086b8aa307d84214629e0c26f906c"
+    },
+    {
+      "mode": "100644",
+      "path": "evidence_collector.py",
+      "sha": "6cce54367aa90f33aaefdd4570730bab6f9cd3f7",
+      "size": 17155,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/6cce54367aa90f33aaefdd4570730bab6f9cd3f7"
+    },
+    {
+      "mode": "100644",
+      "path": "evidence_fs.py",
+      "sha": "d71c26d20f9064ea59851e8500dc7837ad98874d",
+      "size": 16128,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/d71c26d20f9064ea59851e8500dc7837ad98874d"
+    },
+    {
+      "mode": "100644",
+      "path": "evidence_gate.py",
+      "sha": "6f0e9a42173cc07aad1ebb2574f32e1ed87c5cd4",
+      "size": 32796,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/6f0e9a42173cc07aad1ebb2574f32e1ed87c5cd4"
+    },
+    {
+      "mode": "040000",
+      "path": "examples",
+      "sha": "86500086e45dcb929917f7d161b29e7cf6d050b5",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/86500086e45dcb929917f7d161b29e7cf6d050b5"
+    },
+    {
+      "mode": "100644",
+      "path": "examples/bad.jsonl",
+      "sha": "1c7c44e903db2129d6e4b1410665874882b25d05",
+      "size": 814,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/1c7c44e903db2129d6e4b1410665874882b25d05"
+    },
+    {
+      "mode": "100644",
+      "path": "examples/contracts.json",
+      "sha": "ab2f0e4fa7c37b4af0db56304daed937d0f97b1f",
+      "size": 1505,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ab2f0e4fa7c37b4af0db56304daed937d0f97b1f"
+    },
+    {
+      "mode": "100644",
+      "path": "examples/good.jsonl",
+      "sha": "1002d8ceb895def966fee9e518f115e77cc6dbe1",
+      "size": 749,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/1002d8ceb895def966fee9e518f115e77cc6dbe1"
+    },
+    {
+      "mode": "040000",
+      "path": "judge-gate",
+      "sha": "b3f435d9ec417dc27bda07e96c11c83c8073a048",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/b3f435d9ec417dc27bda07e96c11c83c8073a048"
+    },
+    {
+      "mode": "100644",
+      "path": "judge-gate/LICENSE",
+      "sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ec1dbe6097db36b3ef063646cd0fc72742e3804d"
+    },
+    {
+      "mode": "100644",
+      "path": "judge-gate/README.md",
+      "sha": "022dae87f1ec86d719c087a881f87fb7f038b81a",
+      "size": 5150,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/022dae87f1ec86d719c087a881f87fb7f038b81a"
+    },
+    {
+      "mode": "100644",
+      "path": "judge-gate/judge_gate.py",
+      "sha": "47ff314d50a07802000c3c88b1c50dcaab18b4fe",
+      "size": 11009,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/47ff314d50a07802000c3c88b1c50dcaab18b4fe"
+    },
+    {
+      "mode": "100644",
+      "path": "judge-gate/make_examples.py",
+      "sha": "ee7c9cd4ef46ea4547f24d72978e10b8e26b7c1f",
+      "size": 1936,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ee7c9cd4ef46ea4547f24d72978e10b8e26b7c1f"
+    },
+    {
+      "mode": "100644",
+      "path": "judge-gate/mutate.py",
+      "sha": "bd558f5544a081efdf6c7d2173f6f40db253c497",
+      "size": 3724,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/bd558f5544a081efdf6c7d2173f6f40db253c497"
+    },
+    {
+      "mode": "100644",
+      "path": "judge-gate/test_judge_gate.py",
+      "sha": "e622426ae39c315baedb810b6aeb504b567b0d60",
+      "size": 16928,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e622426ae39c315baedb810b6aeb504b567b0d60"
+    },
+    {
+      "mode": "100644",
+      "path": "mutate.py",
+      "sha": "bb58e5def9c882f37645b40f889622d00133040a",
+      "size": 6203,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/bb58e5def9c882f37645b40f889622d00133040a"
+    },
+    {
+      "mode": "100644",
+      "path": "mutate_evidence.py",
+      "sha": "2ed1cf24eb70f8291cd43332b42fe0fcb01f87da",
+      "size": 8560,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/2ed1cf24eb70f8291cd43332b42fe0fcb01f87da"
+    },
+    {
+      "mode": "100644",
+      "path": "mutate_evidence_fs.py",
+      "sha": "a662eeae849880dbd07d9a9b383acee24be004a1",
+      "size": 7645,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a662eeae849880dbd07d9a9b383acee24be004a1"
+    },
+    {
+      "mode": "040000",
+      "path": "overfit-gate",
+      "sha": "db0f10414e804f1284701f003d7a2462505a89c1",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/db0f10414e804f1284701f003d7a2462505a89c1"
+    },
+    {
+      "mode": "100644",
+      "path": "overfit-gate/LICENSE",
+      "sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ec1dbe6097db36b3ef063646cd0fc72742e3804d"
+    },
+    {
+      "mode": "100644",
+      "path": "overfit-gate/README.md",
+      "sha": "204ecedc3b25d9d34ec37ecab1fd5777ce0fc439",
+      "size": 3144,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/204ecedc3b25d9d34ec37ecab1fd5777ce0fc439"
+    },
+    {
+      "mode": "100644",
+      "path": "overfit-gate/make_examples.py",
+      "sha": "90c2a94f328e5024e2d439af85d69a4a203764bb",
+      "size": 1197,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/90c2a94f328e5024e2d439af85d69a4a203764bb"
+    },
+    {
+      "mode": "100644",
+      "path": "overfit-gate/mutate.py",
+      "sha": "37de46390b3c5f7457917efd3e6a4d8851db4bcd",
+      "size": 3095,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/37de46390b3c5f7457917efd3e6a4d8851db4bcd"
+    },
+    {
+      "mode": "100644",
+      "path": "overfit-gate/overfit_gate.py",
+      "sha": "fa3b451b6de372af903cb2b65ffe8c09aa7e90cf",
+      "size": 9167,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/fa3b451b6de372af903cb2b65ffe8c09aa7e90cf"
+    },
+    {
+      "mode": "100644",
+      "path": "overfit-gate/test_overfit_gate.py",
+      "sha": "32b14bae8da24cfc02cbd814ddd7b26a8c5170c5",
+      "size": 9863,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/32b14bae8da24cfc02cbd814ddd7b26a8c5170c5"
+    },
+    {
+      "mode": "040000",
+      "path": "pin-gate",
+      "sha": "76098004280ab57a517654218ef4cc1151022fe1",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/76098004280ab57a517654218ef4cc1151022fe1"
+    },
+    {
+      "mode": "100644",
+      "path": "pin-gate/LICENSE",
+      "sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ec1dbe6097db36b3ef063646cd0fc72742e3804d"
+    },
+    {
+      "mode": "100644",
+      "path": "pin-gate/README.md",
+      "sha": "1a7a26b2a5a38cddffd1cdab994259bbded4def1",
+      "size": 5071,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/1a7a26b2a5a38cddffd1cdab994259bbded4def1"
+    },
+    {
+      "mode": "100644",
+      "path": "pin-gate/make_examples.py",
+      "sha": "62a04828245d3e5e8bf1df00f8eaf6f1ad4d4b8e",
+      "size": 1052,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/62a04828245d3e5e8bf1df00f8eaf6f1ad4d4b8e"
+    },
+    {
+      "mode": "100644",
+      "path": "pin-gate/mutate.py",
+      "sha": "5438e7675c36f7a39749150683fdb6b82bc7749a",
+      "size": 4022,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/5438e7675c36f7a39749150683fdb6b82bc7749a"
+    },
+    {
+      "mode": "100644",
+      "path": "pin-gate/pin_gate.py",
+      "sha": "d54c71b9ef81523508b3b08208c52ac819f64026",
+      "size": 11557,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/d54c71b9ef81523508b3b08208c52ac819f64026"
+    },
+    {
+      "mode": "100644",
+      "path": "pin-gate/test_pin_gate.py",
+      "sha": "9bf70123cd2195cc62ea3344b2ff5bd6fc53c9e0",
+      "size": 20183,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/9bf70123cd2195cc62ea3344b2ff5bd6fc53c9e0"
+    },
+    {
+      "mode": "040000",
+      "path": "repeat-gate",
+      "sha": "a4f987442aedf8771330571443bf4cdbe33dc753",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/a4f987442aedf8771330571443bf4cdbe33dc753"
+    },
+    {
+      "mode": "100644",
+      "path": "repeat-gate/LICENSE",
+      "sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ec1dbe6097db36b3ef063646cd0fc72742e3804d"
+    },
+    {
+      "mode": "100644",
+      "path": "repeat-gate/README.md",
+      "sha": "0cd966a91dd834f517abced5bee9d2faea4c1d54",
+      "size": 3244,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/0cd966a91dd834f517abced5bee9d2faea4c1d54"
+    },
+    {
+      "mode": "100644",
+      "path": "repeat-gate/make_examples.py",
+      "sha": "61e6bab4645a5d33bac957e29cf8717642e29b55",
+      "size": 1747,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/61e6bab4645a5d33bac957e29cf8717642e29b55"
+    },
+    {
+      "mode": "100644",
+      "path": "repeat-gate/mutate.py",
+      "sha": "3036f37dc67b03c2dbf2d6465eef325ca8f1ba17",
+      "size": 3620,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/3036f37dc67b03c2dbf2d6465eef325ca8f1ba17"
+    },
+    {
+      "mode": "100644",
+      "path": "repeat-gate/repeat_gate.py",
+      "sha": "f647162501f52aae7625970b8b90da00bc5064a5",
+      "size": 9433,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/f647162501f52aae7625970b8b90da00bc5064a5"
+    },
+    {
+      "mode": "100644",
+      "path": "repeat-gate/test_repeat_gate.py",
+      "sha": "a51ba1db14b1a84d4ae7420942b05edd518484e3",
+      "size": 10610,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a51ba1db14b1a84d4ae7420942b05edd518484e3"
+    },
+    {
+      "mode": "040000",
+      "path": "tamper-gate",
+      "sha": "5e023139663b135faf722764f410b9cdcb2cb673",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/5e023139663b135faf722764f410b9cdcb2cb673"
+    },
+    {
+      "mode": "100644",
+      "path": "tamper-gate/LICENSE",
+      "sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ec1dbe6097db36b3ef063646cd0fc72742e3804d"
+    },
+    {
+      "mode": "100644",
+      "path": "tamper-gate/README.md",
+      "sha": "82e9d0445d34b8938c8877d8aba8378e65255a5f",
+      "size": 5926,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/82e9d0445d34b8938c8877d8aba8378e65255a5f"
+    },
+    {
+      "mode": "100644",
+      "path": "tamper-gate/demo.py",
+      "sha": "5aac3c75af94ad2b0ccdaedc872e64f164e4864b",
+      "size": 2405,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/5aac3c75af94ad2b0ccdaedc872e64f164e4864b"
+    },
+    {
+      "mode": "100644",
+      "path": "tamper-gate/mutate.py",
+      "sha": "be63cebbec4a174f7f5e889d0b9461dae8e04a73",
+      "size": 4113,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/be63cebbec4a174f7f5e889d0b9461dae8e04a73"
+    },
+    {
+      "mode": "100644",
+      "path": "tamper-gate/tamper_gate.py",
+      "sha": "83cb72a5869fd2ab0abcd06e1f13bfa212b866a5",
+      "size": 13448,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/83cb72a5869fd2ab0abcd06e1f13bfa212b866a5"
+    },
+    {
+      "mode": "100644",
+      "path": "tamper-gate/tamper_gate_ref.py",
+      "sha": "14752f1bf87307c46d86f0a95aa0626cc29ea3c2",
+      "size": 316,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/14752f1bf87307c46d86f0a95aa0626cc29ea3c2"
+    },
+    {
+      "mode": "100644",
+      "path": "tamper-gate/test_tamper_gate.py",
+      "sha": "c7f40fff4a16542721786fd82316f313b55fd0ed",
+      "size": 15057,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/c7f40fff4a16542721786fd82316f313b55fd0ed"
+    },
+    {
+      "mode": "040000",
+      "path": "tests",
+      "sha": "c98982c476395d52cd8e919b4b79921000eef78f",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/c98982c476395d52cd8e919b4b79921000eef78f"
+    },
+    {
+      "mode": "100644",
+      "path": "tests/test_contract_gate.py",
+      "sha": "406782b4b16dcbb667b982db84b303d69b7b8b47",
+      "size": 7330,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/406782b4b16dcbb667b982db84b303d69b7b8b47"
+    },
+    {
+      "mode": "100644",
+      "path": "tests/test_evidence.py",
+      "sha": "ec2fa3df68090711ba33c3e40a3868f0a40439be",
+      "size": 1866,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ec2fa3df68090711ba33c3e40a3868f0a40439be"
+    },
+    {
+      "mode": "100644",
+      "path": "tests/test_mutation_gaps.py",
+      "sha": "c1313d90618e7ebfac000bd86b587260cd93cf66",
+      "size": 4253,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/c1313d90618e7ebfac000bd86b587260cd93cf66"
+    },
+    {
+      "mode": "040000",
+      "path": "trusted-evidence",
+      "sha": "12cb639ebf21b1f387c5c5c8008b8117cd4d8e50",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/12cb639ebf21b1f387c5c5c8008b8117cd4d8e50"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/ADAPTERS.md",
+      "sha": "231b4b0176fff8ff5bc72561e5f7980726a448b7",
+      "size": 7773,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/231b4b0176fff8ff5bc72561e5f7980726a448b7"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/BASELINE_AUDIT.md",
+      "sha": "80befed919888a4f7ee3a898b08adbe93779d45f",
+      "size": 9218,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/80befed919888a4f7ee3a898b08adbe93779d45f"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/COLLECTOR.md",
+      "sha": "aba86c59c8f8369e0eb54dded1142a31285ff033",
+      "size": 5784,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/aba86c59c8f8369e0eb54dded1142a31285ff033"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/FILESYSTEM.md",
+      "sha": "bf2c3768c2158e74cd38536c69f5cbae20d44307",
+      "size": 6912,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/bf2c3768c2158e74cd38536c69f5cbae20d44307"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/PROTOCOL.md",
+      "sha": "6932cc1806719bc8b8a8f02a8ce88f8f541f9b40",
+      "size": 4752,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/6932cc1806719bc8b8a8f02a8ce88f8f541f9b40"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/PUBLICATION.md",
+      "sha": "0ef645d7ca562b4c84604b48f1264d58d75c4448",
+      "size": 1372,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/0ef645d7ca562b4c84604b48f1264d58d75c4448"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/RELEASE_REVIEW_ZH.txt",
+      "sha": "b65068a527809a146ec7041546f3aabfc04a2d23",
+      "size": 8884,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/b65068a527809a146ec7041546f3aabfc04a2d23"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/THREAT_MODEL.md",
+      "sha": "a625c417c0c2aa3641ee11e9a12b7713af384643",
+      "size": 7034,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a625c417c0c2aa3641ee11e9a12b7713af384643"
+    },
+    {
+      "mode": "040000",
+      "path": "trusted-evidence/adapter-fixtures",
+      "sha": "f6116072535e5752f00f44e021ef5d8472422475",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/f6116072535e5752f00f44e021ef5d8472422475"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/adapter-fixtures/claude_forged_permission.jsonl",
+      "sha": "80a3d4277033314928fe47b5c4f7e84ce17eead0",
+      "size": 756,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/80a3d4277033314928fe47b5c4f7e84ce17eead0"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/adapter-fixtures/claude_missing_result.jsonl",
+      "sha": "b95163c5532d9462033dfcdd302e7f73bb7333a3",
+      "size": 250,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/b95163c5532d9462033dfcdd302e7f73bb7333a3"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/adapter-fixtures/claude_normal.jsonl",
+      "sha": "d77330590c6c4aa7884cb83ed49de544ee2f75bf",
+      "size": 570,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/d77330590c6c4aa7884cb83ed49de544ee2f75bf"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/adapter-fixtures/claude_stop_background.jsonl",
+      "sha": "a944693c21c9c66f243d5307fb918f4cd1141a28",
+      "size": 739,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a944693c21c9c66f243d5307fb918f4cd1141a28"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/adapter-fixtures/empty.jsonl",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/adapter-fixtures/mcp_2025_normal.jsonl",
+      "sha": "eb343ea5073cb655234dd0b65a795540521c2a87",
+      "size": 395,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/eb343ea5073cb655234dd0b65a795540521c2a87"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/adapter-fixtures/mcp_2026_normal.jsonl",
+      "sha": "0d8811a6a47192f2eb5fc13028ff444f15c1f4c8",
+      "size": 614,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/0d8811a6a47192f2eb5fc13028ff444f15c1f4c8"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/adapter-fixtures/mcp_diagnostic_only.jsonl",
+      "sha": "82c83c2bec6c528fed322da476778a6069893840",
+      "size": 200,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/82c83c2bec6c528fed322da476778a6069893840"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/adapter-fixtures/mcp_input_required.jsonl",
+      "sha": "7f7cc0fedf7473124cda29fc624d85d8c06e7d04",
+      "size": 613,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/7f7cc0fedf7473124cda29fc624d85d8c06e7d04"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/baseline_repro.py",
+      "sha": "c31885d6745439b9cf696627c64a841783e5aa6f",
+      "size": 4823,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/c31885d6745439b9cf696627c64a841783e5aa6f"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/demo.py",
+      "sha": "c4fbb713b2bd43baa51f6453c49fdd195adef5e1",
+      "size": 3783,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/c4fbb713b2bd43baa51f6453c49fdd195adef5e1"
+    },
+    {
+      "mode": "040000",
+      "path": "trusted-evidence/evidence",
+      "sha": "4db273cc342fce5db3d71dd1ab481d3a8d95461a",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/4db273cc342fce5db3d71dd1ab481d3a8d95461a"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/README.md",
+      "sha": "11f931d7d7c7c77eb5a437cc51f800c0588b048e",
+      "size": 1849,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/11f931d7d7c7c77eb5a437cc51f800c0588b048e"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/baseline_results.json",
+      "sha": "d006c8d9aa8d00e6f7d76fd36467721531a749d7",
+      "size": 2355,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/d006c8d9aa8d00e6f7d76fd36467721531a749d7"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/baseline_unittest.json",
+      "sha": "dc4815f9f35de8ade1f2e22de25d5123c74928fc",
+      "size": 618,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/dc4815f9f35de8ade1f2e22de25d5123c74928fc"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/baseline_unittest.stderr.txt",
+      "sha": "6417a640e295010cc590baa0e621423c6120658c",
+      "size": 4078,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/6417a640e295010cc590baa0e621423c6120658c"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/baseline_unittest.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.json",
+      "sha": "630861fcbf291561371cf0070819d8970b7a3d7b",
+      "size": 59458,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/630861fcbf291561371cf0070819d8970b7a3d7b"
+    },
+    {
+      "mode": "040000",
+      "path": "trusted-evidence/evidence/core_mutations.logs",
+      "sha": "aec148b3ffd988f2eccd80b014057c5dd0996503",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/aec148b3ffd988f2eccd80b014057c5dd0996503"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/allow_replayed_consumption.stderr.txt",
+      "sha": "47d2cc46103e72e40975984e6c6a8fa2ba370e02",
+      "size": 22369,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/47d2cc46103e72e40975984e6c6a8fa2ba370e02"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/allow_replayed_consumption.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/baseline.stderr.txt",
+      "sha": "5ddc6410ee54d3cef08dabd93cd1b6617d577ff2",
+      "size": 12759,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/5ddc6410ee54d3cef08dabd93cd1b6617d577ff2"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/baseline.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_authentication.stderr.txt",
+      "sha": "1ec9350c35f4e5cede44122257dfd157e2688684",
+      "size": 19817,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/1ec9350c35f4e5cede44122257dfd157e2688684"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_authentication.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_authorization_expired.stderr.txt",
+      "sha": "141863dd54da4d311f617d9779eb1349d7b6331e",
+      "size": 16788,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/141863dd54da4d311f617d9779eb1349d7b6331e"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_authorization_expired.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_collection_mode.stderr.txt",
+      "sha": "3c1eb09c352348815f2ac641760893c083c10827",
+      "size": 14800,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/3c1eb09c352348815f2ac641760893c083c10827"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_collection_mode.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_current_tree_changed.stderr.txt",
+      "sha": "fd80fb1cf046a413664a50dd13f90f12c8ab9d71",
+      "size": 22891,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/fd80fb1cf046a413664a50dd13f90f12c8ab9d71"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_current_tree_changed.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_dispatch_time.stderr.txt",
+      "sha": "41ab17e9123a45ab8d8b702c43844ebff4d888ce",
+      "size": 14741,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/41ab17e9123a45ab8d8b702c43844ebff4d888ce"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_dispatch_time.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_event_chain.stderr.txt",
+      "sha": "038f7723166f827bb4c509700b620916da630f72",
+      "size": 16344,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/038f7723166f827bb4c509700b620916da630f72"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_event_chain.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_event_count.stderr.txt",
+      "sha": "64c7fe5ea44e7ade72391d4c0da40ee5045eff61",
+      "size": 14745,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/64c7fe5ea44e7ade72391d4c0da40ee5045eff61"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_event_count.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_event_run.stderr.txt",
+      "sha": "fcb989f1ad8b52085ed313bf4b9af6c9b143ac6e",
+      "size": 14776,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/fcb989f1ad8b52085ed313bf4b9af6c9b143ac6e"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_event_run.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_execution_failed.stderr.txt",
+      "sha": "122f8ae34b8f7efb61ea1a8719436e64c86c9d78",
+      "size": 14762,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/122f8ae34b8f7efb61ea1a8719436e64c86c9d78"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_execution_failed.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_expired_run.stderr.txt",
+      "sha": "745b50dce751a2abfc5c88c58a247372f0fb8b7d",
+      "size": 14781,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/745b50dce751a2abfc5c88c58a247372f0fb8b7d"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_expired_run.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_external_effect_unverified.stderr.txt",
+      "sha": "9d15fb4d73aba253931075542929ffa04c38fe49",
+      "size": 14934,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/9d15fb4d73aba253931075542929ffa04c38fe49"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_external_effect_unverified.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_false_completion.stderr.txt",
+      "sha": "4a97de5250bf383e2050a7aeffb0e967cfe5e906",
+      "size": 18456,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/4a97de5250bf383e2050a7aeffb0e967cfe5e906"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_false_completion.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_grant_scope.stderr.txt",
+      "sha": "42bd17cd65db3c335433e505b943cfd99c9ae292",
+      "size": 16723,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/42bd17cd65db3c335433e505b943cfd99c9ae292"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_grant_scope.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_grant_time.stderr.txt",
+      "sha": "3bdd8c4eda0e532d1326a217758187d5c0840146",
+      "size": 14798,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/3bdd8c4eda0e532d1326a217758187d5c0840146"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_grant_time.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_handoff_changed.stderr.txt",
+      "sha": "2706e01f306259a773742704bd5323f97df5945e",
+      "size": 14840,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/2706e01f306259a773742704bd5323f97df5945e"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_handoff_changed.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_incomplete_collection.stderr.txt",
+      "sha": "ff09be368753c5dc0da3d87e001ccbf376ae60e6",
+      "size": 14791,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ff09be368753c5dc0da3d87e001ccbf376ae60e6"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_incomplete_collection.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_inventory.stderr.txt",
+      "sha": "7133ab2a13f6bf3ad0c0795c6950827207f12b2c",
+      "size": 14788,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/7133ab2a13f6bf3ad0c0795c6950827207f12b2c"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_inventory.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_isolated_python_required.stderr.txt",
+      "sha": "30619fd3fc2f230499f13ffb34cb2bc88bc906d6",
+      "size": 14730,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/30619fd3fc2f230499f13ffb34cb2bc88bc906d6"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_isolated_python_required.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_lifecycle.stderr.txt",
+      "sha": "86e544f8e35049e2c031b22c13254dc029e5c67c",
+      "size": 14768,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/86e544f8e35049e2c031b22c13254dc029e5c67c"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_lifecycle.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_post_verify_tamper.stderr.txt",
+      "sha": "019d94735ec5eb7d620a7a98a63db37134673dd1",
+      "size": 14827,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/019d94735ec5eb7d620a7a98a63db37134673dd1"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_post_verify_tamper.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_premature_completion.stderr.txt",
+      "sha": "332e194ce244468c882421cc49ba32971034cfaf",
+      "size": 14829,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/332e194ce244468c882421cc49ba32971034cfaf"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_premature_completion.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_read_only_effect.stderr.txt",
+      "sha": "b5f849cd086b45428ca214b772764456d3a20090",
+      "size": 14777,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/b5f849cd086b45428ca214b772764456d3a20090"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_read_only_effect.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_role_separation.stderr.txt",
+      "sha": "c40bf0a35ca005b5d13329bc54d6013f43231409",
+      "size": 14764,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/c40bf0a35ca005b5d13329bc54d6013f43231409"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_role_separation.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_run_binding.stderr.txt",
+      "sha": "b904b71d7031aa26a712521bee35e182a3473f8a",
+      "size": 18247,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/b904b71d7031aa26a712521bee35e182a3473f8a"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_run_binding.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_seal_binding.stderr.txt",
+      "sha": "c5fa61df54598cdc19cd5e52e09216348aaeb083",
+      "size": 16710,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/c5fa61df54598cdc19cd5e52e09216348aaeb083"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_seal_binding.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_seal_head.stderr.txt",
+      "sha": "35003569e71da5ada6fe3b57453be0ccef605913",
+      "size": 14740,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/35003569e71da5ada6fe3b57453be0ccef605913"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_seal_head.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_start_binding.stderr.txt",
+      "sha": "5d6f4d7c5314babfa685aa6f8bf8c895df5167c6",
+      "size": 14756,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/5d6f4d7c5314babfa685aa6f8bf8c895df5167c6"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_start_binding.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_state_permissions.stderr.txt",
+      "sha": "b565bd873efa8b18de06bebf4fbb2be7a46c35bc",
+      "size": 14813,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/b565bd873efa8b18de06bebf4fbb2be7a46c35bc"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_state_permissions.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_trust_location.stderr.txt",
+      "sha": "166bbb8b653a23bdc67034dea327c958e4191a24",
+      "size": 14822,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/166bbb8b653a23bdc67034dea327c958e4191a24"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_trust_location.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_trust_roots.stderr.txt",
+      "sha": "52162cd9060a3f7842a1d751e8a43abbee44f5aa",
+      "size": 14748,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/52162cd9060a3f7842a1d751e8a43abbee44f5aa"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_trust_roots.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_unclosed_run.stderr.txt",
+      "sha": "368d7e852c14310ed78ced58bfddcff1a2ce56fa",
+      "size": 14976,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/368d7e852c14310ed78ced58bfddcff1a2ce56fa"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_unclosed_run.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_unlogged_effect.stderr.txt",
+      "sha": "20317725157d8642b3cf9f3ba6eddeb6276748f3",
+      "size": 16806,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/20317725157d8642b3cf9f3ba6eddeb6276748f3"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_unlogged_effect.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_unproven_coverage.stderr.txt",
+      "sha": "ece9b828b75f11774d0a985f87821d60244a7b25",
+      "size": 14851,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ece9b828b75f11774d0a985f87821d60244a7b25"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_unproven_coverage.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_unused_grants.stderr.txt",
+      "sha": "e83823d85872f03ef76c605e50b9d79815eb965c",
+      "size": 14745,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e83823d85872f03ef76c605e50b9d79815eb965c"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_unused_grants.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_verification_failed.stderr.txt",
+      "sha": "cce393eaa04d16456aa947ea2e95913f73d9959b",
+      "size": 14810,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/cce393eaa04d16456aa947ea2e95913f73d9959b"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_verification_failed.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_verifier_role.stderr.txt",
+      "sha": "a5a40d5110771153bc417bc9db15289e5e907976",
+      "size": 16844,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a5a40d5110771153bc417bc9db15289e5e907976"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_verifier_role.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_write_evidence.stderr.txt",
+      "sha": "d405172c25b05ff54f4d4531d562fd146b75e94a",
+      "size": 16384,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/d405172c25b05ff54f4d4531d562fd146b75e94a"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/core_mutations.logs/disable_write_evidence.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/directory_scope_limit.json",
+      "sha": "08abb836dd3e88fb3fae40eeaca4bac295435aca",
+      "size": 9747,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/08abb836dd3e88fb3fae40eeaca4bac295435aca"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/fs_mutations.json",
+      "sha": "9bdc319a00b2049e56a777f903b48608a178a837",
+      "size": 108597,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/9bdc319a00b2049e56a777f903b48608a178a837"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/fs_mutations_initial.json",
+      "sha": "e49f1ef090fe9718d52c929f2898bb41ef323355",
+      "size": 106857,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e49f1ef090fe9718d52c929f2898bb41ef323355"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/independent_review.json",
+      "sha": "7f38b8de59d1bce325d03075e7b0817bdaceaea9",
+      "size": 1261,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/7f38b8de59d1bce325d03075e7b0817bdaceaea9"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/initial_combined_smoke.json",
+      "sha": "bded5695f0e24f64294d130970680f99fc6bed2f",
+      "size": 616,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/bded5695f0e24f64294d130970680f99fc6bed2f"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/initial_combined_smoke.stderr.txt",
+      "sha": "93a36fdbd9df3768636812902df906bb547fdf2e",
+      "size": 9864,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/93a36fdbd9df3768636812902df906bb547fdf2e"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/initial_combined_smoke.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/package_check.json",
+      "sha": "3ce0c659d877403a8ee5ef08ace72339d71edc6c",
+      "size": 62359,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/3ce0c659d877403a8ee5ef08ace72339d71edc6c"
+    },
+    {
+      "mode": "040000",
+      "path": "trusted-evidence/evidence/release",
+      "sha": "d99a4a6634b1eaa47d01d5230e32106763cc8c28",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/d99a4a6634b1eaa47d01d5230e32106763cc8c28"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/00_upstream_integrity.runtime.json",
+      "sha": "c0a70b9331a10dc4728f1e47c2f1bf920bd6e266",
+      "size": 1339,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/c0a70b9331a10dc4728f1e47c2f1bf920bd6e266"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/00_upstream_integrity.stderr.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/00_upstream_integrity.stdout.txt",
+      "sha": "e704f099cc8668dc267cde733e7a1abe9b7ae6e8",
+      "size": 41,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e704f099cc8668dc267cde733e7a1abe9b7ae6e8"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/01_legacy_unittest.runtime.json",
+      "sha": "d6c3d573bb70ad2228c93afeaab38dcee8e6a9b0",
+      "size": 6239,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/d6c3d573bb70ad2228c93afeaab38dcee8e6a9b0"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/01_legacy_unittest.stderr.txt",
+      "sha": "20823d9b51b1019adf0b37e4b894f104fa090667",
+      "size": 4078,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/20823d9b51b1019adf0b37e4b894f104fa090667"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/01_legacy_unittest.stdout.txt",
+      "sha": "f78ca6665ad03de0229b39d94c565909701f91e7",
+      "size": 133,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/f78ca6665ad03de0229b39d94c565909701f91e7"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/02_extension_unittest.runtime.json",
+      "sha": "4aafb3ae99d2756a0b80387fab5775b0705a4e30",
+      "size": 28293,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/4aafb3ae99d2756a0b80387fab5775b0705a4e30"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/02_extension_unittest.stderr.txt",
+      "sha": "a557e50158ee6dacbb02c74e0faba074a28606ed",
+      "size": 25923,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a557e50158ee6dacbb02c74e0faba074a28606ed"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/02_extension_unittest.stdout.txt",
+      "sha": "caca944f22feee01932fa0b002f1c8a4a451a04d",
+      "size": 134,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/caca944f22feee01932fa0b002f1c8a4a451a04d"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/03_legacy_mutations.runtime.json",
+      "sha": "a66cbaf2fa42931592fe3f864b839b7488f03dab",
+      "size": 2246,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a66cbaf2fa42931592fe3f864b839b7488f03dab"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/03_legacy_mutations.stderr.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/03_legacy_mutations.stdout.txt",
+      "sha": "0bb504957193463c47816e5ed3c2b2be44631fda",
+      "size": 1162,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/0bb504957193463c47816e5ed3c2b2be44631fda"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/04_filesystem_mutations.runtime.json",
+      "sha": "a74f665f14fdfb40e49d24e9c82ae99e1e259f36",
+      "size": 2258,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a74f665f14fdfb40e49d24e9c82ae99e1e259f36"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/04_filesystem_mutations.stderr.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/04_filesystem_mutations.stdout.txt",
+      "sha": "4c7588fcb8cbaac10113f5cd8183f35d004aef4d",
+      "size": 911,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/4c7588fcb8cbaac10113f5cd8183f35d004aef4d"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/05_core_mutations.runtime.json",
+      "sha": "74cb08074b0f033dc98d9417a406f4db80d3095f",
+      "size": 1488,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/74cb08074b0f033dc98d9417a406f4db80d3095f"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/05_core_mutations.stderr.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/05_core_mutations.stdout.txt",
+      "sha": "70a18ab19578da5e0bb0bdecd697814761e41df4",
+      "size": 166,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/70a18ab19578da5e0bb0bdecd697814761e41df4"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/06_real_subprocess_smoke.runtime.json",
+      "sha": "87afc1ee2d3303d745028990be4e5fe9be131fb2",
+      "size": 1884,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/87afc1ee2d3303d745028990be4e5fe9be131fb2"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/06_real_subprocess_smoke.stderr.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/06_real_subprocess_smoke.stdout.txt",
+      "sha": "879dc9b847fc315f02dfb97aedad60af93065c18",
+      "size": 343,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/879dc9b847fc315f02dfb97aedad60af93065c18"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/07_baseline_gaps.runtime.json",
+      "sha": "94e0b2afedcdbcf96e1809d61f24742ed29da056",
+      "size": 1564,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/94e0b2afedcdbcf96e1809d61f24742ed29da056"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/07_baseline_gaps.stderr.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/07_baseline_gaps.stdout.txt",
+      "sha": "a8a77f0fbf03aa160075e7cb0998a77203ff1f31",
+      "size": 128,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a8a77f0fbf03aa160075e7cb0998a77203ff1f31"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/08_tamper_unittest.runtime.json",
+      "sha": "55d5c11834b27fe1b6fe2cdd67ee7c9e9a36913e",
+      "size": 4132,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/55d5c11834b27fe1b6fe2cdd67ee7c9e9a36913e"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/08_tamper_unittest.stderr.txt",
+      "sha": "4a73c49c19b6956f119672e4cd6f19a6971c80e9",
+      "size": 1932,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/4a73c49c19b6956f119672e4cd6f19a6971c80e9"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/08_tamper_unittest.stdout.txt",
+      "sha": "768bf797a6a180249b0526d7800c442ead753bc8",
+      "size": 133,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/768bf797a6a180249b0526d7800c442ead753bc8"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/09_tamper_mutations.runtime.json",
+      "sha": "087889f1573e8680534a31abfad7ff8187f82c13",
+      "size": 2419,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/087889f1573e8680534a31abfad7ff8187f82c13"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/09_tamper_mutations.stderr.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/09_tamper_mutations.stdout.txt",
+      "sha": "d79f002df3b1c4db66b8aa35d4b37e38869704ed",
+      "size": 1280,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/d79f002df3b1c4db66b8aa35d4b37e38869704ed"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/baseline_gaps.json",
+      "sha": "83145f23dea2af1db936e0f9458059de1d560df3",
+      "size": 2358,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/83145f23dea2af1db936e0f9458059de1d560df3"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.json",
+      "sha": "d6313dcb346d739da3226648ca9e6be6a58627f2",
+      "size": 59339,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/d6313dcb346d739da3226648ca9e6be6a58627f2"
+    },
+    {
+      "mode": "040000",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs",
+      "sha": "d0cb573c09f883a0b1b4c21b43644e9f28dc93eb",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/d0cb573c09f883a0b1b4c21b43644e9f28dc93eb"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/allow_replayed_consumption.stderr.txt",
+      "sha": "c179e18ba7031d7255d0e9729a94aed33c778ea1",
+      "size": 22351,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/c179e18ba7031d7255d0e9729a94aed33c778ea1"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/allow_replayed_consumption.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/baseline.stderr.txt",
+      "sha": "655a6904acbb824f6a35ff52e362e6991487c78c",
+      "size": 12759,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/655a6904acbb824f6a35ff52e362e6991487c78c"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/baseline.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_authentication.stderr.txt",
+      "sha": "0beffe04c528cc99a199870fbb1b83c9e9fe7ec2",
+      "size": 19793,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/0beffe04c528cc99a199870fbb1b83c9e9fe7ec2"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_authentication.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_authorization_expired.stderr.txt",
+      "sha": "797e67bf317b84c4b16f3def63053e75ed61be03",
+      "size": 16776,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/797e67bf317b84c4b16f3def63053e75ed61be03"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_authorization_expired.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_collection_mode.stderr.txt",
+      "sha": "5f225bc48992ce1c0a00af9b9233bb9a2cb281bb",
+      "size": 14794,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/5f225bc48992ce1c0a00af9b9233bb9a2cb281bb"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_collection_mode.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_current_tree_changed.stderr.txt",
+      "sha": "36ffab14a8af80c664f8d42931b5c8ec730b03bd",
+      "size": 22861,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/36ffab14a8af80c664f8d42931b5c8ec730b03bd"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_current_tree_changed.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_dispatch_time.stderr.txt",
+      "sha": "1bd0fc72563eed97db16c15bb9f0d269c0cb1596",
+      "size": 14735,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/1bd0fc72563eed97db16c15bb9f0d269c0cb1596"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_dispatch_time.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_event_chain.stderr.txt",
+      "sha": "60d2673b127cb320a332125312cde3f15bdc1215",
+      "size": 16332,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/60d2673b127cb320a332125312cde3f15bdc1215"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_event_chain.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_event_count.stderr.txt",
+      "sha": "199af601fcaf119f74990b706cac5fe34c57de58",
+      "size": 14739,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/199af601fcaf119f74990b706cac5fe34c57de58"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_event_count.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_event_run.stderr.txt",
+      "sha": "be6241107118567b3a0649dc56c7c1335ccf49cd",
+      "size": 14770,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/be6241107118567b3a0649dc56c7c1335ccf49cd"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_event_run.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_execution_failed.stderr.txt",
+      "sha": "615d226ca97f08af4e384d6e3bce3069ae234562",
+      "size": 14756,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/615d226ca97f08af4e384d6e3bce3069ae234562"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_execution_failed.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_expired_run.stderr.txt",
+      "sha": "2bc0d3f6113a16147aa0d8bc9b0cea39142fdd5c",
+      "size": 14775,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/2bc0d3f6113a16147aa0d8bc9b0cea39142fdd5c"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_expired_run.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_external_effect_unverified.stderr.txt",
+      "sha": "5b3fa012d880a60791e8c394fb0f97882b9fa8c5",
+      "size": 14928,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/5b3fa012d880a60791e8c394fb0f97882b9fa8c5"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_external_effect_unverified.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_false_completion.stderr.txt",
+      "sha": "09140874a459c578886ad73dbaa9812758530bbd",
+      "size": 18438,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/09140874a459c578886ad73dbaa9812758530bbd"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_false_completion.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_grant_scope.stderr.txt",
+      "sha": "148b57ff60b447190f97d82c54a2f52a144804ea",
+      "size": 16711,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/148b57ff60b447190f97d82c54a2f52a144804ea"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_grant_scope.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_grant_time.stderr.txt",
+      "sha": "92d5a476d46687387e2724a9b50c1223ec65de60",
+      "size": 14792,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/92d5a476d46687387e2724a9b50c1223ec65de60"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_grant_time.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_handoff_changed.stderr.txt",
+      "sha": "ca13fdaf508893c77f178b62604e5cbe992cfc13",
+      "size": 14834,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ca13fdaf508893c77f178b62604e5cbe992cfc13"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_handoff_changed.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_incomplete_collection.stderr.txt",
+      "sha": "a51277c6c8e380aa0b71dee3171bc1a46e7faf46",
+      "size": 14785,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a51277c6c8e380aa0b71dee3171bc1a46e7faf46"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_incomplete_collection.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_inventory.stderr.txt",
+      "sha": "e1c5269be712a1c0e7ce2d58e76d788d7dc20946",
+      "size": 14782,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e1c5269be712a1c0e7ce2d58e76d788d7dc20946"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_inventory.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_isolated_python_required.stderr.txt",
+      "sha": "89c4cc4397d03408cc63683572336c9e77996881",
+      "size": 14727,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/89c4cc4397d03408cc63683572336c9e77996881"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_isolated_python_required.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_lifecycle.stderr.txt",
+      "sha": "f06e7f703d27aaf4c01a55fcb0770387032c99ed",
+      "size": 14762,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/f06e7f703d27aaf4c01a55fcb0770387032c99ed"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_lifecycle.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_post_verify_tamper.stderr.txt",
+      "sha": "325b4f8fa0cb837d5e23b4e5785707e8d670024d",
+      "size": 14821,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/325b4f8fa0cb837d5e23b4e5785707e8d670024d"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_post_verify_tamper.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_premature_completion.stderr.txt",
+      "sha": "26197b84d1d12c05b35aac811efa9cc6f379294b",
+      "size": 14823,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/26197b84d1d12c05b35aac811efa9cc6f379294b"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_premature_completion.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_read_only_effect.stderr.txt",
+      "sha": "552be05521382062d207059916f4f0b807a6367f",
+      "size": 14771,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/552be05521382062d207059916f4f0b807a6367f"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_read_only_effect.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_role_separation.stderr.txt",
+      "sha": "e36644b76c00d06632279487b0997762afda3b62",
+      "size": 14758,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e36644b76c00d06632279487b0997762afda3b62"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_role_separation.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_run_binding.stderr.txt",
+      "sha": "a55fef9bd245057ee38c4e95230bd6c813c27566",
+      "size": 18229,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a55fef9bd245057ee38c4e95230bd6c813c27566"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_run_binding.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_seal_binding.stderr.txt",
+      "sha": "a18f0f381ae480d40583d01b87ab4b0a460ad174",
+      "size": 16698,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a18f0f381ae480d40583d01b87ab4b0a460ad174"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_seal_binding.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_seal_head.stderr.txt",
+      "sha": "a0cfec3acdd07e2b56e60bd9213dfded0d66cc23",
+      "size": 14734,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/a0cfec3acdd07e2b56e60bd9213dfded0d66cc23"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_seal_head.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_start_binding.stderr.txt",
+      "sha": "405ec50bc46f075fab2fb41af831d14eb70895ab",
+      "size": 14750,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/405ec50bc46f075fab2fb41af831d14eb70895ab"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_start_binding.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_state_permissions.stderr.txt",
+      "sha": "d5c30f154b9cecb1c60a77983e12a470f67b1170",
+      "size": 14807,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/d5c30f154b9cecb1c60a77983e12a470f67b1170"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_state_permissions.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_trust_location.stderr.txt",
+      "sha": "be106d0c607fc8c7d0e46bcec0b8f4b1bfc029bf",
+      "size": 14816,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/be106d0c607fc8c7d0e46bcec0b8f4b1bfc029bf"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_trust_location.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_trust_roots.stderr.txt",
+      "sha": "5408253b80a7f92d5c82dcbbd7b6c21631d36ef5",
+      "size": 14742,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/5408253b80a7f92d5c82dcbbd7b6c21631d36ef5"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_trust_roots.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_unclosed_run.stderr.txt",
+      "sha": "453e59f211cbecf0d0b329e957424f59ffc98d2f",
+      "size": 14970,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/453e59f211cbecf0d0b329e957424f59ffc98d2f"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_unclosed_run.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_unlogged_effect.stderr.txt",
+      "sha": "238b592d52d20ce6be29be23c1b018a635a2b5e7",
+      "size": 16794,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/238b592d52d20ce6be29be23c1b018a635a2b5e7"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_unlogged_effect.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_unproven_coverage.stderr.txt",
+      "sha": "f1e80bf50722bb1c73dc298d67c134b05b653974",
+      "size": 14845,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/f1e80bf50722bb1c73dc298d67c134b05b653974"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_unproven_coverage.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_unused_grants.stderr.txt",
+      "sha": "5af9dfb38963e9435a632f20f31ab259214ebc2d",
+      "size": 14739,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/5af9dfb38963e9435a632f20f31ab259214ebc2d"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_unused_grants.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_verification_failed.stderr.txt",
+      "sha": "06bc3cc7af4216e90de4bdab4be0c9fbd6370059",
+      "size": 14804,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/06bc3cc7af4216e90de4bdab4be0c9fbd6370059"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_verification_failed.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_verifier_role.stderr.txt",
+      "sha": "14d1a4a22c3872936136fa20daaf1d7859963074",
+      "size": 16832,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/14d1a4a22c3872936136fa20daaf1d7859963074"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_verifier_role.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_write_evidence.stderr.txt",
+      "sha": "fb106c2771171fdeb469e48a995ce41ddb3b08c6",
+      "size": 16372,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/fb106c2771171fdeb469e48a995ce41ddb3b08c6"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/core_mutations.logs/disable_write_evidence.stdout.txt",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/fs_mutations.json",
+      "sha": "71fac9367fa83ca6e857c7822be87d85177e669d",
+      "size": 108597,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/71fac9367fa83ca6e857c7822be87d85177e669d"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/smoke.json",
+      "sha": "8583785d43376123283ad330c0043b440ee8d45f",
+      "size": 32721,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/8583785d43376123283ad330c0043b440ee8d45f"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/source_inventory.json",
+      "sha": "7e83f4601709dc46cbda5f40a20626e245ec810c",
+      "size": 19058,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/7e83f4601709dc46cbda5f40a20626e245ec810c"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/summary.json",
+      "sha": "0f450a10087601be7673630d7cfd13d08b63bc7c",
+      "size": 75634,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/0f450a10087601be7673630d7cfd13d08b63bc7c"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/evidence/release/upstream_integrity.json",
+      "sha": "08662b4c5b855195269e3cf7d6a394aa4d89aa89",
+      "size": 19217,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/08662b4c5b855195269e3cf7d6a394aa4d89aa89"
+    },
+    {
+      "mode": "040000",
+      "path": "trusted-evidence/patches",
+      "sha": "0641ecc1c7b22be271af8c20dcf5633c00cbb005",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/0641ecc1c7b22be271af8c20dcf5633c00cbb005"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/patches/README.md",
+      "sha": "b9ddbabe146eb2f7eefe01717dd76d910ef33d2f",
+      "size": 577,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/b9ddbabe146eb2f7eefe01717dd76d910ef33d2f"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/patches/trusted-evidence.patch",
+      "sha": "c1cc5a3eb2b1a6637272f249506b7fed9dbf9d99",
+      "size": 308886,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/c1cc5a3eb2b1a6637272f249506b7fed9dbf9d99"
+    },
+    {
+      "mode": "040000",
+      "path": "trusted-evidence/provenance",
+      "sha": "ac4ba1a78f35ef99182870286651b76e5d5ec4c8",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/ac4ba1a78f35ef99182870286651b76e5d5ec4c8"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/provenance/final_head_check.json",
+      "sha": "7048aecb0f602e6126a0c7ad73b55af31016d5ae",
+      "size": 321,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/7048aecb0f602e6126a0c7ad73b55af31016d5ae"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/provenance/original-delivery-manifest.json",
+      "sha": "72bc51ac33b30ed2df7bc3bc882ebbaa206f0d9f",
+      "size": 62482,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/72bc51ac33b30ed2df7bc3bc882ebbaa206f0d9f"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/provenance/upstream.json",
+      "sha": "daed6c67d7a41caf3aa5f244543784ff91fbccd3",
+      "size": 12883,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/daed6c67d7a41caf3aa5f244543784ff91fbccd3"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/provenance/watchlist.json",
+      "sha": "c50117d5214aab3b60c29f23ef3f8a3baca6ffe5",
+      "size": 1492,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/c50117d5214aab3b60c29f23ef3f8a3baca6ffe5"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/reproduce.py",
+      "sha": "817cec4649b0937e3bcd5ede47f2212872ee990f",
+      "size": 26158,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/817cec4649b0937e3bcd5ede47f2212872ee990f"
+    },
+    {
+      "mode": "040000",
+      "path": "trusted-evidence/tests",
+      "sha": "8c1ffaf4ddb4077c1601747503a2a3509d770b01",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/8c1ffaf4ddb4077c1601747503a2a3509d770b01"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/tests/evidence_fixture.py",
+      "sha": "dcca6631aff63ae56d1fe9fd8e6e416cc16f4446",
+      "size": 8519,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/dcca6631aff63ae56d1fe9fd8e6e416cc16f4446"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/tests/test_adapters.py",
+      "sha": "360b4135d441dddfa8f644a5072034b491fbf58c",
+      "size": 18100,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/360b4135d441dddfa8f644a5072034b491fbf58c"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/tests/test_collector.py",
+      "sha": "3467ead353d4c8482ce71d3fb3f0e219544daa8a",
+      "size": 11941,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/3467ead353d4c8482ce71d3fb3f0e219544daa8a"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/tests/test_evidence_fs.py",
+      "sha": "af119842aec4a1699b430b668c123695591fdf2a",
+      "size": 13288,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/af119842aec4a1699b430b668c123695591fdf2a"
+    },
+    {
+      "mode": "100644",
+      "path": "trusted-evidence/tests/test_evidence_security.py",
+      "sha": "e6fee5bb0edcab8cf1fd7a850efdb8374d8e98e3",
+      "size": 27114,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/e6fee5bb0edcab8cf1fd7a850efdb8374d8e98e3"
+    },
+    {
+      "mode": "040000",
+      "path": "universe-gate",
+      "sha": "497f832abf054bf068ae6cd2587bd4927e50d8cf",
+      "type": "tree",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/497f832abf054bf068ae6cd2587bd4927e50d8cf"
+    },
+    {
+      "mode": "100644",
+      "path": "universe-gate/LICENSE",
+      "sha": "ec1dbe6097db36b3ef063646cd0fc72742e3804d",
+      "size": 1061,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ec1dbe6097db36b3ef063646cd0fc72742e3804d"
+    },
+    {
+      "mode": "100644",
+      "path": "universe-gate/README.md",
+      "sha": "ff103fd95fd364a0a8a02951727c8531f5d4577b",
+      "size": 4760,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ff103fd95fd364a0a8a02951727c8531f5d4577b"
+    },
+    {
+      "mode": "100644",
+      "path": "universe-gate/make_examples.py",
+      "sha": "0c79a421a3b8cdebb8a645f71ac23c5edb4ba22b",
+      "size": 3034,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/0c79a421a3b8cdebb8a645f71ac23c5edb4ba22b"
+    },
+    {
+      "mode": "100644",
+      "path": "universe-gate/mutate.py",
+      "sha": "ce3d975ebb5500466b9377709f9436e3b89b90e3",
+      "size": 3050,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/ce3d975ebb5500466b9377709f9436e3b89b90e3"
+    },
+    {
+      "mode": "100644",
+      "path": "universe-gate/test_universe_gate.py",
+      "sha": "73452457d1fd7342067d18a6f1a268aefadee62c",
+      "size": 10451,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/73452457d1fd7342067d18a6f1a268aefadee62c"
+    },
+    {
+      "mode": "100644",
+      "path": "universe-gate/universe_gate.py",
+      "sha": "15e165496f27699d5af18ca2367ff27166b45aa7",
+      "size": 9555,
+      "type": "blob",
+      "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/blobs/15e165496f27699d5af18ca2367ff27166b45aa7"
+    }
+  ],
+  "truncated": false,
+  "url": "https://api.github.com/repos/Lyrapower/contract-gate/git/trees/e0020a659ad0cfd8da12fdfe1c15e36d4cf898af"
+}

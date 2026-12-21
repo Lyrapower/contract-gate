@@ -1,0 +1,95 @@
+{
+  "schema": "fill-gate/runner-shadow-initial/v1",
+  "started_at_utc": "2026-12-21T04:58:10.324896+00:00",
+  "duration_seconds": 0.12940624400016532,
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-I",
+    "-B",
+    "/tmp/fill-runner-shadow-before-w4gpjzth/source/test_runner.py",
+    "--output",
+    "/tmp/fill-runner-shadow-before-w4gpjzth/report.json"
+  ],
+  "cwd": "/tmp/fill-runner-shadow-before-w4gpjzth/source",
+  "returncode": 2,
+  "stdout": "FILL_GATE_TEST_RESULT {\"assertion_failures\": 0, \"inputs_unchanged\": true, \"runtime_errors\": 0, \"skipped\": 0, \"status\": \"IMPORT_OR_HARNESS_ERROR\", \"tests_run\": 0}\n",
+  "stderr": "",
+  "runner_sha256": "864f275051d9c64b2e31e8a5add6acb39c52c5c5eb13a97e54bedbf0929172a1",
+  "core_sha256": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d",
+  "shadow_module_executed": true,
+  "report": {
+    "assertion_failures": [],
+    "compiled_sources": [
+      {
+        "bytes": 18340,
+        "module": "fill_gate",
+        "path": "/tmp/fill-runner-shadow-before-w4gpjzth/source/fill_gate.py",
+        "sha256": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d"
+      }
+    ],
+    "duration_seconds": 0.016668,
+    "execution_verified": false,
+    "expected_failures": [],
+    "finished_at_utc": "2026-12-21T04:58:10.442470+00:00",
+    "harness_error": "RuntimeError('FILL_RUNNER_SHADOW_PROBE')",
+    "harness_traceback": "Traceback (most recent call last):\n  File \"/tmp/fill-runner-shadow-before-w4gpjzth/source/test_runner.py\", line 265, in run_tests\n    _load_source(\"fill_gate\", root / \"fill_gate.py\", report[\"compiled_sources\"])\n  File \"/tmp/fill-runner-shadow-before-w4gpjzth/source/test_runner.py\", line 193, in _load_source\n    exec(compile(raw, str(path), \"exec\", dont_inherit=True, optimize=0), module.__dict__)\n  File \"/tmp/fill-runner-shadow-before-w4gpjzth/source/fill_gate.py\", line 13, in <module>\n    from fractions import Fraction\n  File \"/tmp/fill-runner-shadow-before-w4gpjzth/source/fractions.py\", line 3, in <module>\n    raise RuntimeError(\"FILL_RUNNER_SHADOW_PROBE\")\nRuntimeError: FILL_RUNNER_SHADOW_PROBE\n",
+    "ignored_environment_names": [],
+    "input_inventory_after": [
+      {
+        "bytes": 18340,
+        "path": "fill_gate.py",
+        "sha256": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d"
+      },
+      {
+        "bytes": 134,
+        "path": "fractions.py",
+        "sha256": "3baad129385a977496d5776a17377d927bfef31d1a061f8434608f9c42f07d89"
+      },
+      {
+        "bytes": 14558,
+        "path": "test_runner.py",
+        "sha256": "864f275051d9c64b2e31e8a5add6acb39c52c5c5eb13a97e54bedbf0929172a1"
+      },
+      {
+        "bytes": 105,
+        "path": "tests/test_minimal.py",
+        "sha256": "6b96051002ac431bf8ed24244850dd1787155ebc8169940da60e35508deacbab"
+      }
+    ],
+    "input_inventory_before": [
+      {
+        "bytes": 18340,
+        "path": "fill_gate.py",
+        "sha256": "6a4bf1ae1efd445edde183463cf423e71442dfce02f6b3d5544d2087c53c392d"
+      },
+      {
+        "bytes": 134,
+        "path": "fractions.py",
+        "sha256": "3baad129385a977496d5776a17377d927bfef31d1a061f8434608f9c42f07d89"
+      },
+      {
+        "bytes": 14558,
+        "path": "test_runner.py",
+        "sha256": "864f275051d9c64b2e31e8a5add6acb39c52c5c5eb13a97e54bedbf0929172a1"
+      },
+      {
+        "bytes": 105,
+        "path": "tests/test_minimal.py",
+        "sha256": "6b96051002ac431bf8ed24244850dd1787155ebc8169940da60e35508deacbab"
+      }
+    ],
+    "inputs_unchanged": true,
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "root": "/tmp/fill-runner-shadow-before-w4gpjzth/source",
+    "runtime_errors": [],
+    "schema": "fill-gate/test-evidence/v1",
+    "skipped": [],
+    "started_at_utc": "2026-12-21T04:58:10.425827+00:00",
+    "status": "IMPORT_OR_HARNESS_ERROR",
+    "tests_run": 0,
+    "trace_complete": false,
+    "unexpected_successes": []
+  },
+  "interpretation": "Actual new runner pre-fix defect. This is not a claim about any unseen historical fill-gate version."
+}
