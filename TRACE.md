@@ -89,6 +89,8 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 [`fill-gate/`](fill-gate/) checks the fills of a backtest against the quote tape: every fill is compared with the last quote before it, so buys below the ask, sells above the bid, quotes from after the fill, stale quotes and size above the displayed size are reported. When every position is flat it reprices all fills at the touch and fails a profit that only exists at mid. Zero dependencies, its own README and tests.
 
+[`purge-gate/`](purge-gate/) checks cross-validation splits whose labels span time ("return over the next 5 days"): it flags training samples whose label interval overlaps a test label, samples inside the embargo after a test block, and ids on both sides, and can write the purged splits. The embargo counts from the end of the last test label, so it is not used up by samples that already overlap. Zero dependencies, its own README and tests.
+
 ## License
 
 MIT
