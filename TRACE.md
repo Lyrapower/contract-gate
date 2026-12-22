@@ -91,6 +91,8 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 [`purge-gate/`](purge-gate/) checks cross-validation splits whose labels span time ("return over the next 5 days"): it flags training samples whose label interval overlaps a test label, samples inside the embargo after a test block, and ids on both sides, and can write the purged splits. The embargo counts from the end of the last test label, so it is not used up by samples that already overlap. Zero dependencies, its own README and tests.
 
+[`paired-gate/`](paired-gate/) checks whether a new agent or model really beats the old one on the same tasks: it pairs runs per task and passes "better" only when the bootstrap lower bound clears your margin and the exact paired test agrees. Dropped tasks and gaps in run ids are bad input. Zero dependencies, its own README (Chinese) and tests.
+
 ## License
 
 MIT
