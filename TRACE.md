@@ -95,6 +95,8 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 [`leak-gate/`](leak-gate/) checks the browsing trace of a web agent eval for contamination: a visited page that holds the question together with its answer fails, and a page that was not recorded, or came back empty, is unverifiable, not clean. Zero dependencies, its own README and tests.
 
+[`mesh-gate/`](mesh-gate/) checks an STL from an agent or CAD kernel before you accept it: holes, non-manifold edges and vertices, winding, inside-out parts, and an optional spec for volume, bounding box, shells and genus. Self-intersection is not checked. Zero dependencies, its own README and tests.
+
 ## License
 
 MIT
