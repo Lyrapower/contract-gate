@@ -93,6 +93,8 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 [`paired-gate/`](paired-gate/) checks whether a new agent or model really beats the old one on the same tasks: it pairs runs per task and passes "better" only when the bootstrap lower bound clears your margin and the exact paired test agrees. Dropped tasks and gaps in run ids are bad input. Zero dependencies, its own README (Chinese) and tests.
 
+[`leak-gate/`](leak-gate/) checks the browsing trace of a web agent eval for contamination: a visited page that holds the question together with its answer fails, and a page that was not recorded, or came back empty, is unverifiable, not clean. Zero dependencies, its own README and tests.
+
 ## License
 
 MIT
