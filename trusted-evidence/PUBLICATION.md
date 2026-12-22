@@ -1,3 +1,5 @@
+> Historical publication record for December 20. See [current scope](../RELEASE.md) for later changes.
+
 # Publication record
 
 This branch publishes the reviewed trusted-evidence extension after explicit

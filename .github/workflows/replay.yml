@@ -25,3 +25,5 @@ jobs:
         run: python3 -B -m unittest discover -s trusted-evidence/tests -q
       - name: Independent verifier and artifact handoff smoke
         run: python3 -I -B trusted-evidence/demo.py
+      - name: Check quickstart verdicts and artifact digest
+        run: python3 -I -B quickstart.py
