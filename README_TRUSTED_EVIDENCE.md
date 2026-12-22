@@ -1,7 +1,7 @@
 # Trusted execution evidence extension
 
 Additive, Python-standard-library-only evidence verification for contract-gate.
-The upstream CLI and its original files remain byte-for-byte unchanged.
+The upstream CLI remains unchanged. The homepage has evolved since the original evidence snapshot.
 
 **Acceptance scope:** exact operator-pinned operations and artifact byte predicates,
 authenticated broker observations, independent file verification, and checked-byte
@@ -13,10 +13,10 @@ consumption. Successful strict reports say `VERIFIED_SCOPED`; they always includ
 From a fresh extracted copy, with Python 3.10+ on a POSIX filesystem:
 
 ```bash
-python3 -I -B trusted-evidence/reproduce.py --output /absolute/new/evidence-run
+python3 -I -B release/replay.py ../evidence-run
 ```
 
-The output directory must be new or empty. This command performs real subprocess
+The wrapper restores only the pinned baseline README in a temporary copy. Choose a new output directory outside the checkout. This command performs real subprocess
 execution, the legacy regression/mutation suites, extension adversarial tests,
 source mutation tests, and negative baseline demonstrations. It writes commands,
 exit codes, test counts, full logs, file hashes, timestamps, and a summary. It uses

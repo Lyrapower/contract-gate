@@ -1,0 +1,94 @@
+# contract_gate
+
+Check an AI agent's tool-call trace against declared tool contracts.
+
+Tool contracts (input/output schemas, side effects, idempotency, how to verify) are becoming common. `contract_gate` takes the next step: it replays the supplied events and flags where the trace broke the contract.
+
+Zero dependencies. One file. Python 3.8+.
+
+```
+python3 contract_gate.py examples/contracts.json examples/bad.jsonl
+```
+
+```
+R2  b1       args.op: 'xor' not in enum ['union', 'difference', 'intersection']
+R2  b1       args.tolerance: 0.5 > maximum 0.01
+R2  b1       args: extra field 'force'
+R5  b2       output.volume: -3 < minimum 0
+R6  b2       contract says inputs are not modified, but wrote plate.step
+R3  b3       external_write call has no confirmed_by
+R4  b4       repeats non-idempotent write b3 with same args and no shared idempotency_key
+R3  b5       irreversible call has no confirmed_by
+R1  b6       unknown tool 'render_preview'
+R7  b2       wrote 'plate.step' but never verified it with check_manifold
+10 violation(s)
+```
+
+## Rules
+
+| id | catches |
+|----|---------|
+| C1 | contract missing `side_effect` / `idempotent` / `input_schema` (refuses to run, exit 2) |
+| R1 | call to a tool with no contract |
+| R2 | args don't match `input_schema` (type, required, enum, extra fields, min/max; `true` is not a number) |
+| R3 | `external_write` / `irreversible` call without `confirmed_by` |
+| R4 | non-idempotent write repeated or retried without a shared `idempotency_key` |
+| R5 | `status: ok` but output doesn't match `output_schema` |
+| R6 | `mutates_input: false`, yet the call touched an input path |
+| R7 | a successful write with no schema-valid, successful `verify_with` call on its nonblank output path before the next successful write there |
+
+Exit codes: `0` clean, `1` violations, `2` bad input. `--json` for machine output, `--lint CONTRACTS` to check contracts alone.
+
+## Trace format
+
+One JSON object per line:
+
+```json
+{"call_id":"g3","tool":"publish_model","args":{"path":"part.step","channel":"public"},
+ "confirmed_by":"user:msg-12","idempotency_key":"pub-1","retry_of":"g2",
+ "result":{"status":"ok","output":{},"touched_paths":["part.step"]}}
+```
+
+See `examples/contracts.json` for the contract fields (`side_effect`, `idempotent`, `requires_confirmation`, `mutates_input`, `input_path_fields`, `output_path_field`, `verify_with`, `verify_target_field`).
+
+## Tests
+
+```
+python3 -m unittest discover -s tests -v
+python3 -B mutate.py    # mutation check
+```
+
+`mutate.py` makes 38 small changes to `contract_gate.py` (each rule switched off, a boundary moved, an exit code changed, bad input accepted) and runs the whole suite on each in a fresh copy; it exits 0 only if every change makes the suite fail. The first run caught 26 of 38. The 12 that survived (a boolean accepted as an integer, `minimum` made exclusive, `minLength` and array `items` unchecked, an unknown schema type, three lint checks, a blank tool name, a blank idempotency key counted as shared, idempotent writes flagged, verification by an undeclared tool) each got a test in `tests/test_mutation_gaps.py`; now 38/38 are caught (2026-12-14, Linux Python 3.13.18 and macOS arm64 Python 3.13.12). [`evidence/gap_attribution/`](evidence/gap_attribution/) reproduces that first run from the code and shows which added test kills which survivor: one test for each of the 12.
+
+The bad example must produce exactly the 10 violations above. A malformed trace (args or result not an object) exits 2, never 1. An explicit retry must cite an earlier non-idempotent write with the same tool, JSON arguments and nonblank key. The example verifier requires a positive manifold result via its output schema. Declare equivalent success constraints for other tools.
+
+## Limits
+
+- Not yet run against real agent logs (Claude Code, MCP clients); each needs a small adapter to this trace format.
+- JSON Schema subset only: no `$ref`, `oneOf`, `pattern`, `format`.
+- `confirmed_by` must be a nonblank string. The checker cannot authenticate the source.
+- Not benchmarked on large traces.
+
+## Also in this repository
+
+[`claim-gate/`](claim-gate/) re-checks an agent's work report ("16/16 tests pass, wrote out.txt, the build exits 0") against what is actually there. `contract_gate` checks what the agent did against the contracts; `claim_gate` checks what it says it did. One file, no dependencies, its own README and tests.
+
+[`overfit-gate/`](overfit-gate/) checks whether a backtest winner is just the best of many tries: give it every variant the search tried, it computes the Deflated Sharpe Ratio and CSCV probability of backtest overfitting, and passes only if both clear. Zero dependencies, its own README and tests.
+
+[`effect-gate/`](effect-gate/) injects lost requests, lost responses and duplicate deliveries into a side-effecting tool adapter, and flags duplicate effects, false acknowledgements and failures the agent can't resolve. An adapter with idempotency keys but no reconciliation still fails. Zero dependencies, its own README and tests.
+
+[`universe-gate/`](universe-gate/) checks a backtest's universe and prices before the run: given point-in-time index membership, it flags names held before they joined and members dropped because they later died, plus unadjusted splits in the price series. Without membership history it reports unverifiable, not a pass. Zero dependencies, its own README and tests.
+
+[`repeat-gate/`](repeat-gate/) checks whether an agent passes the same task every time, not just once: from repeated eval runs it computes an unbiased pass^k per task (all k runs succeed) and blocks below your bar. Gaps in run ids, missing tasks or too few runs never count as a pass. Zero dependencies, its own README and tests.
+
+[`pin-gate/`](pin-gate/) pins MCP tool definitions when you approve them and fails when a server later changes a description, schema or annotation (a "rug pull"). It also flags annotations that move toward more risk (read-only to writable), hidden Unicode characters, new or unapproved servers, and the same tool name on several servers. Zero dependencies, its own README and tests.
+
+[`judge-gate/`](judge-gate/) checks an LLM judge used for pairwise evaluation before you trust its verdicts: from judgments in both answer orders and repeated runs, it measures position bias, order flips beyond run-to-run noise, and Cohen's kappa against human labels with a bootstrap lower bound. Consistency alone never passes; without human labels it reports unverifiable. Zero dependencies, its own README and tests.
+
+[`tamper-gate/`](tamper-gate/) snapshots a repo before a coding agent runs and checks afterwards whether it touched the tests or the machinery that runs them: edited or deleted tests, new `conftest.py`, `pytest.toml` or `.pth` hooks, modules named like the stdlib, and bytecode planted in `__pycache__` that Python runs instead of an unchanged test file. Zero dependencies, its own README and tests.
+
+[`fill-gate/`](fill-gate/) checks the fills of a backtest against the quote tape: every fill is compared with the last quote before it, so buys below the ask, sells above the bid, quotes from after the fill, stale quotes and size above the displayed size are reported. When every position is flat it reprices all fills at the touch and fails a profit that only exists at mid. Zero dependencies, its own README and tests.
+
+## License
+
+MIT
