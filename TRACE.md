@@ -97,6 +97,8 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 [`mesh-gate/`](mesh-gate/) checks an STL from an agent or CAD kernel before you accept it: holes, non-manifold edges and vertices, winding, inside-out parts, and an optional spec for volume, bounding box, shells and genus. Self-intersection is not checked. Zero dependencies, its own README and tests.
 
+[`deliver-bench/`](deliver-bench/) sends one streaming request to an OpenAI-compatible server and checks that the answer was delivered, not only how fast: stream finished, not cut by `max_tokens`, not empty, plausible token count, optional phrase hidden in a long context. Zero dependencies, its own README and tests.
+
 ## License
 
 MIT

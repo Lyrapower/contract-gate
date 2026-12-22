@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""deliver_bench v1.1 — 本地模型"交付"测量 (OpenAI 兼容 /v1/chat/completions, 流式)。
+
+只用标准库。测一个请求从发出到交付完成的全过程，而不只是 tok/s：
+  TTFT、ITL、单用户解码速率(AIPerf 定义)、总时长，以及交付检查：
+  流以 [DONE] 结束、有 finish_reason、没被 max_tokens 截断、内容非空、usage 与内容大致相符、
+  可选"针"检查（长上下文里埋一句话，答案里必须出现）。
+任一检查失败 -> exit 1；网络/协议错误 -> exit 2。
+
+用法:
+  python3 -B deliver_bench.py --base http://127.0.0.1:8000 --model qwen4-35b \
+      --prompt "用一句话解释MoE" [--needle-ctx 48000] [--max-tokens 256] [--json]
+"""
+import argparse, json, sys, time, urllib.request, urllib.error
+
+NEEDLE = "暗号是 BLUE-HERON-7"
+
+def build_messages(prompt, needle_ctx_chars):
+    if not needle_ctx_chars:
+        return [{"role": "user", "content": prompt}], None
+    filler = "这是一段无关的填充文字，用来撑长上下文。" * (needle_ctx_chars // 20 + 1)
+    half = len(filler) // 2
+    ctx = filler[:half] + NEEDLE + "。" + filler[half:needle_ctx_chars]
+    q = ctx + "\n\n问题：上文中的暗号是什么？只回答暗号。"
+    return [{"role": "user", "content": q}], "BLUE-HERON-7"
+
+def run(base, model, prompt, max_tokens=256, needle_ctx=0, timeout=600, api_key=None):
+    msgs, must_contain = build_messages(prompt, needle_ctx)
+    body = json.dumps({"model": model, "messages": msgs, "stream": True,
+                       "max_tokens": max_tokens,
+                       "stream_options": {"include_usage": True}}).encode()
+    req = urllib.request.Request(base.rstrip("/") + "/v1/chat/completions", data=body,
+                                 headers={"Content-Type": "application/json"})
+    if api_key:
+        req.add_header("Authorization", "Bearer " + api_key)
+    t0 = time.perf_counter()
+    content_times, text, finish, usage, done, bad_lines = [], [], None, None, False, 0
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        for raw in resp:
+            line = raw.decode("utf-8", "replace").strip()
+            if not line or line.startswith(":"):
+                continue
+            if not line.startswith("data:"):
+                bad_lines += 1; continue
+            payload = line[5:].strip()
+            if payload == "[DONE]":
+                done = True; break
+            try:
+                obj = json.loads(payload)
+            except json.JSONDecodeError:
+                bad_lines += 1; continue
+            if not isinstance(obj, dict):
+                bad_lines += 1; continue
+            if obj.get("usage"):
+                usage = obj["usage"]
+            for ch in obj.get("choices") or []:
+                piece = (ch.get("delta") or {}).get("content") or ""
+                if piece:
+                    content_times.append(time.perf_counter()); text.append(piece)
+                if ch.get("finish_reason"):
+                    finish = ch["finish_reason"]
+    t_end = time.perf_counter()
+    out = "".join(text)
+    r = {"total_s": t_end - t0, "chunks": len(content_times), "chars": len(out),
+         "finish_reason": finish, "usage": usage, "done_marker": done,
+         "bad_lines": bad_lines, "text_head": out[:200]}
+    r["ttft_s"] = (content_times[0] - t0) if content_times else None
+    n = (usage or {}).get("completion_tokens")
+    r["token_source"] = "usage" if n else "chunks(估计)"
+    n = n or len(content_times)
+    r["output_tokens"] = n
+    if r["ttft_s"] is not None and n and n > 1:
+        # AIPerf: ITL = (request_latency - TTFT) / (OSL - 1); 单用户速率 = 1/ITL
+        itl = (content_times[-1] - t0 - r["ttft_s"]) / (n - 1)
+        r["itl_s"] = itl
+        r["tok_per_s_user"] = (1.0 / itl) if itl > 0 else None
+    else:
+        r["itl_s"] = r["tok_per_s_user"] = None
+    checks = {
+        "stream_done": done,
+        "finish_reason_present": finish is not None,
+        "not_cut_by_max_tokens": finish != "length",
+        "content_nonempty": len(out.strip()) > 0,
+        "no_bad_lines": bad_lines == 0,
+    }
+    if usage and usage.get("completion_tokens") is not None:
+        ct = usage["completion_tokens"]
+        # 宽松一致性：每 token 0.2–12 个字符之外视为 usage 不可信
+        checks["usage_plausible"] = ct > 0 and 0.2 <= len(out) / ct <= 12
+    if must_contain:
+        checks["needle_found"] = must_contain in out
+    r["checks"] = checks
+    r["ok"] = all(checks.values())
+    return r
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--base", required=True); ap.add_argument("--model", required=True)
+    ap.add_argument("--prompt", default="用一句话解释什么是混合专家模型。")
+    ap.add_argument("--max-tokens", type=int, default=256)
+    ap.add_argument("--needle-ctx", type=int, default=0, help="长上下文字符数，0=不测")
+    ap.add_argument("--timeout", type=float, default=600)
+    ap.add_argument("--json", action="store_true")
+    a = ap.parse_args(argv)
+    try:
+        r = run(a.base, a.model, a.prompt, a.max_tokens, a.needle_ctx, a.timeout)
+    except (urllib.error.URLError, OSError, ValueError) as e:
+        print(f"ERROR: {e}", file=sys.stderr); return 2
+    if a.json:
+        print(json.dumps(r, ensure_ascii=False, indent=2))
+    else:
+        f = lambda v, u="": "n/a" if v is None else f"{v:.3f}{u}"
+        print(f"TTFT {f(r['ttft_s'],'s')} | ITL {f(r['itl_s'],'s')} | "
+              f"单用户 {f(r['tok_per_s_user'],' tok/s')} | 总 {f(r['total_s'],'s')} | "
+              f"tokens {r['output_tokens']} ({r['token_source']})")
+        for k, v in r["checks"].items():
+            print(f"  [{'PASS' if v else 'FAIL'}] {k}")
+        print("OK" if r["ok"] else "交付检查未通过")
+    return 0 if r["ok"] else 1
+
+if __name__ == "__main__":
+    sys.exit(main())
