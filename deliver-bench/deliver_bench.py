@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""deliver_bench v1.1 — 本地模型"交付"测量 (OpenAI 兼容 /v1/chat/completions, 流式)。
+"""deliver_bench v1.2 — 本地模型"交付"测量 (OpenAI 兼容 /v1/chat/completions, 流式)。
 
 只用标准库。测一个请求从发出到交付完成的全过程，而不只是 tok/s：
   TTFT、ITL、单用户解码速率(AIPerf 定义)、总时长，以及交付检查：
-  流以 [DONE] 结束、有 finish_reason、没被 max_tokens 截断、内容非空、usage 与内容大致相符、
+  流以 [DONE] 结束、唯一自然 stop、无错误/拒绝/工具调用、内容非空、usage 与内容大致相符、
   可选"针"检查（长上下文里埋一句话，答案里必须出现）。
 任一检查失败 -> exit 1；网络/协议错误 -> exit 2。
 
@@ -35,6 +35,7 @@ def run(base, model, prompt, max_tokens=256, needle_ctx=0, timeout=600, api_key=
         req.add_header("Authorization", "Bearer " + api_key)
     t0 = time.perf_counter()
     content_times, text, finish, usage, done, bad_lines = [], [], None, None, False, 0
+    stream_error = nontext_delta = sequence_error = False
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         for raw in resp:
             line = raw.decode("utf-8", "replace").strip()
@@ -51,13 +52,33 @@ def run(base, model, prompt, max_tokens=256, needle_ctx=0, timeout=600, api_key=
                 bad_lines += 1; continue
             if not isinstance(obj, dict):
                 bad_lines += 1; continue
+            if "error" in obj:
+                stream_error = True
             if obj.get("usage"):
-                usage = obj["usage"]
-            for ch in obj.get("choices") or []:
-                piece = (ch.get("delta") or {}).get("content") or ""
+                if isinstance(obj["usage"], dict):
+                    usage = obj["usage"]
+                else:
+                    bad_lines += 1
+            choices = obj.get("choices") or []
+            if not isinstance(choices, list):
+                bad_lines += 1; continue
+            for ch in choices:
+                if not isinstance(ch, dict) or ch.get("index", 0) != 0:
+                    bad_lines += 1; continue
+                if finish is not None:
+                    sequence_error = True
+                    continue  # preserve first terminal reason; usage-only trailer is allowed
+                delta = ch.get("delta") or {}
+                if not isinstance(delta, dict):
+                    bad_lines += 1; continue
+                if delta.get("refusal") or delta.get("tool_calls") or delta.get("function_call"):
+                    nontext_delta = True
+                piece = delta.get("content")
+                if piece is not None and not isinstance(piece, str):
+                    bad_lines += 1; continue
                 if piece:
                     content_times.append(time.perf_counter()); text.append(piece)
-                if ch.get("finish_reason"):
+                if ch.get("finish_reason") is not None:
                     finish = ch["finish_reason"]
     t_end = time.perf_counter()
     out = "".join(text)
@@ -80,6 +101,10 @@ def run(base, model, prompt, max_tokens=256, needle_ctx=0, timeout=600, api_key=
         "stream_done": done,
         "finish_reason_present": finish is not None,
         "not_cut_by_max_tokens": finish != "length",
+        "natural_text_stop": finish == "stop",
+        "no_stream_error": not stream_error,
+        "no_nontext_delta": not nontext_delta,
+        "terminal_sequence_valid": not sequence_error,
         "content_nonempty": len(out.strip()) > 0,
         "no_bad_lines": bad_lines == 0,
     }
@@ -91,6 +116,8 @@ def run(base, model, prompt, max_tokens=256, needle_ctx=0, timeout=600, api_key=
         checks["needle_found"] = must_contain in out
     r["checks"] = checks
     r["ok"] = all(checks.values())
+    # Failed deliveries can still have useful timing, but never compare as completed answers.
+    r["metrics_scope"] = "accepted_text" if r["ok"] else "unaccepted_observed_text"
     return r
 
 def main(argv=None):
@@ -113,6 +140,7 @@ def main(argv=None):
         print(f"TTFT {f(r['ttft_s'],'s')} | ITL {f(r['itl_s'],'s')} | "
               f"单用户 {f(r['tok_per_s_user'],' tok/s')} | 总 {f(r['total_s'],'s')} | "
               f"tokens {r['output_tokens']} ({r['token_source']})")
+        print(f"metrics scope: {r['metrics_scope']}")
         for k, v in r["checks"].items():
             print(f"  [{'PASS' if v else 'FAIL'}] {k}")
         print("OK" if r["ok"] else "交付检查未通过")
