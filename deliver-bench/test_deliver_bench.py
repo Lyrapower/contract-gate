@@ -26,7 +26,19 @@ class H(BaseHTTPRequestHandler):
             send({"choices": [{"delta": {"content": t}, "finish_reason": None}]}); time.sleep(STEP)
         if m == "truncated":
             return  # 不发 finish_reason / usage / [DONE]
-        send({"choices": [{"delta": {}, "finish_reason": "length" if m == "cut" else "stop"}]})
+        if m == "inband_error":
+            send({"error": {"message": "synthetic failure", "type": "api_error"}})
+        if m == "refusal":
+            send({"choices": [{"delta": {"refusal": "synthetic refusal"}, "finish_reason": None}]})
+        if m == "tool_delta":
+            send({"choices": [{"delta": {"tool_calls": [{"index": 0, "id": "fake"}]}, "finish_reason": None}]})
+        reason = {"cut": "length", "filter": "content_filter", "tool_finish": "tool_calls",
+                  "unknown_finish": "api_error", "overwrite_finish": "content_filter"}.get(m, "stop")
+        send({"choices": [{"delta": {}, "finish_reason": reason}]})
+        if m == "overwrite_finish":
+            send({"choices": [{"delta": {}, "finish_reason": "stop"}]})
+        if m == "post_finish_text":
+            send({"choices": [{"delta": {"content": "extra"}, "finish_reason": None}]})
         if m == "nondict": send([1, 2])
         ct = 5000 if m == "lying_usage" else len(toks)
         send({"choices": [], "usage": {"completion_tokens": ct, "prompt_tokens": 10}})
@@ -46,6 +58,7 @@ class T(unittest.TestCase):
     def test_good_metrics(self):
         r = self.go("good", needle=2000)
         self.assertTrue(r["ok"], r["checks"])
+        self.assertEqual(r["metrics_scope"], "accepted_text")
         self.assertGreaterEqual(r["ttft_s"], FIRST_DELAY)          # 独立期望：≥ 0.30s
         # 和服务器自己的时钟比,不和写死的上限比:机器忙时 sleep 会变长,两边一起变长
         at = SENT["at"]; slack = 0.25
@@ -67,7 +80,32 @@ class T(unittest.TestCase):
         r = self.go("no_needle", needle=2000); self.assertFalse(r["checks"]["needle_found"]); self.assertFalse(r["ok"])
     def test_cut_by_max_tokens_fails(self):    # v1.1:finish_reason=length 是没说完,不算交付
         r = self.go("cut"); self.assertFalse(r["checks"]["not_cut_by_max_tokens"]); self.assertFalse(r["ok"])
-        self.assertEqual([k for k, v in r["checks"].items() if not v], ["not_cut_by_max_tokens"])
+        self.assertEqual([k for k, v in r["checks"].items() if not v], ["not_cut_by_max_tokens", "natural_text_stop"])
+    def test_rejects_nontext_finishes(self):
+        for mode in ("filter", "tool_finish", "unknown_finish"):
+            with self.subTest(mode=mode):
+                r = self.go(mode)
+                self.assertFalse(r["ok"])
+                self.assertFalse(r["checks"]["natural_text_stop"])
+                self.assertEqual(r["metrics_scope"], "unaccepted_observed_text")
+                self.assertIsNotNone(r["ttft_s"])
+    def test_rejects_error_even_then_stop(self):
+        r = self.go("inband_error")
+        self.assertFalse(r["ok"]); self.assertFalse(r["checks"]["no_stream_error"])
+        self.assertEqual(r["finish_reason"], "stop")
+        self.assertTrue(r["done_marker"])
+    def test_rejects_refusal_and_tool_delta_even_then_stop(self):
+        for mode in ("refusal", "tool_delta"):
+            with self.subTest(mode=mode):
+                r = self.go(mode)
+                self.assertFalse(r["ok"]); self.assertFalse(r["checks"]["no_nontext_delta"])
+    def test_rejects_overwritten_finish_and_postfinish_content(self):
+        for mode in ("overwrite_finish", "post_finish_text"):
+            with self.subTest(mode=mode):
+                r = self.go(mode)
+                self.assertFalse(r["ok"]); self.assertFalse(r["checks"]["terminal_sequence_valid"])
+                if mode == "overwrite_finish":
+                    self.assertEqual(r["finish_reason"], "content_filter")
     def test_non_object_event_is_a_bad_line(self):   # v1.1:以前是 traceback
         r = self.go("nondict"); self.assertEqual(r["bad_lines"], 1); self.assertFalse(r["ok"])
     def test_cli_exit_codes(self):
