@@ -11,7 +11,7 @@
   python3 -B deliver_bench.py --base http://127.0.0.1:8000 --model qwen4-35b \
       --prompt "用一句话解释MoE" [--needle-ctx 48000] [--max-tokens 256] [--json]
 """
-import argparse, json, sys, time, urllib.request, urllib.error
+import argparse, json, math, os, subprocess, sys, time, urllib.request, urllib.error
 
 NEEDLE = "暗号是 BLUE-HERON-7"
 
@@ -25,6 +25,44 @@ def build_messages(prompt, needle_ctx_chars):
     return [{"role": "user", "content": q}], "BLUE-HERON-7"
 
 def run(base, model, prompt, max_tokens=256, needle_ctx=0, timeout=600, api_key=None):
+    if not math.isfinite(timeout) or timeout <= 0:
+        raise ValueError("timeout must be finite and positive")
+    deadline = time.monotonic() + timeout
+    # A socket inactivity timer cannot bound DNS, trickled headers or a partial
+    # SSE line. Give all network I/O to one disposable interpreter. Credentials
+    # and prompt travel only over stdin, never argv or a temporary file.
+    payload = json.dumps([base, model, prompt, max_tokens, needle_ctx, timeout, api_key]).encode()
+    command = [sys.executable, "-I", "-S", "-B", "-c",
+               "import runpy,sys; runpy.run_path(sys.argv[1])['_worker']()",
+               os.path.abspath(__file__)]
+    with subprocess.Popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE) as proc:
+        try:
+            raw, _ = proc.communicate(payload, timeout=max(0, deadline - time.monotonic()))
+        except subprocess.TimeoutExpired:
+            proc.kill()
+            proc.wait()
+            raise TimeoutError("request deadline exceeded") from None
+    if time.monotonic() >= deadline:
+        raise TimeoutError("request deadline exceeded")
+    if proc.returncode:
+        raise OSError("stream worker failed")
+    result = json.loads(raw)
+    if time.monotonic() >= deadline:
+        raise TimeoutError("request deadline exceeded")
+    if "error" in result:
+        raise OSError(result["error"])
+    return result["report"]
+
+
+def _worker():
+    try:
+        result = {"report": _stream(*json.load(sys.stdin))}
+    except (OSError, ValueError) as exc:
+        result = {"error": str(exc)}
+    sys.stdout.write(json.dumps(result))
+
+
+def _stream(base, model, prompt, max_tokens, needle_ctx, timeout, api_key):
     msgs, must_contain = build_messages(prompt, needle_ctx)
     body = json.dumps({"model": model, "messages": msgs, "stream": True,
                        "max_tokens": max_tokens,
@@ -126,7 +164,7 @@ def main(argv=None):
     ap.add_argument("--prompt", default="用一句话解释什么是混合专家模型。")
     ap.add_argument("--max-tokens", type=int, default=256)
     ap.add_argument("--needle-ctx", type=int, default=0, help="长上下文字符数，0=不测")
-    ap.add_argument("--timeout", type=float, default=600)
+    ap.add_argument("--timeout", type=float, default=600, help="whole-request deadline in seconds")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args(argv)
     try:
