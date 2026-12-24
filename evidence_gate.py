@@ -153,15 +153,55 @@ def tree_shape(tree):
         require(path == snap["path"], "TREE_PATH", "inventory key and path differ")
 
 
+class RolePipe:
+    """Operator-owned private pipe. Unavailable via JSON and CLI key loading."""
+    def __init__(self, role, process):
+        self.role, self.process = role, process
+
+    def ask(self, op, body, tag=None):
+        import select
+        p = self.process
+        require(p.poll() is None, "CUSTODY", "role process unavailable")
+        deadline = time.monotonic() + 3
+        message = memoryview(canonical(dict(op=op, body=body, tag=tag)) + b"\n")
+        while message:
+            remaining = deadline - time.monotonic()
+            require(remaining > 0 and select.select([], [p.stdin], [], remaining)[1],
+                    "CUSTODY", "role input timeout")
+            # One writer per pipe. Keep writes within POSIX PIPE_BUF.
+            message = message[os.write(p.stdin.fileno(), message[:512]):]
+        data = bytearray()
+        while not data.endswith(b"\n"):
+            remaining = deadline - time.monotonic()
+            require(remaining > 0 and select.select([p.stdout], [], [], remaining)[0],
+                    "CUSTODY", "role timeout")
+            part = os.read(p.stdout.fileno(), 512)
+            require(part and len(data) + len(part) <= 512, "CUSTODY", "invalid role response")
+            data.extend(part)
+        reply = loads(bytes(data))
+        require(type(reply) is dict and reply.get("ok") is True, "CUSTODY", "role refused")
+        return reply["value"]
+
+
 def _validate_keys(keys):
     require(type(keys) is dict and set(keys) == {"collector", "authority", "verifier"},
             "TRUST_ROOTS", "three external role keys required", "BLOCKED")
+    if all(type(v) is RolePipe for v in keys.values()):
+        require(all(k == v.role for k, v in keys.items()) and
+                len({v.process.pid for v in keys.values()}) == 3,
+                "ROLE_SEPARATION", "distinct bound role processes required")
+        return
     require(all(type(v) is bytes and len(v) >= 32 for v in keys.values()),
             "TRUST_ROOTS", "role keys must be at least 32 bytes", "BLOCKED")
     require(len(set(keys.values())) == 3, "ROLE_SEPARATION", "role keys must be distinct", "BLOCKED")
 
 
 def _mac(key, role, body):
+    if type(key) is RolePipe:
+        require(key.role == role, "ROLE_SEPARATION", "wrong sender")
+        tag = key.ask("issue", body)
+        require(digest_string(tag), "CUSTODY", "bad tag")
+        return tag
     return hmac.new(key, b"contract-gate/evidence/v1\x00" + role.encode("ascii") + b"\x00"
                     + canonical(body), hashlib.sha256).hexdigest()
 
@@ -169,7 +209,12 @@ def _mac(key, role, body):
 def _authenticate(envelope, role, keys):
     exact(envelope, {"body", "mac"}, "signed envelope")
     require(digest_string(envelope["mac"]), "AUTHENTICATION", "invalid authentication tag")
-    require(hmac.compare_digest(envelope["mac"], _mac(keys[role], role, envelope["body"])),
+    key = keys[role]
+    if type(key) is RolePipe:
+        valid = key.role == role and key.ask("check", envelope["body"], envelope["mac"]) is True
+    else:
+        valid = hmac.compare_digest(envelope["mac"], _mac(key, role, envelope["body"]))
+    require(valid,
             "AUTHENTICATION", "unauthenticated " + role + " evidence")
     return envelope["body"]
 

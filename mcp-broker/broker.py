@@ -57,7 +57,7 @@ def predicate(text):
     return {"sha256": hashlib.sha256(data).hexdigest(), "size": len(data)}
 
 
-def prepare(base, text):
+def prepare(base, text, *, ephemeral=False):
     """Operator only. The parent directory and installed code must be protected."""
     plan = plan_for(text)
     base.mkdir(mode=0o700)
@@ -71,10 +71,13 @@ def prepare(base, text):
                   root=g.fs.root_identity(root), claim_scope="declared-artifacts",
                   required_calls=plan, allowed_write_paths=[TARGET],
                   artifacts={TARGET: predicate(text)}, valid_until_ns=time.time_ns() + 900_000_000_000)
-    keys = {role: secrets.token_bytes(32) for role in ("collector", "authority", "verifier")}
-    g.validate_policy(contracts, policy, keys, root, time.time_ns())
-    for name, value in [("keys", {k: v.hex() for k, v in keys.items()}),
-                        ("policy", policy), ("contracts", contracts)]:
+    if ephemeral:
+        c._private_json(trust / "confined", {"run_id": policy["run_id"]})
+    else:
+        keys = {role: secrets.token_bytes(32) for role in ("collector", "authority", "verifier")}
+        g.validate_policy(contracts, policy, keys, root, time.time_ns())
+        c._private_json(trust / "keys.json", {k: v.hex() for k, v in keys.items()})
+    for name, value in [("policy", policy), ("contracts", contracts)]:
         c._private_json(trust / (name + ".json"), value)
     return policy["run_id"]
 
@@ -86,7 +89,7 @@ def private_dir(path):
 
 
 class Session:
-    def __init__(self, base):
+    def __init__(self, base, *, channels=None):
         self.root = base / "artifacts"
         self.trust = base / "trust"
         self.state = self.trust / "replay"
@@ -95,7 +98,9 @@ class Session:
         self.paths = {k: self.trust / (k + ".json") for k in ("contracts", "policy", "keys", "bundle")}
         self.policy = p = self.read("policy")
         self.contracts = self.read("contracts")
-        self.keys = {k: bytes.fromhex(v) for k, v in self.read("keys").items()}
+        need((self.trust / "confined").exists() == (channels is not None), "MODE_MISMATCH")
+        self.keys = channels if channels is not None else {
+            k: bytes.fromhex(v) for k, v in self.read("keys").items()}
         self.validate()
         self.plan = p["required_calls"]
         text = self.plan[0]["args"]["text"]
@@ -180,12 +185,15 @@ class Session:
                                     pending=0, dropped=0))
         self.bundle = self.rec.finish()
         c._private_json(self.paths["bundle"], self.bundle)
-        run = c.run_gate_cli(dict(paths=self.paths, root=self.root, trust_dir=self.trust))
-        self.audit["gate"] = {k: run[k] for k in ("returncode", "elapsed_ns")}
-        report = c._successful_output(run, "gate")
+        report = self.check_bundle()
         need(report["accepted"] is True and report["bundle_sha256"] == g.digest(self.bundle), "GATE")
         self.audit["gate"]["report"] = report
         return {"stage": "verified", "accepted": False}
+
+    def check_bundle(self):
+        run = c.run_gate_cli(dict(paths=self.paths, root=self.root, trust_dir=self.trust))
+        self.audit["gate"] = {k: run[k] for k in ("returncode", "elapsed_ns")}
+        return c._successful_output(run, "gate")
 
     def consume(self):
         bundle = self.read("bundle")
