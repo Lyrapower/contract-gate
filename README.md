@@ -1,10 +1,14 @@
 # Contract Gate
 
-**Check an AI agent’s tool calls and verify the file you’re about to use.**
+**Catch a changed file before the next step of your agent pipeline uses it.**
 
-An agent says it wrote `result.txt`. Its log looks clean. Would your pipeline still accept the file if it changed after verification? Try the same handoff twice, then change the bytes in a separate run.
+[![Local demo showing a verified handoff, a blocked replay and a rejected file change](mcp-broker/handoff.gif)](#try-it-locally)
 
-[Quickstart](#try-it-locally) · [Trace format and rules](TRACE.md) · [Evidence guide](README_TRUSTED_EVIDENCE.md) · [Threat model](trusted-evidence/THREAT_MODEL.md) · [CI](https://github.com/Lyrapower/contract-gate/actions/workflows/replay.yml)
+[Run the demo](#try-it-locally) · [Try the MCP broker](mcp-broker/README.md) · [Linux confinement](mcp-broker/CONFINEMENT.md) · [Compare log checks](mcp-broker/EVALUATION.md) · [CI](https://github.com/Lyrapower/contract-gate/actions/workflows/replay.yml)
+
+A tool can report success and the file can still change before you read it. Contract Gate checks the file again at handoff and returns the checked bytes once. [Imported logs](trusted-evidence/ADAPTERS.md) never authorize a handoff.
+
+[Trace format](TRACE.md) · [Evidence guide](README_TRUSTED_EVIDENCE.md) · [Threat model](trusted-evidence/THREAT_MODEL.md)
 
 ## Try it locally
 
