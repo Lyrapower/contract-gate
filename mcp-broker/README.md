@@ -7,6 +7,13 @@ at dc96193c0e87b464def584b09ef84d661afd48e9. The existing importer keeps its
 [untrusted boundary](../trusted-evidence/ADAPTERS.md). No dependency install, network,
 external credentials or edits to the v1 verifier are required.
 
+## Choose the execution boundary
+
+For a supervised Linux x86-64 client use the [confined launcher](CONFINEMENT.md).
+It adds syscall restrictions and per-role process custody. The commands and
+limits below describe the original general stdio profile. Running an external
+client against that server leaves the client outside the filter.
+
 ## Run from the repository root
 
 ```sh
