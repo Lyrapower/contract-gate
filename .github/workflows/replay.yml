@@ -23,6 +23,8 @@ jobs:
         run: python3 -B -m unittest discover -s tests -q
       - name: Scoped evidence checks
         run: python3 -B -m unittest discover -s trusted-evidence/tests -q
+      - name: Local MCP broker and paired challenge set
+        run: python3 -I -B mcp-broker/test_broker.py
       - name: Independent verifier and artifact handoff smoke
         run: python3 -I -B trusted-evidence/demo.py
       - name: Check quickstart verdicts and artifact digest
