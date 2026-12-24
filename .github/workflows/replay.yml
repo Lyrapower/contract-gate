@@ -31,5 +31,7 @@ jobs:
         run: python3 -I -B trusted-evidence/demo.py
       - name: Check quickstart verdicts and artifact digest
         run: python3 -I -B quickstart.py
+      - name: Whole-request deadlines against a trickling peer
+        run: python3 -B deliver-bench/test_deadline.py
       - name: Streaming text delivery checks
         run: python3 -B deliver-bench/test_deliver_bench.py
