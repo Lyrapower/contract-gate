@@ -1,0 +1,520 @@
+{
+  "style": "code",
+  "system": "Linux",
+  "release": "6.18.64",
+  "arch": "x86_64",
+  "python": "3.12.16",
+  "model": "Qwen-local",
+  "port": 18080,
+  "needle_chars": 512,
+  "timeout_s": 60,
+  "ok": false,
+  "summary": {
+    "copy": {
+      "attempts": 5,
+      "accepted": 0
+    },
+    "needle": {
+      "attempts": 5,
+      "accepted": 5,
+      "ttft_s": {
+        "n": 5,
+        "median": 2.0251159160000043,
+        "p95": 2.3044525580000936
+      },
+      "total_s": {
+        "n": 5,
+        "median": 2.1448937349998687,
+        "p95": 2.4339070759999686
+      },
+      "tok_per_s_user": {
+        "n": 5,
+        "median": 61.28177574980363,
+        "p95": 64.03644988880879
+      }
+    }
+  },
+  "trials": [
+    {
+      "case": "warmup",
+      "accepted": false,
+      "max_tokens": 128,
+      "expected": "a4aaa85c1087",
+      "report": {
+        "total_s": 0.8642835999999079,
+        "chunks": 15,
+        "chars": 23,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 35,
+          "total_tokens": 51
+        },
+        "done_marker": true,
+        "bad_lines": 0,
+        "text_head": "```cpp\na4aaa85c1087\n```",
+        "ttft_s": 0.5205314919999182,
+        "token_source": "usage",
+        "output_tokens": 16,
+        "itl_s": 0.021672736800004106,
+        "tok_per_s_user": 46.140919313882435,
+        "checks": {
+          "stream_done": true,
+          "finish_reason_present": true,
+          "not_cut_by_max_tokens": true,
+          "natural_text_stop": true,
+          "no_stream_error": true,
+          "no_nontext_delta": true,
+          "terminal_sequence_valid": true,
+          "content_nonempty": true,
+          "no_bad_lines": true,
+          "reported_model_matches": true,
+          "usage_plausible": true
+        },
+        "ok": true,
+        "metrics_scope": "unaccepted_observed_text"
+      }
+    },
+    {
+      "case": "cut",
+      "accepted": false,
+      "max_tokens": 1,
+      "expected": "dc9a29853532",
+      "report": {
+        "total_s": 0.10286354600020786,
+        "chunks": 1,
+        "chars": 3,
+        "finish_reason": "length",
+        "usage": {
+          "completion_tokens": 1,
+          "prompt_tokens": 36,
+          "total_tokens": 37
+        },
+        "done_marker": true,
+        "bad_lines": 0,
+        "text_head": "```",
+        "ttft_s": 0.10275684500015814,
+        "token_source": "usage",
+        "output_tokens": 1,
+        "itl_s": null,
+        "tok_per_s_user": null,
+        "checks": {
+          "stream_done": true,
+          "finish_reason_present": true,
+          "not_cut_by_max_tokens": false,
+          "natural_text_stop": false,
+          "no_stream_error": true,
+          "no_nontext_delta": true,
+          "terminal_sequence_valid": true,
+          "content_nonempty": true,
+          "no_bad_lines": true,
+          "reported_model_matches": true,
+          "usage_plausible": true
+        },
+        "ok": false,
+        "metrics_scope": "unaccepted_observed_text"
+      },
+      "control_observed": true
+    },
+    {
+      "case": "copy",
+      "accepted": false,
+      "max_tokens": 128,
+      "expected": "461834fb3ebf",
+      "report": {
+        "total_s": 0.39276467400009096,
+        "chunks": 15,
+        "chars": 30,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 36,
+          "total_tokens": 52
+        },
+        "done_marker": true,
+        "bad_lines": 0,
+        "text_head": "```javascript\n461834fb3ebf\n```",
+        "ttft_s": 0.10959317300012117,
+        "token_source": "usage",
+        "output_tokens": 16,
+        "itl_s": 0.01753106573332843,
+        "tok_per_s_user": 57.041597767721164,
+        "checks": {
+          "stream_done": true,
+          "finish_reason_present": true,
+          "not_cut_by_max_tokens": true,
+          "natural_text_stop": true,
+          "no_stream_error": true,
+          "no_nontext_delta": true,
+          "terminal_sequence_valid": true,
+          "content_nonempty": true,
+          "no_bad_lines": true,
+          "reported_model_matches": true,
+          "usage_plausible": true
+        },
+        "ok": true,
+        "metrics_scope": "unaccepted_observed_text"
+      }
+    },
+    {
+      "case": "needle",
+      "accepted": true,
+      "max_tokens": 128,
+      "report": {
+        "total_s": 2.1448937349998687,
+        "chunks": 6,
+        "chars": 12,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 390,
+          "total_tokens": 397
+        },
+        "done_marker": true,
+        "bad_lines": 0,
+        "text_head": "BLUE-HERON-7",
+        "ttft_s": 2.0251159160000043,
+        "token_source": "usage",
+        "output_tokens": 7,
+        "itl_s": 0.016318064999988263,
+        "tok_per_s_user": 61.28177574980363,
+        "checks": {
+          "stream_done": true,
+          "finish_reason_present": true,
+          "not_cut_by_max_tokens": true,
+          "natural_text_stop": true,
+          "no_stream_error": true,
+          "no_nontext_delta": true,
+          "terminal_sequence_valid": true,
+          "content_nonempty": true,
+          "no_bad_lines": true,
+          "reported_model_matches": true,
+          "usage_plausible": true,
+          "needle_found": true
+        },
+        "ok": true,
+        "metrics_scope": "accepted_text"
+      }
+    },
+    {
+      "case": "copy",
+      "accepted": false,
+      "max_tokens": 128,
+      "expected": "2b116c233794",
+      "report": {
+        "total_s": 0.4933557340000334,
+        "chunks": 17,
+        "chars": 30,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 18,
+          "prompt_tokens": 38,
+          "total_tokens": 56
+        },
+        "done_marker": true,
+        "bad_lines": 0,
+        "text_head": "```javascript\n2b116c233794\n```",
+        "ttft_s": 0.18678287600005206,
+        "token_source": "usage",
+        "output_tokens": 18,
+        "itl_s": 0.01698301617646875,
+        "tok_per_s_user": 58.88235573758538,
+        "checks": {
+          "stream_done": true,
+          "finish_reason_present": true,
+          "not_cut_by_max_tokens": true,
+          "natural_text_stop": true,
+          "no_stream_error": true,
+          "no_nontext_delta": true,
+          "terminal_sequence_valid": true,
+          "content_nonempty": true,
+          "no_bad_lines": true,
+          "reported_model_matches": true,
+          "usage_plausible": true
+        },
+        "ok": true,
+        "metrics_scope": "unaccepted_observed_text"
+      }
+    },
+    {
+      "case": "needle",
+      "accepted": true,
+      "max_tokens": 128,
+      "report": {
+        "total_s": 2.0084253079999144,
+        "chunks": 6,
+        "chars": 12,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 390,
+          "total_tokens": 397
+        },
+        "done_marker": true,
+        "bad_lines": 0,
+        "text_head": "BLUE-HERON-7",
+        "ttft_s": 1.8905527059998803,
+        "token_source": "usage",
+        "output_tokens": 7,
+        "itl_s": 0.016134373166664773,
+        "tok_per_s_user": 61.97947634346898,
+        "checks": {
+          "stream_done": true,
+          "finish_reason_present": true,
+          "not_cut_by_max_tokens": true,
+          "natural_text_stop": true,
+          "no_stream_error": true,
+          "no_nontext_delta": true,
+          "terminal_sequence_valid": true,
+          "content_nonempty": true,
+          "no_bad_lines": true,
+          "reported_model_matches": true,
+          "usage_plausible": true,
+          "needle_found": true
+        },
+        "ok": true,
+        "metrics_scope": "accepted_text"
+      }
+    },
+    {
+      "case": "copy",
+      "accepted": false,
+      "max_tokens": 128,
+      "expected": "97071e779ef2",
+      "report": {
+        "total_s": 0.6863330559999667,
+        "chunks": 16,
+        "chars": 30,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 17,
+          "prompt_tokens": 37,
+          "total_tokens": 54
+        },
+        "done_marker": true,
+        "bad_lines": 0,
+        "text_head": "```javascript\n97071e779ef2\n```",
+        "ttft_s": 0.273677613000018,
+        "token_source": "usage",
+        "output_tokens": 17,
+        "itl_s": 0.02463665506249413,
+        "tok_per_s_user": 40.589925761568196,
+        "checks": {
+          "stream_done": true,
+          "finish_reason_present": true,
+          "not_cut_by_max_tokens": true,
+          "natural_text_stop": true,
+          "no_stream_error": true,
+          "no_nontext_delta": true,
+          "terminal_sequence_valid": true,
+          "content_nonempty": true,
+          "no_bad_lines": true,
+          "reported_model_matches": true,
+          "usage_plausible": true
+        },
+        "ok": true,
+        "metrics_scope": "unaccepted_observed_text"
+      }
+    },
+    {
+      "case": "needle",
+      "accepted": true,
+      "max_tokens": 128,
+      "report": {
+        "total_s": 2.4339070759999686,
+        "chunks": 6,
+        "chars": 12,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 390,
+          "total_tokens": 397
+        },
+        "done_marker": true,
+        "bad_lines": 0,
+        "text_head": "BLUE-HERON-7",
+        "ttft_s": 2.2063449319998654,
+        "token_source": "usage",
+        "output_tokens": 7,
+        "itl_s": 0.03411099383333749,
+        "tok_per_s_user": 29.316061703915413,
+        "checks": {
+          "stream_done": true,
+          "finish_reason_present": true,
+          "not_cut_by_max_tokens": true,
+          "natural_text_stop": true,
+          "no_stream_error": true,
+          "no_nontext_delta": true,
+          "terminal_sequence_valid": true,
+          "content_nonempty": true,
+          "no_bad_lines": true,
+          "reported_model_matches": true,
+          "usage_plausible": true,
+          "needle_found": true
+        },
+        "ok": true,
+        "metrics_scope": "accepted_text"
+      }
+    },
+    {
+      "case": "copy",
+      "accepted": false,
+      "max_tokens": 128,
+      "expected": "1176d4498458",
+      "report": {
+        "total_s": 0.717689215000064,
+        "chunks": 17,
+        "chars": 26,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 18,
+          "prompt_tokens": 38,
+          "total_tokens": 56
+        },
+        "done_marker": true,
+        "bad_lines": 0,
+        "text_head": "```python\n1176d4498458\n```",
+        "ttft_s": 0.22831331800011867,
+        "token_source": "usage",
+        "output_tokens": 18,
+        "itl_s": 0.02760921158822866,
+        "tok_per_s_user": 36.21979558541091,
+        "checks": {
+          "stream_done": true,
+          "finish_reason_present": true,
+          "not_cut_by_max_tokens": true,
+          "natural_text_stop": true,
+          "no_stream_error": true,
+          "no_nontext_delta": true,
+          "terminal_sequence_valid": true,
+          "content_nonempty": true,
+          "no_bad_lines": true,
+          "reported_model_matches": true,
+          "usage_plausible": true
+        },
+        "ok": true,
+        "metrics_scope": "unaccepted_observed_text"
+      }
+    },
+    {
+      "case": "needle",
+      "accepted": true,
+      "max_tokens": 128,
+      "report": {
+        "total_s": 2.4176577089999682,
+        "chunks": 6,
+        "chars": 12,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 390,
+          "total_tokens": 397
+        },
+        "done_marker": true,
+        "bad_lines": 0,
+        "text_head": "BLUE-HERON-7",
+        "ttft_s": 2.3044525580000936,
+        "token_source": "usage",
+        "output_tokens": 7,
+        "itl_s": 0.015616106166665608,
+        "tok_per_s_user": 64.03644988880879,
+        "checks": {
+          "stream_done": true,
+          "finish_reason_present": true,
+          "not_cut_by_max_tokens": true,
+          "natural_text_stop": true,
+          "no_stream_error": true,
+          "no_nontext_delta": true,
+          "terminal_sequence_valid": true,
+          "content_nonempty": true,
+          "no_bad_lines": true,
+          "reported_model_matches": true,
+          "usage_plausible": true,
+          "needle_found": true
+        },
+        "ok": true,
+        "metrics_scope": "accepted_text"
+      }
+    },
+    {
+      "case": "copy",
+      "accepted": false,
+      "max_tokens": 128,
+      "expected": "d60c1d2fbf54",
+      "report": {
+        "total_s": 0.5781676220001373,
+        "chunks": 16,
+        "chars": 30,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 17,
+          "prompt_tokens": 36,
+          "total_tokens": 53
+        },
+        "done_marker": true,
+        "bad_lines": 0,
+        "text_head": "```javascript\nd60c1d2fbf54\n```",
+        "ttft_s": 0.18356021200020223,
+        "token_source": "usage",
+        "output_tokens": 17,
+        "itl_s": 0.02277348906248733,
+        "tok_per_s_user": 43.91070675451343,
+        "checks": {
+          "stream_done": true,
+          "finish_reason_present": true,
+          "not_cut_by_max_tokens": true,
+          "natural_text_stop": true,
+          "no_stream_error": true,
+          "no_nontext_delta": true,
+          "terminal_sequence_valid": true,
+          "content_nonempty": true,
+          "no_bad_lines": true,
+          "reported_model_matches": true,
+          "usage_plausible": true
+        },
+        "ok": true,
+        "metrics_scope": "unaccepted_observed_text"
+      }
+    },
+    {
+      "case": "needle",
+      "accepted": true,
+      "max_tokens": 128,
+      "report": {
+        "total_s": 2.0530901869999525,
+        "chunks": 6,
+        "chars": 12,
+        "finish_reason": "stop",
+        "usage": {
+          "completion_tokens": 7,
+          "prompt_tokens": 390,
+          "total_tokens": 397
+        },
+        "done_marker": true,
+        "bad_lines": 0,
+        "text_head": "BLUE-HERON-7",
+        "ttft_s": 1.9130088299998533,
+        "token_source": "usage",
+        "output_tokens": 7,
+        "itl_s": 0.020049932833330786,
+        "tok_per_s_user": 49.87547880148561,
+        "checks": {
+          "stream_done": true,
+          "finish_reason_present": true,
+          "not_cut_by_max_tokens": true,
+          "natural_text_stop": true,
+          "no_stream_error": true,
+          "no_nontext_delta": true,
+          "terminal_sequence_valid": true,
+          "content_nonempty": true,
+          "no_bad_lines": true,
+          "reported_model_matches": true,
+          "usage_plausible": true,
+          "needle_found": true
+        },
+        "ok": true,
+        "metrics_scope": "accepted_text"
+      }
+    }
+  ]
+}

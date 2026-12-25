@@ -36,6 +36,69 @@ unfinished HTTP header). The corrected client exited 2 at 0.610, 0.604 and
 0.603 seconds in a local run. Each peer observed disconnect before completion.
 The suite also rejects zero, negative and non-finite budgets.
 
-NOT RUN: real model servers. One request at a time. The token-count range (0.2 to 12 characters per token) is a rule of thumb. `--needle-ctx` counts characters, not tokens.
+For a real llama.cpp run see the samples below. One request at a time. The token-count range (0.2 to 12 characters per token) is a rule of thumb. `--needle-ctx` counts characters, not tokens.
 
 MIT licence.
+
+### Local delivery series (standard library)
+
+On Mac or Linux, use an already running OpenAI-compatible streaming server.
+Select the exact loaded model ID. Example for a server listening on port 1234:
+
+```sh
+python3 -B local_series.py --port 1234 --model NAME --repeats 20 --context 512 --timeout 60 > receipt.json
+```
+
+The client uses IPv4 loopback with no environment proxy or redirects. It does
+not load or unload models. Check server-side routing separately. A loopback
+endpoint can forward requests elsewhere and its reported model and usage
+are self-reports. No authentication or model attestation is implied.
+Use synthetic inputs only. Receipts include response excerpts and OS version.
+
+* One warmup, one forced one-token cutoff, then alternating random string
+  copies and fixed needle probes. The per-request deadline includes startup.
+  Exit 0 requires a successful warmup, the expected length rejection with one
+  token and otherwise clean checks, and every scored request accepted. Exit 1
+  retains failed trials. Unsupported streaming usage or missing model identity
+  fails closed. Exit 2 signals invalid CLI arguments.
+* Read trial `accepted` for scoring. Nested `report.ok` covers stream checks
+  including the needle when present. Copy additionally requires exact output
+  apart from surrounding whitespace. A fixed needle alone can be replayed.
+  A random copy tests freshness but cannot prove model execution.
+* Each task has its own accepted-only median and nearest-rank p95. TTFT is
+  time to the first visible content chunk. Rate estimates use reported tokens
+  divided over visible chunk intervals per the single-request estimator.
+  A single chunk may have no measurable rate. For five samples p95 is the max.
+  Never rank models by accepted-only speed without the attempt denominators.
+* Record machine, memory, backend/version, weight digest, context limit,
+  sampling, concurrency and cache settings beside each receipt. Keep these
+  constant for comparisons. Report cold load separately.
+
+### CPU reference run
+
+[Code wording](samples/code.json) and [plain wording](samples/plain.json)
+were collected in that order in one server process. Linux x86-64 guest,
+AMD EPYC 9V74, 9 visible CPUs, CPU-only llama.cpp b6500 (a7a98e0f),
+default cache behavior, shared host. Other tests could run concurrently.
+These are delivery examples, not hardware rankings.
+
+* [Server archive](https://github.com/ggml-org/llama.cpp/releases/download/b6500/llama-b6500-bin-ubuntu-x64.zip)
+  SHA-256 `716803084e565fe779bc2d01ea576c418be141f8fabac97509bc6d7c3cd786b2`
+* [Qwen2.5-0.5B-Instruct Q4_K_M](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/blob/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf)
+  SHA-256 `74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db`
+
+```sh
+llama-server -m qwen2.5-0.5b-instruct-q4_k_m.gguf -a Qwen-local -c 4096 -t 4 -np 1 --port 18080 --temp 0 --seed 42
+# In another shell, run each separately. Random strings change on every run.
+python3 -B local_series.py --port 18080 --model Qwen-local --style code > code.json
+python3 -B local_series.py --port 18080 --model Qwen-local --style plain > plain.json
+```
+
+In the recorded runs both styles found 5/5 needles and rejected both
+one-token cutoffs across the pair. All five code-style copies had a clean
+stream but added Markdown fences (0/5 accepted). Plain explicitly forbade
+backticks and Markdown (5/5 accepted). Different random inputs, small samples
+and fixed run order preclude attributing a general effect to wording.
+
+NOT YET ACCEPTED — Apple Silicon performance, LM Studio and Ollama
+compatibility, long-context capacity and semantic task quality.

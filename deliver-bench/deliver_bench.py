@@ -24,14 +24,14 @@ def build_messages(prompt, needle_ctx_chars):
     q = ctx + "\n\n问题：上文中的暗号是什么？只回答暗号。"
     return [{"role": "user", "content": q}], "BLUE-HERON-7"
 
-def run(base, model, prompt, max_tokens=256, needle_ctx=0, timeout=600, api_key=None):
+def run(base, model, prompt, max_tokens=256, needle_ctx=0, timeout=600, api_key=None, *, local_check=False):
     if not math.isfinite(timeout) or timeout <= 0:
         raise ValueError("timeout must be finite and positive")
     deadline = time.monotonic() + timeout
     # A socket inactivity timer cannot bound DNS, trickled headers or a partial
     # SSE line. Give all network I/O to one disposable interpreter. Credentials
     # and prompt travel only over stdin, never argv or a temporary file.
-    payload = json.dumps([base, model, prompt, max_tokens, needle_ctx, timeout, api_key]).encode()
+    payload = json.dumps([base, model, prompt, max_tokens, needle_ctx, timeout, api_key, local_check]).encode()
     command = [sys.executable, "-I", "-S", "-B", "-c",
                "import runpy,sys; runpy.run_path(sys.argv[1])['_worker']()",
                os.path.abspath(__file__)]
@@ -62,7 +62,7 @@ def _worker():
     sys.stdout.write(json.dumps(result))
 
 
-def _stream(base, model, prompt, max_tokens, needle_ctx, timeout, api_key):
+def _stream(base, model, prompt, max_tokens, needle_ctx, timeout, api_key, local_check=False):
     msgs, must_contain = build_messages(prompt, needle_ctx)
     body = json.dumps({"model": model, "messages": msgs, "stream": True,
                        "max_tokens": max_tokens,
@@ -74,7 +74,19 @@ def _stream(base, model, prompt, max_tokens, needle_ctx, timeout, api_key):
     t0 = time.perf_counter()
     content_times, text, finish, usage, done, bad_lines = [], [], None, None, False, 0
     stream_error = nontext_delta = sequence_error = False
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
+    open_request = urllib.request.urlopen
+    model_seen = model_mismatch = False
+    if local_check:
+        import re
+        if not re.fullmatch(r"http://127[.]0[.]0[.]1:[0-9]{1,5}", base):
+            raise ValueError("expected IPv4 loopback and port")
+        # HTTPHandler alone has neither environment proxies nor redirect handlers.
+        client = urllib.request.OpenerDirector()
+        client.add_handler(urllib.request.HTTPHandler())
+        open_request = client.open
+    with open_request(req, timeout=timeout) as resp:
+        if local_check and (resp.status != 200 or resp.headers.get_content_type() != "text/event-stream"):
+            raise ValueError("expected HTTP 200 SSE")
         for raw in resp:
             line = raw.decode("utf-8", "replace").strip()
             if not line or line.startswith(":"):
@@ -90,6 +102,9 @@ def _stream(base, model, prompt, max_tokens, needle_ctx, timeout, api_key):
                 bad_lines += 1; continue
             if not isinstance(obj, dict):
                 bad_lines += 1; continue
+            if local_check and "model" in obj:
+                model_seen = True
+                model_mismatch |= obj["model"] != model
             if "error" in obj:
                 stream_error = True
             if obj.get("usage"):
@@ -125,6 +140,8 @@ def _stream(base, model, prompt, max_tokens, needle_ctx, timeout, api_key):
          "bad_lines": bad_lines, "text_head": out[:200]}
     r["ttft_s"] = (content_times[0] - t0) if content_times else None
     n = (usage or {}).get("completion_tokens")
+    if local_check and (type(n) is not int or not 0 < n <= max_tokens):
+        raise ValueError("missing or invalid completion count")
     r["token_source"] = "usage" if n else "chunks(估计)"
     n = n or len(content_times)
     r["output_tokens"] = n
@@ -146,6 +163,8 @@ def _stream(base, model, prompt, max_tokens, needle_ctx, timeout, api_key):
         "content_nonempty": len(out.strip()) > 0,
         "no_bad_lines": bad_lines == 0,
     }
+    if local_check:
+        checks["reported_model_matches"] = model_seen and not model_mismatch
     if usage and usage.get("completion_tokens") is not None:
         ct = usage["completion_tokens"]
         # 宽松一致性：每 token 0.2–12 个字符之外视为 usage 不可信
