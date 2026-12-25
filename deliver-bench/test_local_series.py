@@ -53,3 +53,31 @@ class LocalSeries(unittest.TestCase):
                                 self.assertEqual("total_s" in group, mode in ("ok", "stop"))
             finally:
                 server.shutdown()
+
+
+class Paired(unittest.TestCase):
+    def test_balance_and_control(self):
+        import paired
+        plan = paired.design(1225, 20)
+        self.assertEqual(plan, paired.design(1225, 20))
+        self.assertEqual(len(set(c for c, _ in plan)), 20)
+        self.assertEqual(sum(s == "plain" for _, s in plan), 10)
+        with self.assertRaises(ValueError):
+            paired.design(1, 3)
+        with patch.object(paired, "trial", return_value={"stream_ok": True}):
+            self.assertIsNone(paired.measure(1, "m", 0, 2, 1)["summary"])
+
+    def test_real_receipt(self):
+        from pathlib import Path
+        import paired
+        data = json.loads((Path(__file__).parent / "samples/paired.json").read_text())
+        rows = data["pairs"]
+        self.assertEqual([(p["expected"], p["first"]) for p in rows], paired.design(1225, 20))
+        for p in rows:
+            self.assertEqual(p["runs"][0]["style"], p["first"])
+            self.assertCountEqual([r["style"] for r in p["runs"]], ["plain", "code"])
+            for r in p["runs"]:
+                self.assertTrue(r["stream_ok"])
+                self.assertEqual(r["accepted"], r["text"].strip() == p["expected"])
+        self.assertEqual(paired.summarize(rows), data["summary"])
+        self.assertEqual(data["summary"]["exact_two_sided_p"], 2/2**20)
