@@ -102,3 +102,36 @@ and fixed run order preclude attributing a general effect to wording.
 
 NOT YET ACCEPTED — Apple Silicon performance, LM Studio and Ollama
 compatibility, long-context capacity and semantic task quality.
+
+### Paired wording experiment
+
+```sh
+python3 -B paired.py --model Qwen-local --port 18080 --seed 1225 --pairs 20 > paired.json
+```
+
+Use the CPU reference setup above with a fresh server. For another backend
+supply its exact served ID and port. Keep seed, pair count and Python version
+fixed. Compare design_sha256 and the ordered inputs first. Record model digest,
+chat template, server build, sampling and cache configuration separately.
+Use identical weights and settings where supported. Otherwise label the
+comparison as different systems. The port must accept the same local protocol
+as local_series. Missing model or usage, a broken cutoff control, or any
+stream failure invalidates the comparison. Exit zero means a valid experiment,
+even when exact-copy accuracy is zero.
+
+After two warmups and a one-token cutoff, each 12-digit hex string is
+submitted twice. Half the pairs start with each wording. Order is seeded,
+with no retries. Only surrounding whitespace is stripped. The summary
+counts concordant pairs and wins by wording, stratified by first wording.
+The two-sided exact McNemar test conditions on discordant pairs, assuming
+independent pairs and equally likely directions under the null. Times are
+HTTP seconds for accepted copies only. Codes are reproducible, so this
+experiment cannot detect a server that knows the fixtures.
+
+[Recorded Linux run](samples/paired.json), same Qwen and llama.cpp binaries
+and flags as above, 43 requests. All 40 scored streams stopped cleanly.
+Plain won 10/10 when first and 10/10 when second. Code scored 0/20.
+Exact two-sided p = 0.00000190735. The prompts differ in multiple ways.
+This follow-up on the same model does not isolate which words mattered.
+The server shared cache state. Cross-backend and Mac replication remain
+**NOT YET ACCEPTED**.
