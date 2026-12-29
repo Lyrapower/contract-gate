@@ -1,0 +1,509 @@
+{
+  "linux.json": {
+    "sha256": "a914565065d9ba2d5c5daeb433164cf7b99ba91db26d2cd4dfbd8f9915c4508e",
+    "plan": "d73362504de54093046cd00adf12d40d6fdeaea2c3125c709af10669232e6626",
+    "requests": 43,
+    "transport": {
+      "code": {
+        "attempts": 20,
+        "framed": 20,
+        "natural": 20,
+        "stream_ok": 20
+      },
+      "ban": {
+        "attempts": 20,
+        "framed": 20,
+        "natural": 20,
+        "stream_ok": 20
+      }
+    },
+    "valid": true,
+    "summary": {
+      "arms": [
+        "code",
+        "ban"
+      ],
+      "code": {
+        "n": 20,
+        "stream_ok": 20,
+        "accepted": 0,
+        "format_ok": 0,
+        "content_ok": 19,
+        "content_unknown": 0,
+        "fence_only": 19,
+        "fence_and_wrong": 1
+      },
+      "ban": {
+        "n": 20,
+        "stream_ok": 20,
+        "accepted": 6,
+        "format_ok": 6,
+        "content_ok": 20,
+        "content_unknown": 0,
+        "fence_only": 14,
+        "fence_and_wrong": 0
+      },
+      "accepted": {
+        "all": {
+          "both": 0,
+          "neither": 14,
+          "a_only": 0,
+          "b_only": 6,
+          "unknown": 0
+        },
+        "code": {
+          "both": 0,
+          "neither": 6,
+          "a_only": 0,
+          "b_only": 4,
+          "unknown": 0
+        },
+        "ban": {
+          "both": 0,
+          "neither": 8,
+          "a_only": 0,
+          "b_only": 2,
+          "unknown": 0
+        },
+        "delta_b_minus_a": 0.3,
+        "exact_two_sided_p": 0.03125
+      },
+      "format_ok": {
+        "all": {
+          "both": 0,
+          "neither": 14,
+          "a_only": 0,
+          "b_only": 6,
+          "unknown": 0
+        },
+        "code": {
+          "both": 0,
+          "neither": 6,
+          "a_only": 0,
+          "b_only": 4,
+          "unknown": 0
+        },
+        "ban": {
+          "both": 0,
+          "neither": 8,
+          "a_only": 0,
+          "b_only": 2,
+          "unknown": 0
+        },
+        "delta_b_minus_a": 0.3,
+        "exact_two_sided_p": 0.03125
+      },
+      "content_ok": {
+        "all": {
+          "both": 19,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 1,
+          "unknown": 0
+        },
+        "code": {
+          "both": 10,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 0,
+          "unknown": 0
+        },
+        "ban": {
+          "both": 9,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 1,
+          "unknown": 0
+        },
+        "delta_b_minus_a": 0.05,
+        "exact_two_sided_p": 1
+      }
+    }
+  },
+  "linux-1228.json": {
+    "sha256": "a1eb6a602f742b4a1e6c9351def2b0a1115f1706b9729075dc148db1edfe3d46",
+    "plan": "a2e594e999d0a21e3347b7fd1a2cfdfe839906e3130f3b8364066f259385e285",
+    "requests": 43,
+    "transport": {
+      "code": {
+        "attempts": 20,
+        "framed": 20,
+        "natural": 20,
+        "stream_ok": 20
+      },
+      "ban": {
+        "attempts": 20,
+        "framed": 20,
+        "natural": 20,
+        "stream_ok": 20
+      }
+    },
+    "valid": true,
+    "summary": {
+      "arms": [
+        "code",
+        "ban"
+      ],
+      "code": {
+        "n": 20,
+        "stream_ok": 20,
+        "accepted": 1,
+        "format_ok": 1,
+        "content_ok": 19,
+        "content_unknown": 1,
+        "fence_only": 18,
+        "fence_and_wrong": 0
+      },
+      "ban": {
+        "n": 20,
+        "stream_ok": 20,
+        "accepted": 7,
+        "format_ok": 7,
+        "content_ok": 20,
+        "content_unknown": 0,
+        "fence_only": 13,
+        "fence_and_wrong": 0
+      },
+      "accepted": {
+        "all": {
+          "both": 0,
+          "neither": 12,
+          "a_only": 1,
+          "b_only": 7,
+          "unknown": 0
+        },
+        "code": {
+          "both": 0,
+          "neither": 7,
+          "a_only": 0,
+          "b_only": 3,
+          "unknown": 0
+        },
+        "ban": {
+          "both": 0,
+          "neither": 5,
+          "a_only": 1,
+          "b_only": 4,
+          "unknown": 0
+        },
+        "delta_b_minus_a": 0.3,
+        "exact_two_sided_p": 0.0703125
+      },
+      "format_ok": {
+        "all": {
+          "both": 0,
+          "neither": 12,
+          "a_only": 1,
+          "b_only": 7,
+          "unknown": 0
+        },
+        "code": {
+          "both": 0,
+          "neither": 7,
+          "a_only": 0,
+          "b_only": 3,
+          "unknown": 0
+        },
+        "ban": {
+          "both": 0,
+          "neither": 5,
+          "a_only": 1,
+          "b_only": 4,
+          "unknown": 0
+        },
+        "delta_b_minus_a": 0.3,
+        "exact_two_sided_p": 0.0703125
+      },
+      "content_ok": {
+        "all": {
+          "both": 19,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 0,
+          "unknown": 1
+        },
+        "code": {
+          "both": 10,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 0,
+          "unknown": 0
+        },
+        "ban": {
+          "both": 9,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 0,
+          "unknown": 1
+        }
+      }
+    }
+  },
+  "ollama.json": {
+    "sha256": "db4efed418941a05ad3b42414a8c8d49a4205fc67faf05e14e753866b632759d",
+    "plan": "d73362504de54093046cd00adf12d40d6fdeaea2c3125c709af10669232e6626",
+    "requests": 43,
+    "transport": {
+      "code": {
+        "attempts": 20,
+        "framed": 20,
+        "natural": 6,
+        "stream_ok": 6,
+        "failed_not_cut_by_max_tokens": 14,
+        "failed_natural_text_stop": 14
+      },
+      "ban": {
+        "attempts": 20,
+        "framed": 20,
+        "natural": 8,
+        "stream_ok": 8,
+        "failed_not_cut_by_max_tokens": 12,
+        "failed_natural_text_stop": 12
+      }
+    },
+    "valid": false,
+    "summary": null
+  },
+  "chatml.json": {
+    "sha256": "084a76985cc2d958fe708992adc8ce29cf51e5f4b7b7818641ea61d4c51ad66d",
+    "plan": "d73362504de54093046cd00adf12d40d6fdeaea2c3125c709af10669232e6626",
+    "requests": 43,
+    "transport": {
+      "code": {
+        "attempts": 20,
+        "framed": 20,
+        "natural": 20,
+        "stream_ok": 20
+      },
+      "ban": {
+        "attempts": 20,
+        "framed": 20,
+        "natural": 20,
+        "stream_ok": 20
+      }
+    },
+    "valid": true,
+    "summary": {
+      "arms": [
+        "code",
+        "ban"
+      ],
+      "code": {
+        "n": 20,
+        "stream_ok": 20,
+        "accepted": 1,
+        "format_ok": 1,
+        "content_ok": 20,
+        "content_unknown": 0,
+        "fence_only": 19,
+        "fence_and_wrong": 0
+      },
+      "ban": {
+        "n": 20,
+        "stream_ok": 20,
+        "accepted": 5,
+        "format_ok": 5,
+        "content_ok": 20,
+        "content_unknown": 0,
+        "fence_only": 15,
+        "fence_and_wrong": 0
+      },
+      "accepted": {
+        "all": {
+          "both": 1,
+          "neither": 15,
+          "a_only": 0,
+          "b_only": 4,
+          "unknown": 0
+        },
+        "code": {
+          "both": 0,
+          "neither": 7,
+          "a_only": 0,
+          "b_only": 3,
+          "unknown": 0
+        },
+        "ban": {
+          "both": 1,
+          "neither": 8,
+          "a_only": 0,
+          "b_only": 1,
+          "unknown": 0
+        },
+        "delta_b_minus_a": 0.2,
+        "exact_two_sided_p": 0.125
+      },
+      "format_ok": {
+        "all": {
+          "both": 1,
+          "neither": 15,
+          "a_only": 0,
+          "b_only": 4,
+          "unknown": 0
+        },
+        "code": {
+          "both": 0,
+          "neither": 7,
+          "a_only": 0,
+          "b_only": 3,
+          "unknown": 0
+        },
+        "ban": {
+          "both": 1,
+          "neither": 8,
+          "a_only": 0,
+          "b_only": 1,
+          "unknown": 0
+        },
+        "delta_b_minus_a": 0.2,
+        "exact_two_sided_p": 0.125
+      },
+      "content_ok": {
+        "all": {
+          "both": 20,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 0,
+          "unknown": 0
+        },
+        "code": {
+          "both": 10,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 0,
+          "unknown": 0
+        },
+        "ban": {
+          "both": 10,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 0,
+          "unknown": 0
+        },
+        "delta_b_minus_a": 0.0,
+        "exact_two_sided_p": 1
+      }
+    }
+  },
+  "lmstudio.json": {
+    "sha256": "22766a501996a762a965e820e4e6c33cd6c9ce6626a8353f7d2baa8e25edbdf5",
+    "plan": "d73362504de54093046cd00adf12d40d6fdeaea2c3125c709af10669232e6626",
+    "requests": 43,
+    "transport": {
+      "code": {
+        "attempts": 20,
+        "framed": 20,
+        "natural": 20,
+        "stream_ok": 20
+      },
+      "ban": {
+        "attempts": 20,
+        "framed": 20,
+        "natural": 20,
+        "stream_ok": 20
+      }
+    },
+    "valid": true,
+    "summary": {
+      "arms": [
+        "code",
+        "ban"
+      ],
+      "code": {
+        "n": 20,
+        "stream_ok": 20,
+        "accepted": 16,
+        "format_ok": 16,
+        "content_ok": 20,
+        "content_unknown": 0,
+        "fence_only": 4,
+        "fence_and_wrong": 0
+      },
+      "ban": {
+        "n": 20,
+        "stream_ok": 20,
+        "accepted": 19,
+        "format_ok": 19,
+        "content_ok": 20,
+        "content_unknown": 0,
+        "fence_only": 1,
+        "fence_and_wrong": 0
+      },
+      "accepted": {
+        "all": {
+          "both": 16,
+          "neither": 1,
+          "a_only": 0,
+          "b_only": 3,
+          "unknown": 0
+        },
+        "code": {
+          "both": 8,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 2,
+          "unknown": 0
+        },
+        "ban": {
+          "both": 8,
+          "neither": 1,
+          "a_only": 0,
+          "b_only": 1,
+          "unknown": 0
+        },
+        "delta_b_minus_a": 0.15,
+        "exact_two_sided_p": 0.25
+      },
+      "format_ok": {
+        "all": {
+          "both": 16,
+          "neither": 1,
+          "a_only": 0,
+          "b_only": 3,
+          "unknown": 0
+        },
+        "code": {
+          "both": 8,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 2,
+          "unknown": 0
+        },
+        "ban": {
+          "both": 8,
+          "neither": 1,
+          "a_only": 0,
+          "b_only": 1,
+          "unknown": 0
+        },
+        "delta_b_minus_a": 0.15,
+        "exact_two_sided_p": 0.25
+      },
+      "content_ok": {
+        "all": {
+          "both": 20,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 0,
+          "unknown": 0
+        },
+        "code": {
+          "both": 10,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 0,
+          "unknown": 0
+        },
+        "ban": {
+          "both": 10,
+          "neither": 0,
+          "a_only": 0,
+          "b_only": 0,
+          "unknown": 0
+        },
+        "delta_b_minus_a": 0.0,
+        "exact_two_sided_p": 1
+      }
+    }
+  }
+}

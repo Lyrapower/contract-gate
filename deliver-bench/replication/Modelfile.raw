@@ -1,0 +1,5 @@
+FROM ./q.gguf
+PARAMETER num_ctx 4096
+PARAMETER num_thread 4
+PARAMETER seed 42
+PARAMETER temperature 0

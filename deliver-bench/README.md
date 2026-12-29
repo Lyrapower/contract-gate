@@ -135,3 +135,10 @@ Exact two-sided p = 0.00000190735. The prompts differ in multiple ways.
 This follow-up on the same model does not isolate which words mattered.
 The server shared cache state. Cross-backend and Mac replication remain
 **NOT YET ACCEPTED**.
+
+### One-clause fence experiment
+
+[Read the research note](FENCE_STUDY.md) for controls, raw SSE captures,
+the invalid default-template run and local LM Studio / Ollama commands.
+Run `python3 -B verify_study.py` offline. Format and content diagnostics
+never override the original acceptance rule.
