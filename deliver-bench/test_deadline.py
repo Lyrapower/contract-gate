@@ -8,7 +8,7 @@ import unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 import deliver_bench as db
-from test_local_series import LocalSeries  # include in the existing loopback CI job
+from test_local_series import LocalSeries, Paired  # include in the existing loopback CI job
 
 OK = b'data: {"choices":[{"delta":{"content":"ok"},"finish_reason":"stop"}]}\n\ndata: [DONE]\n\n'
 

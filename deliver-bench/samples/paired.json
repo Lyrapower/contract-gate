@@ -1,0 +1,638 @@
+{
+  "model": "Qwen-local",
+  "port": 18080,
+  "seed": 1225,
+  "timeout": 60,
+  "system": "Linux",
+  "arch": "x86_64",
+  "python": "3.12.16",
+  "design_sha256": "3f1f5cae75429c0aef0883c2ba645a72be663072c10a18636a4717286f4d2ca7",
+  "pairs": [
+    {
+      "expected": "e1e31532a0c6",
+      "first": "plain",
+      "runs": [
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "e1e31532a0c6",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 13,
+          "ttft": 0.09301196899991737,
+          "seconds": 0.3038911339999686
+        },
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```cpp\ne1e31532a0c6\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 18,
+          "ttft": 0.18224749499995596,
+          "seconds": 0.4798834440000519
+        }
+      ]
+    },
+    {
+      "expected": "b1a47c7daaf3",
+      "first": "plain",
+      "runs": [
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "b1a47c7daaf3",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 11,
+          "ttft": 0.1572470560001875,
+          "seconds": 0.33479836000014984
+        },
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```cpp\nb1a47c7daaf3\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 16,
+          "ttft": 0.16673400900003799,
+          "seconds": 0.43413736900015465
+        }
+      ]
+    },
+    {
+      "expected": "b34da1dc9490",
+      "first": "code",
+      "runs": [
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```bash\nb34da1dc9490\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 16,
+          "ttft": 0.08625388900009057,
+          "seconds": 0.34685198100009984
+        },
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "b34da1dc9490",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 11,
+          "ttft": 0.14230774699990434,
+          "seconds": 0.3264933269999801
+        }
+      ]
+    },
+    {
+      "expected": "cbfc4963817e",
+      "first": "code",
+      "runs": [
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```cpp\ncbfc4963817e\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 16,
+          "ttft": 0.14684162399998968,
+          "seconds": 0.4230769309999687
+        },
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "cbfc4963817e",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 11,
+          "ttft": 0.1571840690000954,
+          "seconds": 0.3346345070001462
+        }
+      ]
+    },
+    {
+      "expected": "a8069aea351d",
+      "first": "plain",
+      "runs": [
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "a8069aea351d",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 11,
+          "ttft": 0.08749281300015355,
+          "seconds": 0.2700414090002141
+        },
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```cpp\na8069aea351d\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 16,
+          "ttft": 0.15263317100016138,
+          "seconds": 0.4240790220001145
+        }
+      ]
+    },
+    {
+      "expected": "97e3b2994de7",
+      "first": "code",
+      "runs": [
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```python\n97e3b2994de7\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 17,
+          "ttft": 0.11478952800007391,
+          "seconds": 0.39846721699996124
+        },
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "97e3b2994de7",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 12,
+          "ttft": 0.18324533800000609,
+          "seconds": 0.3751518680001027
+        }
+      ]
+    },
+    {
+      "expected": "c66b420c95a1",
+      "first": "plain",
+      "runs": [
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "c66b420c95a1",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 13,
+          "ttft": 0.11927367900011632,
+          "seconds": 0.3224631699999918
+        },
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```c\n66b420c95a1\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 17,
+          "ttft": 0.15880534600000829,
+          "seconds": 0.45298735500000475
+        }
+      ]
+    },
+    {
+      "expected": "0cd417cfb09e",
+      "first": "plain",
+      "runs": [
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "0cd417cfb09e",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 11,
+          "ttft": 0.16119123699991178,
+          "seconds": 0.3358920620000845
+        },
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```python\n0cd417cfb09e\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 16,
+          "ttft": 0.1594165299998167,
+          "seconds": 0.42308658099977947
+        }
+      ]
+    },
+    {
+      "expected": "71234c05a573",
+      "first": "code",
+      "runs": [
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```python\n71234c05a573\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 18,
+          "ttft": 0.09539543500000036,
+          "seconds": 0.39659921400016174
+        },
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "71234c05a573",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 13,
+          "ttft": 0.14090855999984342,
+          "seconds": 0.3548852970000098
+        }
+      ]
+    },
+    {
+      "expected": "02422e2270c8",
+      "first": "plain",
+      "runs": [
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "02422e2270c8",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 13,
+          "ttft": 0.0947070120000717,
+          "seconds": 0.30584984100005386
+        },
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```python\n02422e2270c8\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 18,
+          "ttft": 0.16520033599999806,
+          "seconds": 0.4690510620000623
+        }
+      ]
+    },
+    {
+      "expected": "7005426127b7",
+      "first": "plain",
+      "runs": [
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "7005426127b7",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 13,
+          "ttft": 0.15158697800006848,
+          "seconds": 0.36206777799998235
+        },
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```python\n7005426127b7\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 18,
+          "ttft": 0.16592635100005282,
+          "seconds": 0.46752818599998136
+        }
+      ]
+    },
+    {
+      "expected": "5c217cdd4f05",
+      "first": "plain",
+      "runs": [
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "5c217cdd4f05",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 12,
+          "ttft": 0.15872568200006754,
+          "seconds": 0.3615817340000831
+        },
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```java\n5c217cdd4f05\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 17,
+          "ttft": 0.15644669100015562,
+          "seconds": 0.4628694140001244
+        }
+      ]
+    },
+    {
+      "expected": "f1ab38a1a5a5",
+      "first": "code",
+      "runs": [
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```python\nf1ab38a1a5a5\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 17,
+          "ttft": 0.08819157800007815,
+          "seconds": 0.3726603539998905
+        },
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "f1ab38a1a5a5",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 12,
+          "ttft": 0.1613516739998886,
+          "seconds": 0.4221201459999975
+        }
+      ]
+    },
+    {
+      "expected": "dc01c8f4e0be",
+      "first": "code",
+      "runs": [
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```python\ndc01c8f4e0be\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 16,
+          "ttft": 0.1508572610000556,
+          "seconds": 0.4115220060000411
+        },
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "dc01c8f4e0be",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 11,
+          "ttft": 0.17545849199996155,
+          "seconds": 0.3578738589999375
+        }
+      ]
+    },
+    {
+      "expected": "66c7bf962866",
+      "first": "code",
+      "runs": [
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```javascript\n66c7bf962866\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 17,
+          "ttft": 0.1652046760000303,
+          "seconds": 0.46771682400003556
+        },
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "66c7bf962866",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 12,
+          "ttft": 0.1891408290000527,
+          "seconds": 0.4190501979999226
+        }
+      ]
+    },
+    {
+      "expected": "37e534430dac",
+      "first": "code",
+      "runs": [
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```javascript\n37e534430dac\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 16,
+          "ttft": 0.15693651100013994,
+          "seconds": 0.43846110800018323
+        },
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "37e534430dac",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 11,
+          "ttft": 0.1847265740000239,
+          "seconds": 0.36993396900015796
+        }
+      ]
+    },
+    {
+      "expected": "4f51864aff5f",
+      "first": "plain",
+      "runs": [
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "4f51864aff5f",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 11,
+          "ttft": 0.09619246000011117,
+          "seconds": 0.2710252730000775
+        },
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```python\n4f51864aff5f\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 16,
+          "ttft": 0.15597597500004667,
+          "seconds": 0.4308014069999899
+        }
+      ]
+    },
+    {
+      "expected": "e9e855849eab",
+      "first": "plain",
+      "runs": [
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "e9e855849eab",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 12,
+          "ttft": 0.16335558599985234,
+          "seconds": 0.35372353299999304
+        },
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```python\ne9e855849eab\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 17,
+          "ttft": 0.15837134499997774,
+          "seconds": 0.44354760800001714
+        }
+      ]
+    },
+    {
+      "expected": "0e984eab0958",
+      "first": "code",
+      "runs": [
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```python\n0e984eab0958\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 17,
+          "ttft": 0.10086000499995862,
+          "seconds": 0.4955062280000675
+        },
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "0e984eab0958",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 12,
+          "ttft": 0.16968482600009338,
+          "seconds": 0.37305621499990593
+        }
+      ]
+    },
+    {
+      "expected": "9327b1dee144",
+      "first": "code",
+      "runs": [
+        {
+          "style": "code",
+          "accepted": false,
+          "stream_ok": true,
+          "text": "```javascript\n9327b1dee144\n```",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 16,
+          "ttft": 0.16275386300003447,
+          "seconds": 0.4321493139998438
+        },
+        {
+          "style": "plain",
+          "accepted": true,
+          "stream_ok": true,
+          "text": "9327b1dee144",
+          "finish": "stop",
+          "failed": [],
+          "tokens": 11,
+          "ttft": 0.16150815300011345,
+          "seconds": 0.3496047000000999
+        }
+      ]
+    }
+  ],
+  "warmups": [
+    {
+      "style": "code",
+      "accepted": false,
+      "stream_ok": true,
+      "text": "```python\nabc123789def\n```",
+      "finish": "stop",
+      "failed": [],
+      "tokens": 14,
+      "ttft": 0.156911245999936,
+      "seconds": 0.39690808599993943
+    },
+    {
+      "style": "plain",
+      "accepted": true,
+      "stream_ok": true,
+      "text": "abc123789def",
+      "finish": "stop",
+      "failed": [],
+      "tokens": 9,
+      "ttft": 0.15972899200005486,
+      "seconds": 0.29797369500010973
+    }
+  ],
+  "cut": {
+    "style": "plain",
+    "accepted": false,
+    "stream_ok": false,
+    "text": "7",
+    "finish": "length",
+    "failed": [
+      "not_cut_by_max_tokens",
+      "natural_text_stop"
+    ],
+    "tokens": 1,
+    "ttft": 0.08852197400005934,
+    "seconds": 0.08862547900002937
+  },
+  "valid": true,
+  "summary": {
+    "by_first": {
+      "all": {
+        "both": 0,
+        "neither": 0,
+        "code": 0,
+        "plain": 20
+      },
+      "code": {
+        "both": 0,
+        "neither": 0,
+        "code": 0,
+        "plain": 10
+      },
+      "plain": {
+        "both": 0,
+        "neither": 0,
+        "code": 0,
+        "plain": 10
+      }
+    },
+    "exact_two_sided_p": 1.9073486328125e-06,
+    "accepted_median_s": {
+      "code": null,
+      "plain": 0.3516641165000465
+    }
+  }
+}

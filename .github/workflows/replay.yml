@@ -35,3 +35,7 @@ jobs:
         run: python3 -B deliver-bench/test_deadline.py
       - name: Streaming text delivery checks
         run: python3 -B deliver-bench/test_deliver_bench.py
+      - name: Replay one-clause copy evidence and adversarial controls
+        run: |
+          python3 -B deliver-bench/verify_study.py
+          python3 -B deliver-bench/test_fence_study.py

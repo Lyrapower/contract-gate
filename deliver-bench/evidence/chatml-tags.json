@@ -1,0 +1,1 @@
+{"models":[{"name":"fence-chat:latest","model":"fence-chat:latest","modified_at":"2026-12-28T18:05:26.428459344-08:00","size":491400664,"digest":"f19c1bfc2e4a5dfeb57891c10eb5f546cc54d9bf9075fab023fbd64d364da719","details":{"parent_model":"","format":"gguf","family":"qwen2","families":["qwen2"],"parameter_size":"630.17M","quantization_level":"Q4_K_M"}}]}
