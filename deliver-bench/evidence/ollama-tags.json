@@ -1,0 +1,1 @@
+{"models":[{"name":"fence-qwen:latest","model":"fence-qwen:latest","modified_at":"2026-12-28T18:04:16.99856843-08:00","size":491400432,"digest":"2c9067174ae969c2e0227673eef56ea5c4815579c6cd8c01fc6b7ba8b7e7f4f5","details":{"parent_model":"","format":"gguf","family":"qwen2","families":["qwen2"],"parameter_size":"630.17M","quantization_level":"Q4_K_M"}}]}

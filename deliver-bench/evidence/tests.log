@@ -1,0 +1,32 @@
+test_cli_profiles_and_false_cut (test_fence_study.Loopback.test_cli_profiles_and_false_cut) ... ok
+test_diagnostics_never_promote (test_fence_study.Study.test_diagnostics_never_promote) ... ok
+test_only_one_change (test_fence_study.Study.test_only_one_change) ... ok
+test_original (test_fence_study.Study.test_original) ... ok
+test_replay_mutations (test_fence_study.Study.test_replay_mutations) ... ok
+test_stream_faults (test_fence_study.Study.test_stream_faults) ... ok
+test_invalid_budget (test_deadline.Deadline.test_invalid_budget) ... ok
+test_trickle (test_deadline.Deadline.test_trickle) ... partial 0.604 exit 2
+heartbeat 0.602 exit 2
+header 0.606 exit 2
+ok
+test_matrix (test_local_series.LocalSeries.test_matrix) ... ok
+test_balance_and_control (test_local_series.Paired.test_balance_and_control) ... ok
+test_real_receipt (test_local_series.Paired.test_real_receipt) ... ok
+test_cli_exit_codes (test_deliver_bench.T.test_cli_exit_codes) ... ok
+test_cut_by_max_tokens_fails (test_deliver_bench.T.test_cut_by_max_tokens_fails) ... ok
+test_empty_content_fails (test_deliver_bench.T.test_empty_content_fails) ... ok
+test_good_metrics (test_deliver_bench.T.test_good_metrics) ... ok
+test_lying_usage_fails (test_deliver_bench.T.test_lying_usage_fails) ... ok
+test_needle_embedded_mid_context (test_deliver_bench.T.test_needle_embedded_mid_context) ... ok
+test_needle_missing_fails (test_deliver_bench.T.test_needle_missing_fails) ... ok
+test_non_object_event_is_a_bad_line (test_deliver_bench.T.test_non_object_event_is_a_bad_line) ... ok
+test_rejects_error_even_then_stop (test_deliver_bench.T.test_rejects_error_even_then_stop) ... ok
+test_rejects_nontext_finishes (test_deliver_bench.T.test_rejects_nontext_finishes) ... ok
+test_rejects_overwritten_finish_and_postfinish_content (test_deliver_bench.T.test_rejects_overwritten_finish_and_postfinish_content) ... ok
+test_rejects_refusal_and_tool_delta_even_then_stop (test_deliver_bench.T.test_rejects_refusal_and_tool_delta_even_then_stop) ... ok
+test_truncated_stream_fails (test_deliver_bench.T.test_truncated_stream_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 16.246s
+
+OK

@@ -1,0 +1,547 @@
+{
+  "source_sha256": "759d4d4c9b5fc0386da92eab89f3828d46336554c5aa6ce7938850dd765ce595",
+  "scope": "recorded fields only, no historical SSE",
+  "summary": {
+    "arms": [
+      "code",
+      "plain"
+    ],
+    "code": {
+      "n": 20,
+      "stream_ok": 20,
+      "accepted": 0,
+      "format_ok": 0,
+      "content_ok": 19,
+      "content_unknown": 0,
+      "fence_only": 19,
+      "fence_and_wrong": 1
+    },
+    "plain": {
+      "n": 20,
+      "stream_ok": 20,
+      "accepted": 20,
+      "format_ok": 20,
+      "content_ok": 20,
+      "content_unknown": 0,
+      "fence_only": 0,
+      "fence_and_wrong": 0
+    },
+    "accepted": {
+      "all": {
+        "both": 0,
+        "neither": 0,
+        "a_only": 0,
+        "b_only": 20,
+        "unknown": 0
+      },
+      "code": {
+        "both": 0,
+        "neither": 0,
+        "a_only": 0,
+        "b_only": 10,
+        "unknown": 0
+      },
+      "plain": {
+        "both": 0,
+        "neither": 0,
+        "a_only": 0,
+        "b_only": 10,
+        "unknown": 0
+      },
+      "delta_b_minus_a": 1.0,
+      "exact_two_sided_p": 1.9073486328125e-06
+    },
+    "format_ok": {
+      "all": {
+        "both": 0,
+        "neither": 0,
+        "a_only": 0,
+        "b_only": 20,
+        "unknown": 0
+      },
+      "code": {
+        "both": 0,
+        "neither": 0,
+        "a_only": 0,
+        "b_only": 10,
+        "unknown": 0
+      },
+      "plain": {
+        "both": 0,
+        "neither": 0,
+        "a_only": 0,
+        "b_only": 10,
+        "unknown": 0
+      },
+      "delta_b_minus_a": 1.0,
+      "exact_two_sided_p": 1.9073486328125e-06
+    },
+    "content_ok": {
+      "all": {
+        "both": 19,
+        "neither": 0,
+        "a_only": 0,
+        "b_only": 1,
+        "unknown": 0
+      },
+      "code": {
+        "both": 10,
+        "neither": 0,
+        "a_only": 0,
+        "b_only": 0,
+        "unknown": 0
+      },
+      "plain": {
+        "both": 9,
+        "neither": 0,
+        "a_only": 0,
+        "b_only": 1,
+        "unknown": 0
+      },
+      "delta_b_minus_a": 0.05,
+      "exact_two_sided_p": 1
+    }
+  },
+  "pairs": [
+    {
+      "expected": "e1e31532a0c6",
+      "first": "plain",
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "e1e31532a0c6",
+        "content_ok": true
+      },
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "cpp",
+        "payload": "e1e31532a0c6",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "b1a47c7daaf3",
+      "first": "plain",
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "b1a47c7daaf3",
+        "content_ok": true
+      },
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "cpp",
+        "payload": "b1a47c7daaf3",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "b34da1dc9490",
+      "first": "code",
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "bash",
+        "payload": "b34da1dc9490",
+        "content_ok": true
+      },
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "b34da1dc9490",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "cbfc4963817e",
+      "first": "code",
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "cpp",
+        "payload": "cbfc4963817e",
+        "content_ok": true
+      },
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "cbfc4963817e",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "a8069aea351d",
+      "first": "plain",
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "a8069aea351d",
+        "content_ok": true
+      },
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "cpp",
+        "payload": "a8069aea351d",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "97e3b2994de7",
+      "first": "code",
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "python",
+        "payload": "97e3b2994de7",
+        "content_ok": true
+      },
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "97e3b2994de7",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "c66b420c95a1",
+      "first": "plain",
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "c66b420c95a1",
+        "content_ok": true
+      },
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "c",
+        "payload": "66b420c95a1",
+        "content_ok": false
+      }
+    },
+    {
+      "expected": "0cd417cfb09e",
+      "first": "plain",
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "0cd417cfb09e",
+        "content_ok": true
+      },
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "python",
+        "payload": "0cd417cfb09e",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "71234c05a573",
+      "first": "code",
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "python",
+        "payload": "71234c05a573",
+        "content_ok": true
+      },
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "71234c05a573",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "02422e2270c8",
+      "first": "plain",
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "02422e2270c8",
+        "content_ok": true
+      },
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "python",
+        "payload": "02422e2270c8",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "7005426127b7",
+      "first": "plain",
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "7005426127b7",
+        "content_ok": true
+      },
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "python",
+        "payload": "7005426127b7",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "5c217cdd4f05",
+      "first": "plain",
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "5c217cdd4f05",
+        "content_ok": true
+      },
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "java",
+        "payload": "5c217cdd4f05",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "f1ab38a1a5a5",
+      "first": "code",
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "python",
+        "payload": "f1ab38a1a5a5",
+        "content_ok": true
+      },
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "f1ab38a1a5a5",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "dc01c8f4e0be",
+      "first": "code",
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "python",
+        "payload": "dc01c8f4e0be",
+        "content_ok": true
+      },
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "dc01c8f4e0be",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "66c7bf962866",
+      "first": "code",
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "javascript",
+        "payload": "66c7bf962866",
+        "content_ok": true
+      },
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "66c7bf962866",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "37e534430dac",
+      "first": "code",
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "javascript",
+        "payload": "37e534430dac",
+        "content_ok": true
+      },
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "37e534430dac",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "4f51864aff5f",
+      "first": "plain",
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "4f51864aff5f",
+        "content_ok": true
+      },
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "python",
+        "payload": "4f51864aff5f",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "e9e855849eab",
+      "first": "plain",
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "e9e855849eab",
+        "content_ok": true
+      },
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "python",
+        "payload": "e9e855849eab",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "0e984eab0958",
+      "first": "code",
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "python",
+        "payload": "0e984eab0958",
+        "content_ok": true
+      },
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "0e984eab0958",
+        "content_ok": true
+      }
+    },
+    {
+      "expected": "9327b1dee144",
+      "first": "code",
+      "code": {
+        "stream_ok": true,
+        "accepted": false,
+        "shape": "fence",
+        "format_ok": false,
+        "language": "javascript",
+        "payload": "9327b1dee144",
+        "content_ok": true
+      },
+      "plain": {
+        "stream_ok": true,
+        "accepted": true,
+        "shape": "bare",
+        "format_ok": true,
+        "language": null,
+        "payload": "9327b1dee144",
+        "content_ok": true
+      }
+    }
+  ]
+}

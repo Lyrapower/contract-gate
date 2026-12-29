@@ -1,0 +1,18 @@
+killed   done ignored
+killed   finish ignored
+killed   cut ignored
+killed   non-stop ignored
+killed   error ignored
+killed   nontext ignored
+killed   terminal sequence ignored
+killed   empty ignored
+killed   bad lines ignored
+killed   usage ignored
+killed   needle ignored
+killed   non-object crashes
+killed   ok uses any
+killed   exit 0 always
+killed   net error exit 1
+killed   ttft from last chunk
+killed   itl off
+17/17 killed
