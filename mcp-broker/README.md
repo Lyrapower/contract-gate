@@ -63,7 +63,7 @@ integer or string IDs. See [the running client](demo.py) and the pinned
 and [tool](https://modelcontextprotocol.io/specification/2025-11-25/server/tools) references.
 
 1. Send initialize with exactly protocolVersion 2025-11-25, capabilities and clientInfo.
-   Send notifications/initialized without an ID. Optional tools/list accepts empty params.
+   Send notifications/initialized without an ID. Optional tools/list accepts empty or omitted params.
 2. Send tools/call with exactly name and arguments. Replace RUN with the operator's ID.
    For the hello example the three params objects are shown below.
 3. Read each result.content[0].text as JSON. Only the final accepted and consumed

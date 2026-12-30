@@ -204,6 +204,28 @@ class BrokerTests(unittest.TestCase):
             self.assertEqual(c.finish(), 2)
         self.denied()
 
+    def test_tools_list_without_params(self):
+        # The reference MCP Python client omits params on tools/list.
+        self.start()
+        with Client(self.base) as c:
+            c.init()
+            listed = c.send({"jsonrpc": "2.0", "id": "list", "method": "tools/list"})
+            self.assertEqual([t["name"] for t in listed["result"]["tools"]],
+                             ["write_artifact", "verify_file", "consume"])
+        for frame in [{"jsonrpc": "2.0", "id": 9, "method": "tools/call"},
+                      {"jsonrpc": "2.0", "id": 9, "method": "tools/list", "params": None},
+                      {"jsonrpc": "2.0", "id": 9, "method": "tools/list", "params": {"cursor": "x"}},
+                      {"jsonrpc": "2.0", "id": 9, "method": "tools/list", "extra": 1}]:
+            self.base = self.base.with_name(self.base.name + "x")
+            self.root, self.trust = self.base / "artifacts", self.base / "trust"
+            self.start()
+            with Client(self.base) as c:
+                c.init()
+                c.p.stdin.write(json.dumps(frame).encode() + b"\n")
+                c.p.stdin.close()
+                self.assertEqual(c.p.wait(timeout=8), 2, frame)
+            self.denied()
+
     def test_midflight_swap(self):
         plan = self.start()
         with Client(self.base) as c:

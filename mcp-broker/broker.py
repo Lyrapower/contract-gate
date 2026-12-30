@@ -264,6 +264,8 @@ def serve(session):
                 need(set(req) <= {"jsonrpc", "method", "params"} and req.get("params", {}) == {}, "INIT")
                 phase = 2
                 continue
+            if method == "tools/list" and "params" not in req:
+                req = dict(req, params={})
             g.exact(req, {"jsonrpc", "id", "method", "params"}, "request")
             key = req["id"]
             need(type(key) in (int, str) and key not in seen, "REQUEST_ID")
