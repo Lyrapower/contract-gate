@@ -1,5 +1,7 @@
 # deliver-bench v1.2
 
+[Apple Silicon replication and independent verification](MAC_STUDY.md)
+
 A zero-dependency script (Python 3 standard library) that sends one streaming request to an OpenAI-compatible server and checks that the answer was actually delivered, not only how fast it was.
 
 ```
