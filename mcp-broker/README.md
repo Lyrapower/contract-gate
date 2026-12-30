@@ -124,3 +124,18 @@ bytes and the run stayed burned. No rollback, universal shell mediation, detecti
 of reverted effects, or protection against copied private state is asserted.
 Do not grant the client an alternate shell, filesystem access to trust material,
 or control of the operator launcher. See [paired measurements](EVALUATION.md).
+
+## Optional official Python SDK regression
+
+In a fresh Python 3.12 virtual environment run these commands from the root.
+
+```sh
+python -m pip install mcp==1.29.0
+python -I -B mcp-broker/sdk_regression.py
+```
+
+The client uses the SDK's default list_tools() request over a real stdio
+connection. It checks discovery order, the three acceptance stages and the
+returned content, then independently verifies the bundle and rejects replay.
+Only this test client needs the package. This covers one SDK version and the
+standard broker profile. It does not establish process confinement.
