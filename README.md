@@ -71,6 +71,8 @@ python3 -I -B release/replay.py ../evidence-run
 
 Use a new output path outside the checkout for the last command. See [release scope](RELEASE.md) for the pinned historical README, [archived evidence](trusted-evidence/evidence/README.md) for prior runs and [related gates](TRACE.md#also-in-this-repository) for other checks.
 
+**Running one of these checks in your own work?** [Tell us where](https://github.com/Lyrapower/contract-gate/issues/new?template=using-it.yml), even if you stopped. The reason you stopped helps most.
+
 Found a false acceptance or rejection? [Open an issue](https://github.com/Lyrapower/contract-gate/issues/new) with a minimal synthetic trace, expected verdict, actual issue code and Python/OS version. Remove credentials and private tool output.
 
 [MIT license](LICENSE)
