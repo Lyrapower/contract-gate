@@ -64,7 +64,11 @@ def gap_tests(gap_path):
 
 
 def make_copy(repo, dst, src_text, drop=None):
-    for d in ("tests", "examples"):
+    # The base test suite includes the catalog-review tests, which execute
+    # pin-gate/review.py from the checkout. Keep that runtime dependency in
+    # each temporary mutant copy; otherwise the unmutated preflight fails
+    # before attribution starts.
+    for d in ("tests", "examples", "pin-gate"):
         shutil.copytree(os.path.join(repo, d), os.path.join(dst, d))
     if drop:
         os.remove(os.path.join(dst, "tests", drop))
