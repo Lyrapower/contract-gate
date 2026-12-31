@@ -20,6 +20,7 @@ TARGET = "result.txt"
 LIMIT = 65536
 CHILD_SECONDS = 5
 SESSION_SECONDS = 45
+REFUSE_SECONDS = 5
 
 
 def need(ok, code):
@@ -107,7 +108,10 @@ class Session:
         need(self.plan == plan_for(text) and self.contracts == contracts_v1()
              and p["artifacts"] == {TARGET: predicate(text)}, "PROFILE")
         # Atomically burn this session before any execution, even on crash or EOF.
-        c._private_json(self.trust / "started", {"run_id": p["run_id"]})
+        try:
+            c._private_json(self.trust / "started", {"run_id": p["run_id"]})
+        except FileExistsError:
+            need(False, "SESSION_USED")
         fd = os.open(self.trust, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
         try:
             os.fsync(fd)
@@ -298,6 +302,18 @@ def serve(session):
         return 2
 
 
+def refuse(code):
+    """The session never started. Say why to a client that sends initialize; run nothing."""
+    deadline = time.monotonic() + REFUSE_SECONDS
+    os.set_blocking(1, False)
+    try:
+        req = next(frames(deadline))
+        if type(req) is dict and req.get("method") == "initialize" and type(req.get("id")) in (int, str):
+            send(dict(jsonrpc="2.0", id=req["id"], error={"code": -32000, "message": code}), deadline)
+    except Exception:
+        pass
+
+
 def main():
     try:
         _, mode, path = sys.argv
@@ -307,7 +323,11 @@ def main():
             print(prepare(base, data.decode("utf-8")))
             return 0
         need(mode == "serve", "USAGE")
-        s = Session(base)
+        try:
+            s = Session(base)
+        except Exception as exc:
+            refuse(getattr(exc, "code", type(exc).__name__))
+            raise
         try:
             return serve(s)
         finally:

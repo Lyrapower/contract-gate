@@ -57,6 +57,21 @@ class BrokerTests(unittest.TestCase):
         self.assertEqual(self.launch(json.dumps(plan[0]).encode()+b"\n").returncode, 2)
         self.denied()
 
+    def test_used_session_says_so_and_runs_nothing(self):
+        self.start()
+        self.launch()
+        before = sorted((str(f.relative_to(self.base)), f.read_bytes()) for f in self.base.rglob("*") if f.is_file())
+        init = {"jsonrpc": "2.0", "id": 7, "method": "initialize", "params": {}}
+        call = {"jsonrpc": "2.0", "id": 8, "method": "tools/call", "params": {}}
+        for first, want in ((init, [{"jsonrpc": "2.0", "id": 7, "error": {"code": -32000, "message": "SESSION_USED"}}]),
+                            (call, []), (dict(init, id=True), []), (dict(init, id=None), []), ([init], [])):
+            p = self.launch(b"".join(json.dumps(x).encode() + b"\n" for x in (first, call)))
+            self.assertEqual((p.returncode, [json.loads(x) for x in p.stdout.splitlines()]), (2, want))
+            self.assertIn(b"SESSION_USED", p.stderr)
+        self.assertEqual(self.launch().stdout, b"")
+        after = sorted((str(f.relative_to(self.base)), f.read_bytes()) for f in self.base.rglob("*") if f.is_file())
+        self.assertEqual(before, after)
+
     def test_early_tool(self):
         req = self.start()[0]
         self.assertEqual(self.launch(json.dumps(req).encode()+b"\n").returncode, 2)

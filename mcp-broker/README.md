@@ -78,7 +78,9 @@ and [tool](https://modelcontextprotocol.io/specification/2025-11-25/server/tools
 
 The profile is serial, fail-stop and single-use. The server closes after consumption.
 Exit 2 means rejection or interruption. Malformed frames and duplicate IDs may
-close the connection without a reply. No batch, arbitrary tools, pagination,
+close the connection without a reply. A workspace that already served a session
+answers `initialize` with error `SESSION_USED`, runs nothing and exits 2; prepare a
+new workspace. No batch, arbitrary tools, pagination,
 optional request metadata, network transport, cancellation, dynamic plans or
 general client compatibility are claimed. Limits are 16 inbound frames, 65,536
 bytes per frame including LF, a 15-minute policy lifetime, a 45-second I/O budget
