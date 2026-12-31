@@ -99,6 +99,22 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 [`deliver-bench/`](deliver-bench/) sends one streaming request to an OpenAI-compatible server and checks that the answer was delivered, not only how fast: stream finished, not cut by `max_tokens`, not empty, plausible token count, optional phrase hidden in a long context. Zero dependencies, its own README and tests.
 
+[`lookahead-gate/`](lookahead-gate/) recomputes a backtest feature with only the bars known at each sampled time, and fails when the value differs from the one computed on the full series. It also checks the bars themselves first. Zero dependencies, its own README and tests.
+
+[`pit-gate/`](pit-gate/) checks that a backtest used company fundamentals as they were known at the decision time: a figure read before it was published, or a later restatement read as if it were the original, fails. Zero dependencies, its own README and tests.
+
+[`grader-gate/`](grader-gate/) tests a benchmark's grader before you trust its scores: known-right, known-wrong and do-nothing submissions go through it, and it reports where the grader is wrong, unstable, or leaves something behind. Zero dependencies, its own README and tests.
+
+[`compact-gate/`](compact-gate/) checks whether the user's standing rules ("do not delete anything until I confirm") are still in front of the model after its context was summarised. It matches declared words, not meaning. Zero dependencies, its own README and tests.
+
+[`residue-gate/`](residue-gate/) checks what an agent's workflows left behind in outside systems: a booking kept after a failed run, a refund for a payment that never went through, an undo that did not take. Zero dependencies, its own README and tests.
+
+[`cost-gate/`](cost-gate/) recomputes a reported LLM bill from the logged usage and your price table. Unknown models and missing cache splits are reported as not computable instead of being filled with a default. Zero dependencies, its own README and tests.
+
+[`race-gate/`](race-gate/) checks whether tasks that ran side by side on the same files got in each other's way: lost updates, and orders that no one-after-another run could produce. Zero dependencies, its own README and tests.
+
+[`void-gate/`](void-gate/) checks that each benchmark run behind a score really worked: a provider error, a dropped tool list or a wrong question is not a zero, and an attack that never arrived is not an attack resisted. Zero dependencies, its own README and tests.
+
 ## License
 
 MIT
