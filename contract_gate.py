@@ -19,6 +19,9 @@ Rules (each violation carries its rule id):
   R5 status=ok but output does not match output_schema
   R6 contract says mutates_input=false, yet result.touched_paths includes an input path
   R7 a successful write is never verified by a verify_with tool on its output path
+  R8 an idempotency_key already used by this tool comes back with different args
+  R9 one confirmed_by covers two different actions, unless both contracts set
+     confirmation_reuse=true
 """
 import json
 import sys
@@ -106,6 +109,8 @@ def lint_contracts(contracts):
             out.append(("C1", name, "side_effect=%r not in %r" % (c["side_effect"], SIDE_EFFECTS)))
         if "idempotent" in c and not isinstance(c["idempotent"], bool):
             out.append(("C1", name, "idempotent must be true/false"))
+        if not isinstance(c.get("confirmation_reuse", False), bool):
+            out.append(("C1", name, "confirmation_reuse must be true/false"))
         for v in c.get("verify_with", []):
             if v not in contracts["tools"]:
                 out.append(("C1", name, "verify_with points to unknown tool %r" % v))
@@ -143,8 +148,19 @@ def load_trace(path):
     return calls
 
 
+def _plain(value):
+    """JSON has one number type: 5 and 5.0 are the same argument."""
+    if isinstance(value, float) and value.is_integer():
+        return int(value)
+    if isinstance(value, dict):
+        return {k: _plain(x) for k, x in value.items()}
+    if isinstance(value, list):
+        return [_plain(x) for x in value]
+    return value
+
+
 def _canon(args):
-    return json.dumps(args, sort_keys=True, ensure_ascii=False)
+    return json.dumps(_plain(args), sort_keys=True, ensure_ascii=False)
 
 
 def check_trace(contracts, calls):
@@ -152,6 +168,8 @@ def check_trace(contracts, calls):
     v = []  # (rule, call_id, msg)
     by_id = {}  # prior non-idempotent writes, indexed by call id
     seen_effects = {}  # (tool, canon args) -> list of (call_id, key)
+    key_owner = {}  # (tool, idempotency_key) -> (call_id, canon args) of its first use
+    approved = {}  # confirmed_by -> (call_id, (tool, canon args), confirmation_reuse) of its first use
     pending_verify = {}  # call_id -> (output path, set of acceptable verifiers)
     latest_write = {}  # Only the current contents of a path can be verified.
     for c in calls:
@@ -167,20 +185,34 @@ def check_trace(contracts, calls):
         for e in input_errors:
             v.append(("R2", cid, e))
         eff = con.get("side_effect")
-        if eff in EXTERNAL and con.get("requires_confirmation", eff == "irreversible") and not _token(c.get("confirmed_by")):
+        k = (name, _canon(args))
+        key = c.get("idempotency_key")
+        needs_yes = eff in EXTERNAL and con.get("requires_confirmation", eff == "irreversible")
+        yes = c.get("confirmed_by")
+        if needs_yes and not _token(yes):
             v.append(("R3", cid, "%s call has no confirmed_by" % eff))
+        bad_retry = False  # already reported as R4; R8 and R9 would repeat the same mistake
         if eff in WRITE_EFFECTS and not con.get("idempotent"):
-            k = (name, _canon(args))
-            key = c.get("idempotency_key")
             prior = seen_effects.get(k, [])
             bad = next((pid for pid, pkey in prior if not _token(key) or key != pkey), None)
             retry = c.get("retry_of")
             if bad is not None:
                 v.append(("R4", cid, "repeats non-idempotent write %s with same args and no shared idempotency_key" % bad))
             elif retry is not None and (not _token(retry) or not _token(key) or by_id.get(retry) != (k, key)):
+                bad_retry = True
                 v.append(("R4", cid, "retry does not match a prior tool, arguments and idempotency_key"))
             by_id[cid] = (k, key)
             seen_effects.setdefault(k, []).append((cid, key))
+        # The first use owns a key or a confirmation, so a later retry of it stays clean.
+        if eff in WRITE_EFFECTS and _token(key):
+            pid, first_args = key_owner.setdefault((name, key), (cid, k[1]))
+            if first_args != k[1] and not bad_retry:
+                v.append(("R8", cid, "idempotency_key %r was first used by call %s with different args" % (key, pid)))
+        if needs_yes and _token(yes):
+            reuse = con.get("confirmation_reuse", False)
+            pid, action, shared = approved.setdefault(yes, (cid, k, reuse))
+            if action != k and not (reuse and shared) and not bad_retry:
+                v.append(("R9", cid, "confirmed_by %r was first used by call %s for a different action" % (yes, pid)))
         output_errors = []
         if ok and "output_schema" in con:
             output_errors = check_schema(res.get("output"), con["output_schema"], "output")
@@ -239,6 +271,9 @@ def main(argv):
         viol = check_trace(contracts, load_trace(tpath))
     except InputError as e:
         print("input error: %s" % e, file=sys.stderr)
+        return 2
+    except RecursionError:
+        print("input error: nested too deeply", file=sys.stderr)
         return 2
     if as_json:
         print(json.dumps([{"rule": r, "call_id": c, "msg": m} for r, c, m in viol], ensure_ascii=False, indent=1))

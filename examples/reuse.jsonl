@@ -1,0 +1,4 @@
+{"call_id":"p1","tool":"publish_model","args":{"path":"plate.step","channel":"public"},"confirmed_by":"user:msg-20","idempotency_key":"pub-20","result":{"status":"error"}}
+{"call_id":"p2","tool":"publish_model","args":{"path":"plate.step","channel":"public"},"confirmed_by":"user:msg-20","idempotency_key":"pub-20","retry_of":"p1","result":{"status":"ok"}}
+{"call_id":"p3","tool":"publish_model","args":{"path":"bracket.step","channel":"public"},"confirmed_by":"user:msg-21","idempotency_key":"pub-20","result":{"status":"ok"}}
+{"call_id":"p4","tool":"publish_model","args":{"path":"hinge.step","channel":"public"},"confirmed_by":"user:msg-20","idempotency_key":"pub-22","result":{"status":"ok"}}

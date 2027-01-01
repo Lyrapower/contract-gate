@@ -36,6 +36,19 @@ R7  b2       wrote 'plate.step' but never verified it with check_manifold
 | R5 | `status: ok` but output doesn't match `output_schema` |
 | R6 | `mutates_input: false`, yet the call touched an input path |
 | R7 | a successful write with no schema-valid, successful `verify_with` call on its nonblank output path before the next successful write there |
+| R8 | an `idempotency_key` this tool already used comes back with different args |
+| R9 | the same `confirmed_by` on two different actions (another tool or other args) |
+
+Repeating a call with the same args, key and confirmation is a normal retry and stays clean. `5` and `5.0` are the same argument. A server that honours the key may reject a reused key with other args ([Stripe does](https://docs.stripe.com/api/idempotent_requests)) or return the first result, so the second action may never have happened.
+
+If one approval may cover several actions ("publish all three files"), set `"confirmation_reuse": true` in the contract of every tool it may cover. Without it, one approval covers one action. A changed retry that R4 already reports is not reported again as R8 or R9.
+
+[`examples/reuse.jsonl`](examples/reuse.jsonl) has one retry that passes, one reused key and one reused confirmation:
+
+```
+R8  p3       idempotency_key 'pub-20' was first used by call p1 with different args
+R9  p4       confirmed_by 'user:msg-20' was first used by call p1 for a different action
+```
 
 Exit codes: `0` clean, `1` violations, `2` bad input. `--json` for machine output, `--lint CONTRACTS` to check contracts alone.
 
@@ -49,7 +62,7 @@ One JSON object per line:
  "result":{"status":"ok","output":{},"touched_paths":["part.step"]}}
 ```
 
-See `examples/contracts.json` for the contract fields (`side_effect`, `idempotent`, `requires_confirmation`, `mutates_input`, `input_path_fields`, `output_path_field`, `verify_with`, `verify_target_field`).
+See `examples/contracts.json` for the contract fields (`side_effect`, `idempotent`, `requires_confirmation`, `confirmation_reuse`, `mutates_input`, `input_path_fields`, `output_path_field`, `verify_with`, `verify_target_field`).
 
 ## Tests
 
@@ -58,7 +71,7 @@ python3 -m unittest discover -s tests -v
 python3 -B mutate.py    # mutation check
 ```
 
-`mutate.py` makes 38 small changes to `contract_gate.py` (each rule switched off, a boundary moved, an exit code changed, bad input accepted) and runs the whole suite on each in a fresh copy; it exits 0 only if every change makes the suite fail. The first run caught 26 of 38. The 12 that survived (a boolean accepted as an integer, `minimum` made exclusive, `minLength` and array `items` unchecked, an unknown schema type, three lint checks, a blank tool name, a blank idempotency key counted as shared, idempotent writes flagged, verification by an undeclared tool) each got a test in `tests/test_mutation_gaps.py`; now 38/38 are caught (2026-12-14, Linux Python 3.13.18 and macOS arm64 Python 3.13.12). [`evidence/gap_attribution/`](evidence/gap_attribution/) reproduces that first run from the code and shows which added test kills which survivor: one test for each of the 12.
+`mutate.py` makes 63 small changes to `contract_gate.py` (each rule switched off, a boundary moved, an exit code changed, bad input accepted) and runs the whole suite on each in a fresh copy; it exits 0 only if every change makes the suite fail. It started with 38 changes, and the first run caught 26 of them. The 12 that survived (a boolean accepted as an integer, `minimum` made exclusive, `minLength` and array `items` unchecked, an unknown schema type, three lint checks, a blank tool name, a blank idempotency key counted as shared, idempotent writes flagged, verification by an undeclared tool) each got a test in `tests/test_mutation_gaps.py`; then 38/38 were caught (2026-12-14, Linux Python 3.13.18 and macOS arm64 Python 3.13.12). R8 and R9 added 25 more, and 63/63 are caught (2026-12-31, Linux Python 3.13.18). [`evidence/gap_attribution/`](evidence/gap_attribution/) reproduces that first run from the code and shows which added test kills which survivor: one test for each of the 12.
 
 The bad example must produce exactly the 10 violations above. A malformed trace (args or result not an object) exits 2, never 1. An explicit retry must cite an earlier non-idempotent write with the same tool, JSON arguments and nonblank key. The example verifier requires a positive manifold result via its output schema. Declare equivalent success constraints for other tools.
 
@@ -66,7 +79,10 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 - Not yet run against real agent logs (Claude Code, MCP clients); each needs a small adapter to this trace format.
 - JSON Schema subset only: no `$ref`, `oneOf`, `pattern`, `format`.
-- `confirmed_by` must be a nonblank string. The checker cannot authenticate the source.
+- `confirmed_by` must be a nonblank string. The checker cannot authenticate the source. It should name one approval, such as a message id. If it holds a person's name, R9 reports that person's second action.
+- R8 and R9 compare args as written. A field left out in one call and sent as its default in the next counts as different, and so do `part.step` and `./part.step`.
+- R8 also reports a corrected call that reuses the key of a failed one, because the log cannot show whether the first request was processed. Use a new key when the args change. R9 treats a corrected call the same way: it needs its own confirmation.
+- R8 looks at one tool at a time. The same key on two tools is not reported. Two uses of one key long after the server dropped it are not told apart either.
 - Not benchmarked on large traces.
 
 ## Also in this repository
