@@ -44,6 +44,7 @@ echo "$out/run.json"
 | Claude Code sessions you already ran | [Session log check](claude-code/README.md) | Which writes were sent twice |
 | A JSONL tool trace | [Trace checker](TRACE.md) | Which recorded calls break declared contracts |
 | An MCP note edit that may have run twice | [Run a retry against Mnemonic](examples/mnemonic-retry.md) | Compare an unguarded append with a conditional edit and count the saved copies |
+| An MCP tool list that changes after review | [Check both Botcrew session paths](examples/botcrew-review.md) | Count calls at the simulated transport after a descriptor changes |
 | Claude Code or MCP events | [Adapter fixtures](trusted-evidence/ADAPTERS.md) | Which events can be normalized and where evidence is missing |
 | Control over dispatch and artifact consumption | [Collector](trusted-evidence/COLLECTOR.md) and [verifier](trusted-evidence/PROTOCOL.md) | Whether an authorized sequence produced the specified bytes |
 
