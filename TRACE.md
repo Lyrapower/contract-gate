@@ -77,7 +77,7 @@ The bad example must produce exactly the 10 violations above. A malformed trace 
 
 ## Limits
 
-- Not yet run against real agent logs (Claude Code, MCP clients); each needs a small adapter to this trace format.
+- Claude Code session logs can be checked directly with [`claude-code/check_log.py`](claude-code/README.md). Logs from other agents need a small adapter to this trace format.
 - JSON Schema subset only: no `$ref`, `oneOf`, `pattern`, `format`.
 - `confirmed_by` must be a nonblank string. The checker cannot authenticate the source. It should name one approval, such as a message id. If it holds a person's name, R9 reports that person's second action.
 - R8 and R9 compare args as written. A field left out in one call and sent as its default in the next counts as different, and so do `part.step` and `./part.step`.

@@ -1,0 +1,18 @@
+{
+  "tools": {
+    "mcp__desk__create_ticket": {
+      "side_effect": "external_write",
+      "idempotent": false,
+      "input_schema": {
+        "type": "object",
+        "required": ["title"],
+        "properties": {"title": {"type": "string", "minLength": 1}}
+      }
+    },
+    "mcp__desk__delete_ticket": {
+      "side_effect": "irreversible",
+      "idempotent": true,
+      "input_schema": {"type": "object", "required": ["title"]}
+    }
+  }
+}

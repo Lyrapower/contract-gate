@@ -41,6 +41,7 @@ echo "$out/run.json"
 
 | What you have | What to run | What you learn |
 | --- | --- | --- |
+| Claude Code sessions you already ran | [Session log check](claude-code/README.md) | Which writes were sent twice |
 | A JSONL tool trace | [Trace checker](TRACE.md) | Which recorded calls break declared contracts |
 | An MCP note edit that may have run twice | [Run a retry against Mnemonic](examples/mnemonic-retry.md) | Compare an unguarded append with a conditional edit and count the saved copies |
 | Claude Code or MCP events | [Adapter fixtures](trusted-evidence/ADAPTERS.md) | Which events can be normalized and where evidence is missing |

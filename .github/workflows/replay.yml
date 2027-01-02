@@ -21,6 +21,8 @@ jobs:
           python-version: '3.12'
       - name: Legacy trace checks
         run: python3 -B -m unittest discover -s tests -q
+      - name: Claude Code session log check
+        run: python3 -B claude-code/test_check_log.py
       - name: Scoped evidence checks
         run: python3 -B -m unittest discover -s trusted-evidence/tests -q
       - name: Local MCP broker and paired challenge set
